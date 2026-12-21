@@ -1280,6 +1280,26 @@
    "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080ce58e3&nome=464254_DIMUNIC-17bz27b145d.pdf",
    "url_variante_am": ""
   },
+  "D|2027|B162|480230_DIMUNIC-09mi27b162d.pdf": {
+   "altri_allegati": "",
+   "anno": "2027",
+   "codice_catastale": "B162",
+   "comune": "BRESSO",
+   "data_atto": "10/12/2026",
+   "data_pubblicazione": "21/12/2026",
+   "link_completi": true,
+   "nome_file_principale": "480230_DIMUNIC-09mi27b162d.pdf",
+   "note": "",
+   "numero_atto": "79",
+   "provincia": "MI",
+   "regione": "Lombardia",
+   "tributo": "IMP. SOGGIORNO - Imposta di soggiorno",
+   "url_allegato_at1": "",
+   "url_allegato_at2": "",
+   "url_allegato_at3": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d91a53&nome=480230_DIMUNIC-09mi27b162d.pdf",
+   "url_variante_am": ""
+  },
   "D|2027|B179|480157_DIMUNIC-12al27b179d.pdf": {
    "altri_allegati": "",
    "anno": "2027",
@@ -11159,6 +11179,26 @@
    "url_allegato_at3": "",
    "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d8cb7c&nome=480115_CIMUNIC-12al27c503d.pdf",
    "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d8c88d&nome=480115_CIMUNIC-12al27c503AM.pdf"
+  },
+  "R|2027|C520|480255_CIMUNIC-09co27c520d.pdf": {
+   "altri_allegati": "",
+   "anno": "2027",
+   "codice_catastale": "C520",
+   "comune": "CERNOBBIO",
+   "data_atto": "30/11/2026",
+   "data_pubblicazione": "21/12/2026",
+   "link_completi": true,
+   "nome_file_principale": "480255_CIMUNIC-09co27c520d.pdf",
+   "note": "",
+   "numero_atto": "48",
+   "provincia": "CO",
+   "regione": "Lombardia",
+   "tributo": "IMP. SOGGIORNO - Imposta di soggiorno",
+   "url_allegato_at1": "",
+   "url_allegato_at2": "",
+   "url_allegato_at3": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d935c8&nome=480255_CIMUNIC-09co27c520d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d935a7&nome=480255_CIMUNIC-09co27c520AM.pdf"
   },
   "R|2027|C538|403000_CIMUNIC-20vr27c538d.pdf": {
    "altri_allegati": "",
