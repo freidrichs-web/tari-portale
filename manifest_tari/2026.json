@@ -34220,6 +34220,26 @@
    "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cc0f24&nome=449388_DIMUNIC-03rc26b516d.pdf",
    "url_variante_am": ""
   },
+  "D|2026|B516|480189_DIMUNIC-03rc26b516d.pdf": {
+   "altri_allegati": "",
+   "anno": "2026",
+   "codice_catastale": "B516",
+   "comune": "CAMPO CALABRO",
+   "data_atto": "31/07/2026",
+   "data_pubblicazione": "22/12/2026",
+   "link_completi": true,
+   "nome_file_principale": "480189_DIMUNIC-03rc26b516d.pdf",
+   "note": "TARIFFE INAPPLICABILI PER IL 2026 - PUBBLICATE OLTRE IL 28/10/26",
+   "numero_atto": "16",
+   "provincia": "RC",
+   "regione": "Calabria",
+   "tributo": "TARI",
+   "url_allegato_at1": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d8fdfa&nome=480189_DIMUNIC-03rc26b516d-at1.pdf",
+   "url_allegato_at2": "",
+   "url_allegato_at3": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d8fde6&nome=480189_DIMUNIC-03rc26b516d.pdf",
+   "url_variante_am": ""
+  },
   "D|2026|B519|388241_DIMUNIC-11cb26b519d.pdf": {
    "altri_allegati": "",
    "anno": "2026",
@@ -193618,6 +193638,26 @@
    "url_allegato_at2": "",
    "url_allegato_at3": "",
    "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d87e1c&nome=479934_DIMUNIC-20vr26i594d.pdf",
+   "url_variante_am": ""
+  },
+  "D|2026|I594|479942_DIMUNIC-20vr26i594d.pdf": {
+   "altri_allegati": "",
+   "anno": "2026",
+   "codice_catastale": "I594",
+   "comune": "SELVA DI PROGNO",
+   "data_atto": "18/06/2026",
+   "data_pubblicazione": "22/12/2026",
+   "link_completi": true,
+   "nome_file_principale": "479942_DIMUNIC-20vr26i594d.pdf",
+   "note": "TARIFFE TARI INAPPLICABILI PER IL 2026 - ADOTTATE OLTRE TERMINE ART. 3, COMMA 5-QUINQUIES, D.L. 228/2021 E PUBBLICATE OLTRE 28/10/26",
+   "numero_atto": "25",
+   "provincia": "VR",
+   "regione": "Veneto",
+   "tributo": "TARI",
+   "url_allegato_at1": "",
+   "url_allegato_at2": "",
+   "url_allegato_at3": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d8819a&nome=479942_DIMUNIC-20vr26i594d.pdf",
    "url_variante_am": ""
   },
   "D|2026|I595|396744_DIMUNIC-20pd26i595d.pdf": {
