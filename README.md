@@ -12,7 +12,8 @@ Formato di tutti i CSV: UTF-8, separatore `;`.
   - `tipo_utenza`: `domestica` (con `componenti` = numero di componenti), `domestica_agevolata` (riduzioni: compostaggio, AIRE, ...), `domestica_pertinenza`, `domestica_non_residenti`, `non_domestica` (con `categoria_codice`).
   - `quota_fissa` in euro al m² (`unita_quota_fissa = euro_mq`); `quota_variabile` in euro l'anno per le utenze domestiche (`euro_anno`) e in euro al m² per le non domestiche (`euro_mq`).
   - I numeri usano il punto (`0.2726`); le colonne `_raw` hanno il valore come scritto nella delibera (`0,2726`).
-  - `modalita_estrazione`: `tabella` (tabella del PDF), `testo` (righe di testo) o `ocr` (scansione), in ordine di affidabilità.
+  - `modalita_estrazione`: `tabella` (tabella del PDF), `testo` (righe di testo), `ocr_tabella` (tabella ricostruita da una scansione) o `ocr` (righe di testo di una scansione), in ordine di affidabilità.
+  - Scansioni (`ocr_tari.py`): una lettura veloce di tutte le pagine scansionate (fino a 40) trova quelle con le tariffe e quelle girate in orizzontale; le migliori 8 vengono raddrizzate, ripulite dalle linee della tabella e lette a 300 dpi, ricostruendo righe e colonne dalla posizione delle parole.
   - Vengono scartati i valori fuori scala (domestiche: quota fissa 0,03-3,5 €/m², quota variabile 5-1500 €/anno) e le serie lette da colonne sbagliate (numeri progressivi, numero di componenti, valori tutti interi). `serie_principale` = `si` indica, per ogni numero di componenti, la tariffa che continua la serie crescente 1→6 componenti: è quella da usare; le altre (`no`) sono letture alternative o tariffe di casi particolari.
 - `riepilogo_tariffe_tari_<anno>.csv`: una riga per delibera TARI elaborata, con link, esito e numero di tariffe trovate. `stato_estrazione`:
   - `ok`: tariffe lette;

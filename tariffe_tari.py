@@ -594,6 +594,11 @@ def tariffe_da_testo(testo: str) -> List[Dict[str, Any]]:
     testo = re.sub(r"(€\s?\d{1,3}) (,\d)", r"\1\2", testo)
     testo = re.sub(r"(€\s?\d) (\d{1,2},\d{3,})", r"\1\2", testo)
     risultati = _tariffe_da_testo_due_importi(testo)
+    # tariffe divise in due elenchi, prima la parte fissa e poi la parte variabile (un importo per riga)
+    gia_lette = {(r["tipo_utenza"], r["componenti"], r["categoria_codice"]) for r in risultati}
+    for r in tariffe_per_sezioni_quota(testo):
+        if (r["tipo_utenza"], r["componenti"], r["categoria_codice"]) not in gia_lette:
+            risultati.append(r)
     # le righe domestiche a più colonne servono solo dove la lettura a due importi non ha trovato
     # una tariffa plausibile per quel numero di componenti
     gia = {(r["tipo_utenza"], r["componenti"]) for r in risultati if r["tipo_utenza"].startswith("domestica") and plausibile(r)}
@@ -601,6 +606,77 @@ def tariffe_da_testo(testo: str) -> List[Dict[str, Any]]:
         if (r["tipo_utenza"], r["componenti"]) not in gia and plausibile(r):
             risultati.append(r)
     return risultati
+
+
+_RE_SEZIONE_FISSA = re.compile(r"\b(?:parte|quota|tariff[ae])\s+fiss[ae]\b", flags=re.IGNORECASE)
+_RE_SEZIONE_VARIABILE = re.compile(r"\b(?:parte|quota|tariff[ae])\s+variabil[ei]\b", flags=re.IGNORECASE)
+
+
+def tariffe_per_sezioni_quota(testo: str) -> List[Dict[str, Any]]:
+    """Tariffe scritte in due elenchi separati, con un solo importo per riga:
+        PARTE FISSA                       PARTE VARIABILE
+        a) una persona     0,23134        a) una persona     35,97566
+        101 Musei, ...     0,43754        101 Musei, ...      1,13221
+    Una voce vale solo se compare in entrambi gli elenchi (quota fissa e variabile)."""
+    sezione = ""
+    contesto = ""
+    valori: Dict[tuple, Dict[str, Any]] = {}
+    # righe lette prima di qualsiasi intestazione: se poi arriva "parte variabile" erano la parte fissa
+    # (l'intestazione "PARTE FISSA" letta male dall'OCR)
+    in_attesa: List[tuple] = []
+
+    def registra(sez: str, info: Dict[str, Any], etichetta: str, importo: str) -> None:
+        chiave = (info["tipo_utenza"], info["componenti"], info["categoria_codice"])
+        rec = valori.setdefault(chiave, {**info, "descrizione": etichetta, "quota_fissa": "", "quota_fissa_raw": "",
+                                         "quota_variabile": "", "quota_variabile_raw": "", "tariffa_totale": ""})
+        if not rec[f"quota_{sez}_raw"]:  # la prima lettura vale (righe ripetute più avanti nel documento)
+            rec[f"quota_{sez}"] = numero(importo)
+            rec[f"quota_{sez}_raw"] = importo
+
+    for riga in (re.sub(r"\s+", " ", r).strip() for r in testo.splitlines()):
+        # un'intestazione è una riga corta ("PARTE FISSA", "Tariffa variabile utenze domestiche"),
+        # non una frase della delibera che nomina la quota fissa
+        corta = len(riga) <= 60 and not _RE_IMPORTO.search(riga)
+        f = corta and _RE_SEZIONE_FISSA.search(riga)
+        v = corta and _RE_SEZIONE_VARIABILE.search(riga)
+        if f and not v:
+            sezione, contesto = "fissa", ""
+            in_attesa = []
+        elif v and not f:
+            if not sezione:
+                for voce in in_attesa:
+                    registra("fissa", *voce)
+            sezione, contesto = "variabile", ""
+            in_attesa = []
+        if re.search(r"non\s+dom", riga, flags=re.IGNORECASE):
+            contesto = "non_domestica"
+        elif re.search(r"domestic", riga, flags=re.IGNORECASE):
+            contesto = "domestica"
+        if len(riga) > 110 and not _RE_IMPORTO.search(riga):
+            in_attesa = []  # testo della delibera: le righe in attesa non erano un elenco di tariffe
+            continue
+        # importo letto dall'OCR senza la virgola in fondo alla riga: "0 68251", "010712"
+        riga = re.sub(r"(?<![\d,.])0\s?(\d{4,6})\s*$", r"0,\1", riga)
+        importi = _RE_IMPORTO.findall(riga)
+        if len(importi) != 1:
+            continue
+        etichetta = re.split(r"€|\d{1,4},\d", riga)[0].strip(" :-.")
+        etichetta = re.sub(r"^[a-h]\)\s*", "", etichetta)
+        if not etichetta:
+            continue
+        if _RE_COMPONENTI.search(etichetta):
+            info = _classifica_riga(etichetta, "domestica")
+        elif contesto != "domestica" and _RE_CATEGORIA_TESTO.match(etichetta):
+            info = _classifica_riga(etichetta, "non_domestica")
+        else:
+            continue
+        if not info["tipo_utenza"] or not (info["componenti"] or info["categoria_codice"]):
+            continue
+        if sezione:
+            registra(sezione, info, etichetta, importi[0])
+        else:
+            in_attesa.append((info, etichetta, importi[0]))
+    return [r for r in valori.values() if r["quota_fissa_raw"] and r["quota_variabile_raw"]]
 
 
 def _tariffe_da_testo_due_importi(testo: str) -> List[Dict[str, Any]]:

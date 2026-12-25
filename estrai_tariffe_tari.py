@@ -22,11 +22,16 @@ import tariffe_tari as tt
 MANIFEST_DIR = "manifest_tari"
 EXPORT_DIR = "export_tari"
 MAX_PAGINE_TABELLE = 60
-MAX_PAGINE_OCR = 15
-# 200 dpi: a 300 la lettura delle scansioni non migliorava e i tempi raddoppiavano
-OCR_DPI = 200
+# OCR in due passate: una lettura veloce (100 dpi) di tutte le pagine scansionate per trovare quelle con
+# le tariffe, poi la lettura completa (300 dpi, pagine raddrizzate, tabelle ricostruite) delle migliori
+MAX_PAGINE_LETTURA_RAPIDA = 40
+MAX_PAGINE_OCR = 8
+OCR_DPI_RAPIDO = 100
+OCR_DPI = 300
+# tempo massimo della lettura veloce per un file: oltre si leggono bene le pagine migliori trovate fin lì
+TEMPO_LETTURA_RAPIDA = 100
 # Tempo massimo per una delibera (documento e allegati): una delibera anomala non deve bloccare il blocco
-TEMPO_MASSIMO_DELIBERA = 300
+TEMPO_MASSIMO_DELIBERA = 480
 HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"}
 
 COLONNE_TARIFFE = [
@@ -37,11 +42,11 @@ COLONNE_TARIFFE = [
 ]
 # Versione del lettore delle tariffe (tariffe_tari.py + questo file). Va aumentata quando la lettura
 # migliora: le delibere lette con una versione precedente vengono rielaborate dai run successivi.
-VERSIONE_LETTORE = "7"
+VERSIONE_LETTORE = "8"
 # Versioni precedenti le cui letture restano valide quando la delibera ha già la serie delle tariffe
 # domestiche: la versione 6 aggiunge solo le righe domestiche a più colonne (Ka/Kb, codici del gestore,
 # variabile prima della fissa), quindi si rileggono solo le delibere che non le avevano.
-VERSIONI_VALIDE_CON_DOMESTICHE = {"5", "6"}
+VERSIONI_VALIDE_CON_DOMESTICHE = {"5", "6", "7"}
 
 COLONNE_RIEPILOGO = [
     "codice_catastale", "comune", "provincia", "regione", "anno", "numero_delibera", "data_delibera",
@@ -63,17 +68,38 @@ def _scarica(sess: requests.Session, url: str, dest: str) -> bool:
     return False
 
 
-def _ocr_pagine(path: str, numeri_pagina: List[int]) -> str:
-    """Testo OCR delle pagine indicate (1-based)."""
-    import pytesseract
-    from pdf2image import convert_from_path
+def _ocr_pagine(path: str, numeri_pagina: List[int]) -> tuple[str, List[List[List[str]]]]:
+    """OCR delle pagine scansionate indicate (1-based): testo e tabelle ricostruite.
 
-    parti = []
-    for n in numeri_pagina[:MAX_PAGINE_OCR]:
-        immagini = convert_from_path(path, dpi=OCR_DPI, first_page=n, last_page=n, thread_count=1)
-        for img in immagini:
-            parti.append(pytesseract.image_to_string(img, lang="ita", config="--psm 6"))
-    return tt.pulisci_ocr("\n".join(parti))
+    Prima una lettura veloce di tutte (fino a MAX_PAGINE_LETTURA_RAPIDA) per dare un punteggio
+    "sembra una pagina di tariffe" e trovare le pagine girate; poi lettura completa delle migliori.
+    """
+    from pdf2image import convert_from_path
+    import ocr_tari
+
+    inizio = time.time()
+    punteggi: List[tuple[int, int, int]] = []  # (punteggio, pagina, rotazione)
+    for n in numeri_pagina[:MAX_PAGINE_LETTURA_RAPIDA]:
+        if time.time() - inizio > TEMPO_LETTURA_RAPIDA:
+            break
+        for img in convert_from_path(path, dpi=OCR_DPI_RAPIDO, first_page=n, last_page=n, thread_count=1):
+            p, gradi = ocr_tari.lettura_rapida(img)
+            punteggi.append((p, n, gradi))
+    scelte = sorted(punteggi, reverse=True)[:MAX_PAGINE_OCR]
+    scelte = [s for s in scelte if s[0] >= 6] or scelte[:2]
+    def valuta(lettura: Dict[str, Any]) -> int:
+        trovate = [r for t in lettura["tabelle"] for r in tt.tariffe_da_tabella(t)]
+        trovate += tt.tariffe_da_testo(tt.pulisci_ocr(lettura["testo"]))
+        return sum(1 for r in trovate if tt.plausibile(r))
+
+    testi: List[str] = []
+    tabelle: List[List[List[str]]] = []
+    for _, n, gradi in sorted(scelte, key=lambda s: s[1]):
+        for img in convert_from_path(path, dpi=OCR_DPI, first_page=n, last_page=n, thread_count=1):
+            letta = ocr_tari.leggi_pagina(img, gradi=gradi, valuta=valuta)
+            testi.append(letta["testo"])
+            tabelle += letta["tabelle"]
+    return tt.pulisci_ocr("\n".join(testi)), tabelle
 
 
 def _tariffe_pdf(path: str) -> tuple[List[tuple[List[Dict[str, Any]], str]], str]:
@@ -107,14 +133,18 @@ def _tariffe_pdf(path: str) -> tuple[List[tuple[List[Dict[str, Any]], str]], str
             letture.append((da_tabelle, "tabella"))
             testo = "\n".join(testi_pagina)
     except Exception:
-        pagine_scansionate = list(range(1, MAX_PAGINE_OCR + 1))
+        pagine_scansionate = list(range(1, MAX_PAGINE_LETTURA_RAPIDA + 1))
 
     if len(re.sub(r"\s+", "", testo)) >= 200:
         letture.append((tt.tariffe_da_testo(testo), "testo"))
 
     if pagine_scansionate:
         try:
-            testo_ocr = _ocr_pagine(path, pagine_scansionate)
+            testo_ocr, tabelle_ocr = _ocr_pagine(path, pagine_scansionate)
+            da_tabelle_ocr: List[Dict[str, Any]] = []
+            for tabella in tabelle_ocr:
+                da_tabelle_ocr += tt.tariffe_da_tabella(tabella)
+            letture.append((da_tabelle_ocr, "ocr_tabella"))
             letture.append((tt.tariffe_da_testo(testo_ocr), "ocr"))
             testo = f"{testo}\n{testo_ocr}"
         except Exception:
@@ -204,7 +234,7 @@ def _elabora_delibera(atto: Dict[str, Any]) -> Dict[str, Any] | None:
             letture += [(url, righe, metodo) for righe, metodo in letture_file]
             testi.append(testo_file)
         # prima le letture da tabella, più affidabili: a parità di voce vincono sul testo
-        letture.sort(key=lambda x: {"tabella": 0, "testo": 1, "ocr": 2}.get(x[2], 3))
+        letture.sort(key=lambda x: {"tabella": 0, "testo": 1, "ocr_tabella": 2, "ocr": 3}.get(x[2], 4))
         for url, righe, metodo in letture:
             for r in righe:
                 if not r.get("quota_fissa") and not r.get("quota_variabile"):
@@ -221,7 +251,7 @@ def _elabora_delibera(atto: Dict[str, Any]) -> Dict[str, Any] | None:
                 if metodo != "tabella" and (r["tipo_utenza"], voce) in voci_da_tabella:
                     continue
                 visti.add(chiave)
-                if metodo == "tabella":
+                if metodo in ("tabella", "ocr_tabella"):
                     voci_da_tabella.add((r["tipo_utenza"], voce))
                 tariffe.append({**r, "file_fonte": url, "modalita_estrazione": metodo})
                 metodi.append(metodo)
