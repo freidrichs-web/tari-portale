@@ -1,0 +1,119 @@
+===== pagina 7: testo =====
+- l’art. 1, comma 683, della Legge 27 dicembre 2013, n. 147, che prevede l’approvazione da parte
+del Consiglio Comunale delle tariffe del tributo da applicare alle utenze domestiche e non
+domestiche per ciascun anno solare, definite nelle componenti della quota fissa e della quota
+variabile, in conformità al Piano Economico Finanziario relativo al servizio per l’anno medesimo;
+Richiamata la delibera Arera n. 386/2023/R/rif la quale ha introdotto a decorrere dal 1° gennaio 2024
+le seguenti componenti perequative unitarie che si applicano a tutte le utenze del servizio di gestione dei
+rifiuti urbani in aggiunta al corrispettivo dovuto per la TARI o per la tariffa corrispettiva:
+a) 𝑈𝑅1, per la copertura dei costi di gestione dei rifiuti accidentalmente pescati e dei rifiuti
+volontariamente raccolti, pari, per l’anno 2024, ad € 0,10 per utenza per anno;
+b) 𝑈𝑅2, per la copertura delle agevolazioni riconosciute per eventi eccezionali e calamitosi, pari, per
+l’anno 2024, ad € 1,50 per utenza per anno;
+Vista la delibera 133/2025/R/rif con cui ARERA ha dato attuazione al riconoscimento del “bonus sociale
+rifiuti” agli utenti domestici del servizio di gestione integrata dei rifiuti urbani in condizioni economico
+sociale disagiate, in attuazione dell’articolo 57/bis del decreto-legge 124/19 e del DPCM 21 gennaio 2025,
+n. 24. Il “bonus sociale per i rifiuti” è la misura prevista dal decreto del Presidente del Consiglio dei
+Ministri del 21 gennaio 2025, n. 24 pubblicato nella Gazzetta Ufficiale del 13 marzo 2025. In analogia a
+quanto previsto dai bonus elettrico, gas e idrico l’agevolazione è riconosciuta agli utenti, ai nuclei familiari
+in condizioni di effettivo e documentato disagio sociale, con un ISEE (indicatore di situazione economica
+equivalente) non superiore a 9.530 euro, elevato a 20.000 euro nel caso di nuclei familiari con almeno
+quattro figli a carico. Tali valori soglia saranno aggiornati dall’Autorità con cadenza triennale.
+L’agevolazione consiste generalmente in una riduzione del 25 per cento della tassa sui rifiuti TARI. Il
+bonus è riconosciuto a decorrere dal 1° gennaio 2025 e sarà l’INPS a fornire ai Comuni i dati relativi agli
+ISEE validi per l’individuazione dei beneficiari. L’introduzione del bonus sociale rifiuti ha portato alla
+creazione di una nuova componente tariffaria, denominata UR3, a, destinata a coprire le agevolazioni
+tariffarie per gli utenti domestici in condizioni economico-sociale disagiate. Questa componente si
+aggiunge alle precedenti UR1 e UR2”, a che coprono rispettivamente i costi per la gestione dei rifiuti
+accidentalmente pescati e raccolti volontariamente, e quelli derivanti da eventi eccezio0nali e calamitosi.
+La componente tariffaria UR3 per il finanziamento del bonus sociale rifiuti è fissata a 6 euro per utenza.
+Questa somma verrà applicata a tutte le utenze e servirà a coprire le agevolazioni previste per le famiglie
+in condizioni economico sociale disagiate.
+Dato atto che l’istituzione delle suddette compone
+----- pagina 7, tabella 1 (1 righe) -----
+Richiamat | a la | delibera | Arera | n. | 386/2023/R/rif | la | quale | ha | introdotto | a | decorrere | dal | 1° | gennaio | 2024
+----- pagina 7, tabella 2 (1 righe) -----
+le | seguenti c | omponenti | perequative | unitarie | che | si | applicano | a | tutte | le | utenze | del | servizio d | i gestione | dei
+----- pagina 7, tabella 3 (1 righe) -----
+rifiuti | urbani | in | aggiunta | al |  | corrispettivo |  | dovuto | pe | r | la |  | TARI | o | per | la |  | tariffa | 
+----- pagina 7, tabella 4 (1 righe) -----
+a) | 𝑈𝑅 | 1, | pe | r | la |  | copertura |  | de | i | costi |  | di | gestione |  | dei | r | ifiut | i | accidentalmente |  | pescati | e |  | dei |  | rifiuti
+----- pagina 7, tabella 5 (1 righe) -----
+volontariament | e r | accolti | , pari, | per | l’anno |  | 2024, | ad | € |  | 0,10 | per | utenza |  | per | anno;
+----- pagina 7, tabella 6 (1 righe) -----
+b) | 𝑈𝑅 | 2, | per | la | copertura |  | delle | agevolazioni | r | iconosciute | pe | r | eventi | eccezionali |  | e | calamitosi, |  | pari, | per
+----- pagina 7, tabella 7 (1 righe) -----
+l’anno | 2024, | ad | € | 1,50 p | er |  | utenza | per |  | anno
+===== pagina 9: testo =====
+ la tariffa è composta da una quota fissa, determinata in relazione alle componenti essenziali del costo
+del servizio, riferite agli investimenti per le opere e relativi ammortamenti e da una quota variabile,
+rapportata alla quantità e qualità dei rifiuti conferiti, alle modalità del servizio fornito e all’entità dei costi
+di gestione, in modo che sia assicurata la copertura integrale dei costi d’investimento e di esercizio
+compresi i costi di smaltimento;
+ per la determinazione delle tariffe al mq delle utenze domestiche e delle utenze non domestiche è
+necessario disporre dei seguenti elementi:
+- il costo fisso e variabile, da coprire con il gettito della tariffa;
+- la percentuale di imputazione, fra le utenze domestiche e non domestiche, del costo da coprire
+con la tariffa;
+- i criteri quantitativi e qualitativi di determinazione della produzione dei rifiuti e i relativi
+coefficienti specifici Ka e Kb (relativa alle utenze domestiche) e Kc e Kd (relativi alle utenze non
+domestiche) all’interno dei parametri fissati dal DPR 158/99;
+Richiamate:
+- l’art. 7 della deliberazione ARERA n. 363/2021 che prevede in particolare la validazione del piano
+finanziario da parte dell’Ente territorialmente competente o da un soggetto dotato di profili
+adeguati di terzietà rispetto al gestore del servizio rifiuti e la trasmissione ad ARERA, dopo che
+l’Ente territorialmente competente ha assunto le pertinenti determinazioni, per la definitiva
+approvazione. In attesa di quest’ultima, si applicano quali prezzi massimi del servizio di gestione
+dei rifiuti, quelli determinati dall’Ente territorialmente competente;
+- La determinazione n. 109 del 22/07/2026 del responsabile del servizio finanziario e i relativi
+allegati, con la quale è stato approvato lo schema contabile inziale denominato “PEF grezzo” dal
+Comune contenente i costi operativi e gli investimenti relativi all’anno di riferimento Mtr-3;
+- La determinazione n. 104 del 22/07/2026 del responsabile dei servizi tecnici con la quale è stata
+effettuata la validazione dei dati contenuti all’interno dello schema contabile iniziale;
+Preso atto che occorre prevedere la copertura integrale dei costi del servizio integrato dei rifiuti per
+l’anno 2026, procedendo pertanto all’approvazione delle tariffe TARI da applicare per tale anno,
+considerando che il costo complessivo del servizio sostenuto per lo stesso anno, così come previsto dal
+PEF 2026/2029, inserito nel precedente ordine del giorno ammonta a €. 986.216,19 di cui €.
+678.669,42 per Costi Variabili e €. 307.546,77 per Costi Fissi;
+Considerato che per la determinazione delle tariffe, le utenze sono suddivise in due macrocategorie:
+utenze domestiche ed utenze non domestiche;
+Tenuto conto che le utenze domestiche sono a loro volta suddivise in 6 (sei) sottocategorie definite in
+base al numero dei componenti del nucleo familiare, mentre le utenze non domestiche sono suddivise a
+seconda che la popolazione residente sia superiore o inferiore a 5.000 abitanti, in 30 (
+===== pagina 10: testo =====
+coefficienti di produttività quantitativa e qualitativa di rifiuti, avvalendosi della possibilità di applicare le
+semplificazioni sopra ricordate;
+Atteso che il metodo MTR-3 non si esprime sul concreto metodo di calcolo delle tariffe cosicché, per tale
+aspetto, resta applicabile il D.P.R. n. 158/1999, ossia il metodo normalizzato (MNR), ancorato su
+coefficienti potenziali di produzione del rifiuto, da applicare in assenza di un sistema di monitoraggio
+realizzato sullo specifico territorio;
+Dato atto che la superficie assoggettabile al tributo “è costituita da quella calpestabile dei locali e delle
+aree suscettibili di produrre rifiuti urbani e assimilati”;
+Ritenuto, dunque, che anche con il MTR-3, i parametri per la determinazione delle tariffe TARI
+rimangono la superficie di riferimento per ogni utenza e la correlata produzione media, salvo sia possibile
+individuare il rifiuto conferito dalle diverse utenze, secondo la modalità puntuale;
+Visti i chiarimenti applicativi forniti da ARERA con cui ha precisato che occorre considerare a valle del PEF
+le seguenti poste:
+a) le entrate relative al contributo del MIUR, di cui all’art. 33-bis del D.L. n. 248/07;
+b) le riscossioni derivanti dall’attività di contrasto all’evasione TARI;
+c) le entrate derivanti da procedure sanzionatorie;
+d) eventuali partite stabilite dall’Ente territorialmente competente;
+Considerato che a decorrere dall’anno 2025 sono da considerare poste a valle del PEF anche le
+componenti perequative Ur1, Ur2 e Ur3, come sopra illustrate;
+Ritenuto pertanto di utilizzare così come da sempre, per la determinazione delle tariffe dell’anno 2026,
+relative al prelievo sui rifiuti TARI, per le utenze domestiche i coefficienti Ka (coefficiente di adattamento
+che tiene conto della reale distribuzione delle superfici degli immobili in funzione del numero dei
+componenti il nucleo familiare) e Kb (coefficiente proporzionale di produttività per utenza domestica in
+funzione del numero dei componenti del nucleo familiare) e per le utenze non domestiche i coefficienti Kc
+(coefficiente proporzionale di produzione che tiene conto della quantità potenziale di produzione di rifiuto
+connesso alla tipologia di attività) e Kd (coefficiente potenziale di produzione in Kg/anno che tiene conto
+della quantità di rifiuto minima e massima connessa alla tipologia di attività);
+Dando atto che:
+- i suddetti coefficienti rientrano tra i minimi e i massimi indicati nelle tabelle allegate al
+regolamento di cui al decreto del Presidente della Repubblica n° 158 del 1999;
+- le tariffe risultanti da detta elaborazione rispettano le prescrizioni adottate da Arera con i propri
+provvedimenti;
+Considerato anche che ARERA, al fine dell’approvazione del PEF dovrà verificare la coerenza regolatoria
+delle determinazioni da parte dell’Ente Territorialmente Competente (ETC) o del Comune in sua
+mancanza, sulla base della documentazione trasmessa;
+Ribadito che spetta ad ARERA, il compito di approvare le predisposizioni tariffarie come d

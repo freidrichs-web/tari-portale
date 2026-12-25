@@ -1,0 +1,261 @@
+===== pagina 12: testo =====
+AGER PUGLIA
+5 Valutazioni di competenza dell’Ente territorialmente competente (ETC)
+Conclusa l’attività di validazione dei dati trasmessi dai gestori, descritta nella sezione precedente,
+l’Ente Territorialmente Competente ha proceduto alle determinazioni di propria competenza ai fini
+della predisposizione del Piano Economico Finanziario (PEF) per il terzo periodo regolatorio 2026-
+a 2029, in conformità alle disposizioni contenute nella Deliberazione ARERA n. 397/2025/R/RIF e
+z
+n
+e nella Determina n. 1/DTAC/2025.
+t
+r
+a
+p In particolare, l’attività istruttoria svolta dall’ETC ha riguardato la definizione dei parametri e dei
+n
+i coefficienti necessari alla determinazione del limite alla crescita annuale delle entrate tariffarie, con
+6
+2 specifico riferimento al coefficiente di recupero della produttività (X), al coefficiente di
+0
+2
+- potenziamento del servizio (Ka) e al coefficiente 𝐶𝑅𝐼𝑎 volto a tener conto dei maggiori oneri
+7
+0
+- conseguenti alla dinamica inflattiva delle annualità pregresse, nel rispetto dei criteri e degli intervalli
+5
+2 di valorizzazione stabiliti dall’Autorità.
+l
+e
+d
+L’ETC ha inoltre provveduto alla valutazione delle componenti previsionali di costo ammissibili ,
+6
+1 7 alla verifica della corretta determinazione degli ammortamenti delle immobilizzazioni, alla
+4
+0 0 valorizzazione del fattore di sharing b , nonché alla quantificazione e gestione delle componenti di
+0
+conguaglio maturate nelle annualità pregresse.
+.
+n
+o t Le attività istruttorie sono state infine integrate dalle valutazioni necessarie a verificare il
+r
+p mantenimento dell’equilibrio economico-finanziario della gestione, assicurando la sostenibilità del
+i
+t servizio e la corretta copertura dei costi riconosciuti per ciascun ambito tariffario.
+u
+i
+f
+i Le determinazioni adottate dall'ETC nell'ambito di ciascuna delle attività sopra richiamate sono r
+e illustrate nei paragrafi che seguono, con indicazione dei criteri e delle motivazioni sottostanti alle
+n
+o
+i scelte effettuate, in conformità con l'obbligo di motivazione previsto dalla normativa regolatoria
+t
+s
+e vigente.
+g
+i
+d
+5.1 Limite alla crescita annuale delle entrate tariffarie
+o
+i
+z
+v i Ai sensi dell'art. 4 del MTR-3, in ciascun anno del periodo regolatorio 2026-2029, il limite alla
+r
+e crescita delle entrate tariffarie è definito dalla seguente formula:
+s
+l
+i
+r
+e
+p
+i
+a
+l
+g dove: il parametro 𝜌𝑎 rappresenta il limite massimo di incremento percentuale annuale delle entrate u
+P
+tariffarie e, ai sensi del comma 4.2 del MTR-3, è determinato dalla seguente formula:
+e
+n
+o
+i
+g
+e
+R
+a
+l l Dove:
+e
+d • 𝑅𝑃𝐼𝑎 rappresenta l’incremento tariffario riconosciuto in ragione della variazione dell’indice
+e
+l dei prezzi al consumo nell’anno a, fissato dall’Autorità nella misura dell’1,9%, ai sensi della
+a
+i
+r Deliberazione ARERA n. 480/2025/R/ri;
+o
+t
+i • 𝑋𝑎 rappresenta il coefficiente di recupero della produttività, determinato dall’ETC ai sensi
+r
+r
+e dell’art. 6 del MTR-3 all’interno dell’intervallo compreso tra lo 0,1% e lo 0,5%
+===== pagina 18: testo =====
+AGER PUGLIA
+Parametro 2026 2027 2028 2029
+CUeff,a-2 / Bencha-2 0,968 0,987 1,035 1,085
+Obiettivi programmati dall'ETC Consolidamento Consolidamento Consolidamento Consolidamento
+Schema regolatorio Schema II Schema II Schema II Schema I
+Valore massimo Ka 5,0000% 5,0000% 5,0000% 3,0000%
+Kcom,a 0,0000% 0,0000% 0,0000% 0,0000%
+a
+z Kreg,a 2,2427% 0,8565% 3,0000% 3,0000%
+n
+t e Ka 2,2427% 0,8565% 3,0000% 3,0000%
+r
+a
+p
+n
+i
+6
+2
+0
+2
+-
+0 7 5.1.3 Coefficiente CRI
+-
+5
+2
+Ai sensi dell’art. 5.3 del MTR-3, l’Ente Territorialmente Competente può valorizzare, nell’ambito
+l
+e
+d del parametro ρa, il coefficiente CRIa, finalizzato a riconoscere gli effetti dei maggiori oneri sostenuti
+6
+7 dai gestori in conseguenza della dinamica inflattiva registrata nel biennio 2022-2023 e non
+1
+4
+0 integralmente intercettati nelle precedenti predisposizioni tariffarie. La valorizzazione di tale
+0
+0 coefficiente è soggetta al vincolo previsto dal Metodo, secondo cui il valore di CRIa non può eccedere
+.
+n l’80% del coefficiente di potenziamento del servizio Ka, ossia:
+t
+o
+r
+p 𝐶𝑅𝐼𝑎 ≤ 0,8 ⋅ 𝐾𝑎.
+i
+t
+u In coerenza con tale impostazione e nell'ambito delle interlocuzioni svolte con i gestori è stata
+i
+f
+i pertanto condivisa l'opportunità di assumere un valore per la componente CRIa pari all’incidenza
+r
+e della componente COANT dell’anno a (se introdotta) rispetto al valore delle entrate tariffarie
+n
+i o dell’anno a-1.
+t
+s
+g e La scelta adottata risulta coerente con gli obiettivi di gradualità e sostenibilità tariffaria perseguiti dal
+d i MTR-3:
+o
+z i Parametro 2026 2027 2028 2029
+i
+v Componente COant dell'anno a (€) 9.073,44 26.913,61 0,00 0,00
+r
+s e ΣTa-1 (€) 1.198.083,61 1.255.591,63 1.315.860,03 1.379.021,31
+l Incidenza COant / ΣTa-1 0,7573% 2,1435% 0,0000% 0,0000%
+i
+r Valore massimo ammissibile 1,7941% 0,6852% 2,0000% 0,0000%
+e
+p nell'ambito del quadrante
+i a CRIa 0,7573% 2,1435% 0,0000% 0,0000%
+l
+g u
+P
+e
+o
+n
+i
+g
+e
+R 5.2 Costi operativi incentivanti (COnewexp e COIexp)
+a
+l
+l
+e Ai sensi dell’art. 10 del MTR-3, approvato con Deliberazione ARERA n. 367/2025/R/rif, i Costi
+d
+e Operativi Incentivanti (COI) rappresentano componenti tariffarie di natura eccezionale e aggiuntiva
+l
+a
+i rispetto ai costi operativi ordinariamente riconosciuti dal Metodo, sulla base dei costi desumibili dalle
+r
+t o fonti contabili obbligatorie. Tali componenti sono finalizzate a sostenere e incentivare interventi
+i
+r r specifici di miglioramento, potenziamento e sviluppo del servizio che producano benefici concreti e
+e
+T misurabili per gli utenti e per il sistema di gestione dei rifiuti urbani, contribuendo al conseguimento
+a
+i degli obiettivi di qualità tecnica, qualità contrattuale, sostenibilità ambientale ed efficientamento
+z
+n
+e previsti dalla regolazione di settore. La disciplina dei Costi Operativi Incentivanti trova fondamento
+g
+A
+nell’esigenza di consentire ai gestori di affrontare processi di evoluzione organizzativa e operativa
+che comportano maggiori oneri non riconducibili alla gestione ordinaria, g
+----- pagina 18, tabella 1 (8 righe) -----
+Parametro | 2026 | 2027 | 2028 | 2029
+CUeff,a-2 / Bencha-2 | 0,968 | 0,987 | 1,035 | 1,085
+Obiettivi programmati dall'ETC | Consolidamento | Consolidamento | Consolidamento | Consolidamento
+Schema regolatorio | Schema II | Schema II | Schema II | Schema I
+Valore massimo Ka | 5,0000% | 5,0000% | 5,0000% | 3,0000%
+Kcom,a | 0,0000% | 0,0000% | 0,0000% | 0,0000%
+Kreg,a | 2,2427% | 0,8565% | 3,0000% | 3,0000%
+Ka | 2,2427% | 0,8565% | 3,0000% | 3,0000%
+----- pagina 18, tabella 2 (6 righe) -----
+Parametro | 2026 | 2027 | 2028 | 2029
+Componente COant dell'anno a (€) | 9.073,44 | 26.913,61 | 0,00 | 0,00
+ΣTa-1 (€) | 1.198.083,61 | 1.255.591,63 | 1.315.860,03 | 1.379.021,31
+Incidenza COant / ΣTa-1 | 0,7573% | 2,1435% | 0,0000% | 0,0000%
+Valore massimo ammissibile⏎nell'ambito del quadrante | 1,7941% | 0,6852% | 2,0000% | 0,0000%
+CRIa | 0,7573% | 2,1435% | 0,0000% | 0,0000%
+===== pagina 29: testo =====
+AGER PUGLIA
+PEF 2026-2029
+Costi del/i gestore/i
+diverso/i dal Comune
+Costi dell’attività di raccolta e trasporto dei rifiuti urbani indifferenziati CRT 45.579
+Costi dell’attività di trattamento e smaltimento dei rifiuti urbani CTS 18.929
+Costi dell’attività di trattamento e recupero dei rifiuti urbani CTR 37.944
+Costi dell’attività di raccolta e trasporto delle frazioni differenziate CRD 304.979
+exp - Costi operativi variabili previsionali di cui all'articolo 17.2 del MTR-3 CTS∆ TV
+EXP - Costi operativi variabili previsionali di cui all'articolo 17.3 del MTR-3 CO 116,TV
+EXP - Costi operativi variabili previsionali di cui all'articolo 17.4 del MTR-3 CQ TV
+6.771 Costi operativi variabili previsionali di cui all'articolo 17.5 del MTR-3 COANT,TV
+EXP - Costi operativi incentivanti sistematici variabili di cui all'articolo 10 del MTR-3 COnew TV
+EXP - Costi operativi incentivanti non sistematici variabili di cui all'articolo 10 del MTR-3 COI TV
+Fattore di Sharing b 0,55
+Proventi della vendita di materiale ed energia derivante da rifiuti AR -
+- Ricavi derivanti dai corrispettivi riconosciuti dai sistemi collettivi di compliance ARsc
+- Ricavi derivanti dai corrispettivi riconosciuti dal dai sistemi collettivi di compliance dopo sharing b(AR + AR ) a sc,a
+- Componente a conguaglio relativa ai costi variabili RCtotTV
+- di cui quote pregresse recuperate nell'anno a - quota variabile RC∆(T-Tmax)pre,TV,a
+Oneri relativi all'IVA indetraibile - PARTE VARIABILE
+∑TVa totale delle entrate tariffarie relative alle componenti di costo variabile dopo le detrazioni di cui al. Art, 4.5 Del. 397/2025/R / R i f 414.201
+Costi dell’attività di spazzamento e di lavaggio CSL 64.163
+Costi per l’attività di gestione delle tariffe e dei rapporti con gli utenti CARC 5.186
+Costi generali di gestione CGG 146.499
+Costi relativi alla quota di crediti inesigibili CCD -
+523 Altri costi COAL
+Costi comuni CC 152.208
+Ammortamenti Amm 3.651
+Accantonamenti Acc -
+- di cui costi di gestione post-operativa delle discariche -
+- di cui per crediti -
+- di cui per rischi e oneri previsti da normativa di settore e/o dal contratto di affidamento -
+- di cui per altri non in eccesso rispetto a norme tributarie -
+Remunerazione del capitale investito netto R -
+1 Remunerazione delle immobilizzazioni in corso RLIC
+- Costi d'uso del capitale di cui all'art. 13.11 del MTR-3 CKproprietari
+Costi d'uso del capitale CK 3.653
+EXP - Costi operativi fissi previsionali di cui all'articolo 17.3 del MTR-3 CO 116,TF EXP - Costi operativi fissi previsionali di cui all'articolo 17.4 del MTR-3 CQ TF
+2.303 Costi operativi variabili previsionali di cui all'articolo 17.5 del MTR-3 CO , ANTTV
+EXP - Costi operativi incentivanti fissi di cui all'articolo 10 del MTR-3 COnew TV
+EXP - Costi operativi incentivanti fissi di cui all'articolo 10 del MTR-3 COI TF - Componente a conguaglio relativa ai costi fissi RCtotTF - di cui quote pregresse recuperate nell'anno a - quota fissa RC∆(T-Tmax)pre,TF,a
+Oneri relativi all'IVA indetraibile

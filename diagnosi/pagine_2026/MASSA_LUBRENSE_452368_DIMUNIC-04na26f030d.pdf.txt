@@ -1,0 +1,49 @@
+===== pagina 18: testo =====
+PEF 2026-2029
+2026 2027 2028 2029 Post 2029
+Massa Lubrense Massa Lubrense Massa Lubrense Massa Lubrense Massa Lubrense
+dCivoesrtsio d/ei ld/ai gl Cesotomruen/ie del/i CCoomstiu ne/i C iRcUlo ( TinOteT gPrEaFt)o dCivoesrtsio d/ei ld/ai gl Cesotomruen/ie del/i CCoomstiu ne/i C iRcUlo ( TinOteT gPrEaFt)o dCivoesrtsio d/ei ld/ai gl Cesotomruen/ie del/i CCoomstiu ne/i C iRcUlo ( TinOteT gPrEaFt)o dCivoesrtsio d/ei ld/ai gl Cesotomruen/ie del/i CCoomstiu ne/i C iRcUlo ( TinOteT gPrEaFt)o dCivoesrtsio d/ei ld/ai gl Cesotomruen/ie del/i CCoomstiu ne/i C iRcUlo ( TinOteT gPrEaFt)o
+Costi dell’attività di raccolta e trasporto dei rifiuti urbani indifferenziati CRT 1 84.310 - 1 84.310 1 85.214 - 1 85.214 1 85.214 - 1 85.214 1 85.214 - 1 85.214
+Costi dell’attività di trattamento e smaltimento dei rifiuti urbani CTS - 3 45.230 3 45.230 - 3 38.461 3 38.461 - 3 38.461 3 38.461 - 3 38.461 3 38.461
+Costi dell’attività di trattamento e recupero dei rifiuti urbani CTR - 5 75.897 5 75.897 - 5 64.605 5 64.605 - 5 64.605 5 64.605 - 5 64.605 5 64.605
+Costi dell’attività di raccolta e trasporto delle frazioni differenziate CRD 1 .193.473 1 8.768 1 .212.241 1 .199.323 1 8.400 1 .217.723 1 .199.323 1 8.400 1 .217.723 1 .199.323 1 8.400 1 .217.723
+Costi operativi variabili previsionali di cui all'articolo 17.2 del MTR-3 CTS(cid:168)expTV - - - - - - - - - - - -
+Costi operativi variabili previsionali di cui all'articolo 17.3 del MTR-3 COEXP116,TV - - - - - - - - - - - -
+Costi operativi variabili previsionali di cui all'articolo 17.4 del MTR-3 CQEXPTV - - - - - - - - - - - -
+Costi operativi variabili previsionali di cui all'articolo 17.5 del MTR-3 COANT,TV - - - - - - - - - - - -
+Costi operativi incentivanti sistematici variabili di cui all'articolo 10 del MTR-3 COnewEXPTV - - - - - - - - - - - -
+Costi operativi incentivanti non sistematici variabili di cui all'articolo 10 del MTR-3 COIEXPTV - - - - - - - - - - - -
+Fattore di Sharing b 0 ,70 0 ,70 0 ,70 0 ,70 0 ,70 0 ,70 0 ,70 0 ,70 0 ,70 0 ,70 0 ,70 0 ,70
+Proventi della vendita di materiale ed energia derivante da rifiuti AR - 4 9.768 4 9.768 - 4 8.792 4 8.792 - 4 8.792 4 8.792 - 4 8.792 4 8.792
+Ricavi derivanti dai corrispettivi riconosciuti dai sistemi collettivi di compliance ARsc - 2 54.760 2 54.760 - 2 49.765 2 49.765 - 2 49.765 2 49.765 - 2 49.765 2 49.765
+Ricavi derivanti dai corrispettivi riconosciuti dal dai sistemi collettivi di compliance dopo sharing b(ARa + ARsc,a) - 2 13.170 2 13.170 - 2 08.990 2 08.990 - 2 08.990 2 08.990 - 2 08.990 2 08.990
+Componente a conguaglio relativa ai costi variabili RCtotTV - - - - - - - - - - - -
+di cui quote pregresse recuperate nell'anno a - quota variabile RC(cid:168)(T-Tmax)pre,TV,a - - - - - - - - - - - - - - -
+Oneri relativi all'IVA indetraibile - PARTE VARIABILE 1 23.973 1 23.973 1 23.973 1 23.973 1 23.973 1 23.973 1 23.973 1 23.973
+(cid:153)TVa totale delle entrate tariffarie relative alle componenti di costo variabile dopo le detrazioni di cui al. Art, 4.5 Del. 397/2025/R/R
+----- pagina 18, tabella 1 (78 righe) -----
+PEF 2026-2029 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | 2026 |  |  | 2027 |  |  | 2028 |  |  | 2029 |  |  | Post 2029 |  | 
+ |  | Massa Lubrense |  |  | Massa Lubrense |  |  | Massa Lubrense |  |  | Massa Lubrense |  |  | Massa Lubrense |  | 
+ |  | dCivoesrtsio d/ei ld/ai gl Cesotomruen/ie | del/i CCoomstiu ne/i | C iRcUlo ( TinOteT gPrEaFt)o | dCivoesrtsio d/ei ld/ai gl Cesotomruen/ie | del/i CCoomstiu ne/i | C iRcUlo ( TinOteT gPrEaFt)o | dCivoesrtsio d/ei ld/ai gl Cesotomruen/ie | del/i CCoomstiu ne/i | C iRcUlo ( TinOteT gPrEaFt)o | dCivoesrtsio d/ei ld/ai gl Cesotomruen/ie | del/i CCoomstiu ne/i | C iRcUlo ( TinOteT gPrEaFt)o | dCivoesrtsio d/ei ld/ai gl Cesotomruen/ie | del/i CCoomstiu ne/i | C iRcUlo ( TinOteT gPrEaFt)o
+ | Costi dell’attività di raccolta e trasporto dei rifiuti urbani indifferenziati CRT | 1 84.310 | - | 1 84.310 | 1 85.214 | - | 1 85.214 | 1 85.214 | - | 1 85.214 | 1 85.214 | - | 1 85.214 |  |  | 
+ | Costi dell’attività di trattamento e smaltimento dei rifiuti urbani CTS | - | 3 45.230 | 3 45.230 | - | 3 38.461 | 3 38.461 | - | 3 38.461 | 3 38.461 | - | 3 38.461 | 3 38.461 |  |  | 
+ | Costi dell’attività di trattamento e recupero dei rifiuti urbani CTR | - | 5 75.897 | 5 75.897 | - | 5 64.605 | 5 64.605 | - | 5 64.605 | 5 64.605 | - | 5 64.605 | 5 64.605 |  |  | 
+ | Costi dell’attività di raccolta e trasporto delle frazioni differenziate CRD | 1 .193.473 | 1 8.768 | 1 .212.241 | 1 .199.323 | 1 8.400 | 1 .217.723 | 1 .199.323 | 1 8.400 | 1 .217.723 | 1 .199.323 | 1 8.400 | 1 .217.723 |  |  | 
+ | Costi operativi variabili previsionali di cui all'articolo 17.2 del MTR-3 CTS(cid:168)expTV | - | - | - | - | - | - | - | - | - | - | - | - |  |  | 
+ | Costi operativi variabili previsionali di cui all'articolo 17.3 del MTR-3 COEXP116,TV | - | - | - | - | - | - | - | - | - | - | - | - |  |  | 
+ | Costi operativi variabili previsionali di cui all'articolo 17.4 del MTR-3 CQEXPTV | - | - | - | - | - | - | - | - | - | - | - | - |  |  | 
+ | Costi operativi variabili previsionali di cui all'articolo 17.5 del MTR-3 COANT,TV | - | - | - | - | - | - | - | - | - | - | - | - |  |  | 
+ | Costi operativi incentivanti sistematici variabili di cui all'articolo 10 del MTR-3 COnewEXPTV | - | - | - | - | - | - | - | - | - | - | - | - |  |  | 
+ | Costi operativi incentivanti non sistematici variabili di cui all'articolo 10 del MTR-3 COIEXPTV | - | - | - | - | - | - | - | - | - | - | - | - |  |  | 
+ | Fattore di Sharing b | 0 ,70 | 0 ,70 | 0 ,70 | 0 ,70 | 0 ,70 | 0 ,70 | 0 ,70 | 0 ,70 | 0 ,70 | 0 ,70 | 0 ,70 | 0 ,70 |  |  | 
+ | Proventi della vendita di materiale ed energia derivante da rifiuti AR | - | 4 9.768 | 4 9.768 | - | 4 8.792 | 4 8.792 | - | 4 8.792 | 4 8.792 | - | 4 8.792 | 4 8.792 |  |  | 
+ | Ricavi derivanti dai corrispettivi riconosciuti dai sistemi collettivi di compliance ARsc | - | 2 54.760 | 2 54.760 | - | 2 49.765 | 2 49.765 | - | 2 49.765 | 2 49.765 | - | 2 49.765 | 2 49.765 |  |  | 
+ | Ricavi derivanti dai corrispettivi riconosciuti dal dai sistemi collettivi di compliance dopo sharing b(ARa + ARsc,a) | - | 2 13.170 | 2 13.170 | - | 2 08.990 | 2 08.990 | - | 2 08.990 | 2 08.990 | - | 2 08.990 | 2 08.990 |  |  | 
+ | Componente a conguaglio relativa ai costi variabili RCtotTV | - | - | - | - | - | - | - | - | - | - | - | - |  |  | 
+ | di cui quote pregresse recuperate nell'anno a - quota variabile RC(cid:168)(T-Tmax)pre,TV,a | - | - | - | - | - | - | - | - | - | - | - | - | - | - | -
+ | Oneri relativi all'IVA indetraibile - PARTE VARIABILE |  | 1 23.973 | 1 23.973 |  | 1 23.973 | 1 23.973 |  | 1 23.973 | 1 23.973 |  | 1 23.973 | 1 23.973 |  |  | 
+ | (cid:153)TVa totale delle entrate tariffarie relative alle componenti di costo variabile dopo le detrazioni di cui al. Art, 4.5 Del. 397/2025/R/Rif | 1 .377.783 | 8 50.698 | 2 .228.482 | 1 .384.537 | 8 36.449 | 2 .220.986 | 1 .384.537 | 8 36.449 | 2 .220.986 | 1 .384.537 | 8 36.449 | 2 .220.986 |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | Costi dell’attività di spazzamento e di lavaggio CSL | 4 88.192 | - | 4 88.192 | 4 90.585 | - | 4 90.585 | 4 90.585 | - | 4 90.585 | 4 90.585 | - | 4 90.585 |  |  | 
+ | Costi per l’attività di gestione delle tariffe e dei rapporti con gli utenti CARC | - | 6 0.060 | 6 0.060 | - | 5 8.883 | 5 8.883 | - | 5 8.883 | 5 8.883 | - | 5 8.883 | 5 8.883 |  |  | 

@@ -1,0 +1,29 @@
+===== pagina 1: testo =====
+Comune di LADISPOLI TARI TRIBUTO PUNTUALE 2026
+TARIP 2026_01 TARIP 2026_01
+LISTINO TARI UTENZA DOMESTICA
+(al NETTO di tasse e addizionali)
+PF PV1 PV2 litri min
+componenti euro/ mq anno euro/anno euro/litro lt
+D01. Abitazioni 1 componente familiare € 1 ,13618 € 1 04,03158 € 0 ,04510 840
+D02. Abitazioni 2 componenti familiari € 1 ,24187 € 1 40,04251 € 0 ,04510 1.120
+D03. Abitazioni 3 componenti familiari € 1 ,34756 € 1 62,04919 € 0 ,04510 1.260
+D04. Abitazioni 4 componenti familiari € 1 ,45325 € 1 76,05344 € 0 ,04510 1.470
+D05. Abitazioni 5 componenti familiari € 1 ,54573 € 2 03,06164 € 0 ,04510 1.540
+D06. Abitazioni 6 o più componenti familiari € 1 ,62500 € 2 21,06711 € 0 ,04510 1.680
+Imponibile
+PF*mq+PV1+(PV2*litri min)+(PV2*corrispettivi) domestico
+(PF+PV1+PV2)*mq+(PV2*corrispettivi) non domestico
+PV2*corrispettivi a consuntivo, con litri eccedenti i minimi
+Riduzioni
+PF, PV1 riduzioni come da regolamento
+PV2 solo esenzioni
+----- pagina 1, tabella 1 (8 righe) -----
+Comune di LADISPOLI TARI TRIBUTO PUNTUALE 2026⏎TARIP 2026_01 TARIP 2026_01⏎LISTINO TARI UTENZA DOMESTICA⏎(al NETTO di tasse e addizionali) |  |  |  | 
+componenti | PF⏎euro/ mq anno | PV1⏎euro/anno | PV2⏎euro/litro | litri min⏎lt
+D01. Abitazioni 1 componente familiare | € 1 ,13618 | € 1 04,03158 | € 0 ,04510 | 840
+D02. Abitazioni 2 componenti familiari | € 1 ,24187 | € 1 40,04251 | € 0 ,04510 | 1.120
+D03. Abitazioni 3 componenti familiari | € 1 ,34756 | € 1 62,04919 | € 0 ,04510 | 1.260
+D04. Abitazioni 4 componenti familiari | € 1 ,45325 | € 1 76,05344 | € 0 ,04510 | 1.470
+D05. Abitazioni 5 componenti familiari | € 1 ,54573 | € 2 03,06164 | € 0 ,04510 | 1.540
+D06. Abitazioni 6 o più componenti familiari | € 1 ,62500 | € 2 21,06711 | € 0 ,04510 | 1.680

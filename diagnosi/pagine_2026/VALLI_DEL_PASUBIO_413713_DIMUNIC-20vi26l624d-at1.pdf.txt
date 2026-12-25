@@ -1,0 +1,136 @@
+===== pagina 2: testo =====
+PREMESSA
+La TARI è istituita ai sensi dell'art. 1 comma 639 della L. 27/12/2013, n. 147, per la copertura
+integrale dei costi di investimento e di esercizio relativi al servizio integrato di gestione dei rifiuti
+urbani, ricomprendendo anche i costi di cui all'art. 15 del D.lgs. 13/01/2003, n. 36.
+I costi complessivi del servizio sono indicati nel Piano Economico Finanziario (PEF) del servizio
+integrato di gestione dei rifiuti urbani, validato dal Consiglio di Bacino "Vicenza" in qualità di
+Ente Territorialmente Competente (E.T.C.) e approvati da ARERA. I costi complessivi sono
+ripartiti fra utenze domestiche e utenze non domestiche sulla base dei servizi forniti e in
+relazione all'incidenza della quantità presunta dei rifiuti prodotti dalle rispettive categorie
+d'utenza. La ripartizione della TARI tra parte fissa e variabile e tra utenza domestica e non
+domestica è esplicitata nella delibera annuale di approvazione delle tariffe, in conformità al
+Metodo tariffario vigente disciplinato da ARERA.
+Le tariffe della TARI, per singola categoria d'utenza, sia per la parte fissa sia per la parte
+variabile, sono approvate annualmente dal Consiglio comunale entro il termine fissato dalle
+norme statali sulla base dei criteri e dei coefficienti previsti dal D.P.R. 27/04/1999, n. 158. In
+caso di mancata approvazione nei termini, le tariffe si intendono prorogate di anno in anno.
+Il Consiglio Comunale delibera altresì in ordine al numero degli avvisi di pagamento da
+emettere e alle scadenze per ciascun anno di riferimento, fermo restando che, in base
+all'articolo 13, comma 15-ter, del D.l. 06/12/2011, n. 201, gli avvisi di pagamento con scadenza
+anteriore al 01 dicembre di ciascun esercizio dovranno essere emessi sulla base delle tariffe e
+dei regolamenti vigenti per l'anno precedente e che si procederà a conguaglio con i successivi
+avvisi di pagamento.
+PIANO TARIFFARIO
+La tariffa per le utenze domestiche e non domestiche è articolata in:
+a) Quota fissa (metodo normalizzato)
+b) Quota variabile (metodo normalizzato)
+La quota fissa è determinata in relazione alle componenti essenziali del costo del servizio e ai
+servizi di natura indivisibile. La quota fissa della tariffa per le utenze domestiche è determinata
+applicando alla superficie dell’alloggio e dei locali che ne costituiscono pertinenza le tariffe per
+unità di superficie parametrate al numero degli occupanti in base al coefficiente Ka. La quota
+fissa della tariffa per le utenze non domestiche è determinata applicando alla superficie
+soggetta al tributo le tariffe per unità di superficie riferite al tipo di attività svolta, calcolate sulla
+base dei coefficienti di potenziale produzione Kc.
+La quota variabile è determinata in relazione alla quantità di rifiuti conferiti, al servizio fornito e
+all'entità dei costi di gestione. La quota variabile della tariffa per le utenze domestiche è
+determinata applicando al numero degli occupanti le tariffe unitarie per occupante
+parametrate in funzione del coefficiente
+===== pagina 3: testo =====
+Tabella 1 - Costi Piano Economico Finanziario riclassificati secondo l'art. 3 MTR
+Utenze Utenze Non
+2026 Totale
+Domestiche Domestiche
+di cui di cui
+208.923,00
+Costi Fissi
+€ 88,00% 183.852,24 € 12,00% 25.070,76 €
+Costi 165.349,00
+Variabili € 88,00% 145.507,12 € 12,00% 19.841,88 €
+374.272,00
+Totale Costi
+€ 88,00% 329.359,36 € 12,00% 44.912,64 €
+In relazione ai coefficienti Kb l’Amministrazione ha fatto ricorso alla deroga consentita dal DPR
+158/99 assumendo dei valori al di fuori degli intervalli indicati dal metodo per le seguenti classi,
+per riflettere la produzione reale delle specifiche classi di attività presenti nel territorio:
+Utenze domestiche 5 occupanti: 2.60
+Utenze domestiche 6 occupanti: 2.90
+In relazione ai coefficienti Kc e Kd l’Amministrazione li ha assunti entro i limiti minimi e massimi
+stabiliti dal DPR 158/99, differenziando i relativi valori fra le classi di utenza in funzione della
+produzione stimata di rifiuto, tranne che per le categorie cod. tariffa 2-5-8-10-13-16-20 come
+evidenziato nella tabella seguente.
+Di seguito sono riportati i coefficienti per l’elaborazione del piano tariffario per categorie di
+Utenza:
+-ka e kb per Utenze Domestiche
+-kc e kd per Utenze Non Domestiche
+Tabella 2 - Coefficienti K
+Componenti
+(n) Ka Kb min Kb max Pos. Kb(n)
+1 0,8 0,6 1 95,00% 0,98
+2 0,94 1,4 1,8 70,00% 1,68
+3 1,05 1,8 2,3 20,00% 1,90
+4 1,14 2,2 3 12,50% 2,30
+5 1,23 2,9 3,6 -42,86% 2,60
+6 o più 1,3 3,4 4,1 -71,43% 2,90
+Cod. tariffa Tariffa Kc min Kc max Pos. Kc Kd min Kd max Pos. Kd
+2 Campeggi, distributori carburanti 0,3 0,43 0,00% 0,30 2,5 3,5 -1,92% 2,48
+5 Alberghi con ristorante 0,38 0,64 -180,77% - 0,09 3,1 5,22 -179,44% - 0,70
+8 Uffici, agenzie, studi professionali 0,95 1,08 -230,77% 0,65 7,76 8,88 -226,61% 5,22
+10 Negozi abbigliamento, calzature, libreria, cartoleria, ferramenta e altri beni durevoli 1,07 1,29 -29,17% 1,01 8,81 10,55 -27,36% 8,33
+13 Carrozzeria, autofficina, elettrauto 0,99 1,41 -175,00% 0,26 8,15 11,55 -178,76% 2,07
+16 Ristoranti, trattorie osterie, pizzerie 1,09 1,78 -32,56% 0,87 8,9 14,58 -32,39% 7,06
+20 Ortofrutta, pescherie, fiori e piante 0,38 0,92 -35,62% 0,19 3,13 7,53 -35,73% 1,56
+----- pagina 3, tabella 1 (5 righe) -----
+Tabella 1 - Costi Piano Economico Finanziario riclassificati secondo l'art. 3 MTR |  |  |  |  | 
+2026 | Totale | di cui | Utenze⏎Domestiche | di cui | Utenze Non⏎Domestiche
+Costi Fissi | 208.923,00⏎€ | 88,00% | 183.852,24 € | 12,00% | 25.070,76 €
+Costi⏎Variabili | 165.349,00⏎€ | 88,00% | 145.507,12 € | 12,00% | 19.841,88 €
+Totale Costi | 374.272,00⏎€ | 88,00% | 329.359,36 € | 12,00% | 44.912,64 €
+----- pagina 3, tabella 2 (16 righe) -----
+Tabella 2 - Coefficienti K |  |  |  |  |  |  |  |  |  |  |  |  | 
+Componenti⏎(n) | Ka | Kb min | Kb max |  |  |  | Pos. |  |  | Kb(n) |  |  | 
+1 | 0,8 | 0,6 | 1 |  |  |  | 95,00% |  |  | 0,98 |  |  | 
+2 | 0,94 | 1,4 | 1,8 |  |  |  | 70,00% |  |  | 1,68 |  |  | 
+3 | 1,05 | 1,8 | 2,3 |  |  |  | 20,00% |  |  | 1,90 |  |  | 
+4 | 1,14 | 2,2 | 3 |  |  |  | 12,50% |  |  | 2,30 |  |  | 
+5 | 1,23 | 2,9 | 3,6 |  |  |  | -42,86% |  |  | 2,60 |  |  | 
+6 o più | 1,3 | 3,4 | 4,1 |  |  |  | -71,43% |  |  | 2,90 |  |  | 
+Cod. tariffa | Tariffa |  |  | Kc min | Kc max | Pos. |  | Kc | Kd min |  | Kd max | Pos. | Kd
+2 | Campeggi, distributori carburanti |  |  | 0,3 | 0,43 | 0,00% |  | 0,30 | 2,5 |  | 3,5 | -1,92% | 2,48
+5 | Alberghi con ristorante |  |  | 0,38 | 0,64 | -180,77% |  | - 0,09 | 3,1 |  | 5,22 | -179,44% | - 0,70
+8 | Uffici, agenzie, studi professionali |  |  | 0,95 | 1,08 | -230,77% |  | 0,65 | 7,76 |  | 8,88 | -226,61% | 5,22
+10 | Negozi abbigliamento, calzature, libreria, cartoleria, ferramenta e altri beni durevoli |  |  | 1,07 | 1,29 | -29,17% |  | 1,01 | 8,81 |  | 10,55 | -27,36% | 8,33
+13 | Carrozzeria, autofficina, elettrauto |  |  | 0,99 | 1,41 | -175,00% |  | 0,26 | 8,15 |  | 11,55 | -178,76% | 2,07
+16 | Ristoranti, trattorie osterie, pizzerie |  |  | 1,09 | 1,78 | -32,56% |  | 0,87 | 8,9 |  | 14,58 | -32,39% | 7,06
+20 | Ortofrutta, pescherie, fiori e piante |  |  | 0,38 | 0,92 | -35,62% |  | 0,19 | 3,13 |  | 7,53 | -35,73% | 1,56
+===== pagina 6: testo =====
+• Raccolta domiciliare rifiuti ingombranti: gratuito per Utenti ultra sessantacinquenni;
+altri Utenti € 50,00 (IVA inclusa)
+• Rifiuti prodotti da pulizia aree condominiali Comuni: tessera intestata al condominio e
+conteggio conferimenti al valore unitario di €0,011/litro (al valore nominale del
+contenitore (120,240,770,1100 litri).
+• Ritiro e smaltimento verde urbano: diritto di chiamata € 50,00 (+IVA); servizio di
+caricamento sul posto e trasporto a destino € 75,00 (+IVA) all’ora
+ATTIVITÀ ESTERNE
+Nel caso in cui, nell'ambito delle entrate tariffarie identificate nel PEF sia previsto il recupero di
+costi relativi ad attività esterne al perimetro gestionale del servizio integrato, gli avvisi di
+pagamento forniscono separata evidenza degli oneri riconducibili a tali attività.
+Per il Comune di Valli del Pasubio non ci sono costi per attività esterne addebitati nel PEF.
+SCADENZE
+Descrizione Data di pagamento
+Rata 1 Calcolata con tariffe 2025 16/06/2026
+Rata 2 Calcolata con tariffe 2026 16/12/2026
+Legenda tabelle :
+Tabella 1 - Costi Piano Economico Finanziario riclassificati secondo l'art. 3 MTR
+Lo schema riporta il dettaglio dei costi attribuiti a ciascuna macro-categoria di utenza
+considerando il 100% di copertura comprensiva di IVA.
+Tabella 2 – Coefficienti per l’elaborazione del piano tariffario per categorie di Utenza:
+ka e kb per Utenze Domestiche
+kc e kd per Utenze Non Domestiche
+Tabella 3 – Tariffe Anno 2026
+Sono esposte le tariffe di riferimento per la copertura integrale dei costi imputati alle utenze
+domestiche e non domestiche.
+----- pagina 6, tabella 1 (3 righe) -----
+Descrizione | Data di pagamento
+Rata 1 Calcolata con tariffe 2025 | 16/06/2026
+Rata 2 Calcolata con tariffe 2026 | 16/12/2026

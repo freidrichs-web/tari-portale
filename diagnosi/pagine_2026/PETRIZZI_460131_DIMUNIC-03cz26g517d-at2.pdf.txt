@@ -1,0 +1,52 @@
+===== pagina 1: testo =====
+PEF 2026-2029
+2026 2027 2028 2029
+COMUNE DI PETRIZZI COMUNE DI PETRIZZI COMUNE DI PETRIZZI COMUNE DI PETRIZZI
+dCivoesrstio d/ei dl/ai gl Cesotomruen/ie del/i CCoomstiu ne/i C iRcUlo ( TinOteT gPEraF)to dCivoesrstio d/ei dl/ai gl Cesotomruen/ie del/i CCoomstiu ne/i C iRcUlo ( TinOteT gPEraF)to dCivoesrstio d/ei dl/ai gl Cesotomruen/ie del/i CCoomstiu ne/i C iRcUlo ( TinOteT gPEraF)to dCivoesrstio d/ei dl/ai gl Cesotomruen/ie del/i CCoomstiu ne/i C iRcUlo ( TinOteT gPEraF)to
+Costi dell’attività di raccolta e trasporto dei rifiuti urbani indifferenziati CRT 7 .343 - 7 .343 7 .343 - 7 .343 7 .343 - 7 .343 7 .343 - 7 .343
+Costi dell’attività di trattamento e smaltimento dei rifiuti urbani CTS - 5 5.501 5 5.501 - 4 0.594 4 0.594 - 4 0.594 4 0.594 - 4 0.594 4 0.594
+Costi dell’attività di trattamento e recupero dei rifiuti urbani CTR - - - - - - - - - - - -
+Costi dell’attività di raccolta e trasporto delle frazioni differenziate CRD 5 5.074 - 5 5.074 5 5.074 - 5 5.074 5 5.074 - 5 5.074 5 5.074 - 5 5.074
+Costi operativi variabili previsionali di cui all'articolo 17.2 del MTR-3 CTS∆expTV - 1 1.076 1 1.076 - 1 3.508 1 3.508 - - - - - -
+Costi operativi variabili previsionali di cui all'articolo 17.3 del MTR-3 COEXP116,TV - - - - - - - - - - - -
+Costi operativi variabili previsionali di cui all'articolo 17.4 del MTR-3 CQEXPTV - - - - - - - - - - - -
+Costi operativi variabili previsionali di cui all'articolo 17.5 del MTR-3 COANT,TV - - - - - - - - - - - -
+Costi operativi incentivanti sistematici variabili di cui all'articolo 10 del MTR-3 COnewEXPTV - - - - - - - - - - - -
+Costi operativi incentivanti non sistematici variabili di cui all'articolo 10 del MTR-3 COIEXPTV - - - - - - - - - - - -
+Fattore di Sharing b 0 ,48 0 ,48 0 ,48 0 ,48 0 ,48 0 ,48 0 ,48 0 ,48 0 ,48 0 ,48 0 ,48 0 ,48
+Proventi della vendita di materiale ed energia derivante da rifiuti AR - - - - - - - - - - - -
+Ricavi derivanti dai corrispettivi riconosciuti dai sistemi collettivi di compliance ARsc - - - - - - - - - - - -
+Ricavi derivanti dai corrispettivi riconosciuti dal dai sistemi collettivi di compliance dopo sharing b(ARa + ARsc,a) - - - - - - - - - - - -
+Componente a conguaglio relativa ai costi variabili RCtotTV - - - - 1 1.275 1 1.275 - 1 2.874 1 2.874 - - -
+di cui quote pregresse recuperate nell'anno a - quota variabile RC∆(T-Tmax)pre,TV,a - - - - 1 1.275 1 1.275 - 1 2.874 1 2.874 - - -
+Oneri relativi all'IVA indetraibile - PARTE VARIABILE 2 3.818 2 3.818 2 3.818 2 3.818 2 3.818 2 3.818 2 3.818 2 3.818
+∑TVa totale delle entrate tariffarie relative alle componenti di costo variabile dopo le detrazioni di cui al. Art, 4.5 Del. 397/2025/R/Rif 6 2.418 9 0.395 1 52.812 6 2.418 8 9.194 1 51.611 6 2.418 7 7.285 1 39.703 6 2.418 6 4.411 1 26.829
+Costi dell’attività di spazzamento e di lavaggio CSL 2 0.806 - 2 0.806 2 0.806 - 2 0.806 2 0.806 - 2 0.806 2 0.806 - 2 0.806
+Costi per l’attività di gestione delle tariffe e dei rapporti con gli utenti CARC - - - - - - - - - - - -
+Costi generali di ges
+----- pagina 1, tabella 1 (84 righe) -----
+PEF 2026-2029 |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | 2026⏎COMUNE DI PETRIZZI |  |  | 2027⏎COMUNE DI PETRIZZI |  |  | 2028⏎COMUNE DI PETRIZZI |  |  | 2029⏎COMUNE DI PETRIZZI |  |  | 
+ | dCivoesrstio d/ei dl/ai gl Cesotomruen/ie | del/i CCoomstiu ne/i | C iRcUlo ( TinOteT gPEraF)to | dCivoesrstio d/ei dl/ai gl Cesotomruen/ie | del/i CCoomstiu ne/i | C iRcUlo ( TinOteT gPEraF)to | dCivoesrstio d/ei dl/ai gl Cesotomruen/ie | del/i CCoomstiu ne/i | C iRcUlo ( TinOteT gPEraF)to | dCivoesrstio d/ei dl/ai gl Cesotomruen/ie | del/i CCoomstiu ne/i | C iRcUlo ( TinOteT gPEraF)to | 
+Costi dell’attività di raccolta e trasporto dei rifiuti urbani indifferenziati CRT | 7 .343 | - | 7 .343 | 7 .343 | - | 7 .343 | 7 .343 | - | 7 .343 | 7 .343 | - | 7 .343 | 
+Costi dell’attività di trattamento e smaltimento dei rifiuti urbani CTS | - | 5 5.501 | 5 5.501 | - | 4 0.594 | 4 0.594 | - | 4 0.594 | 4 0.594 | - | 4 0.594 | 4 0.594 | 
+Costi dell’attività di trattamento e recupero dei rifiuti urbani CTR | - | - | - | - | - | - | - | - | - | - | - | - | 
+Costi dell’attività di raccolta e trasporto delle frazioni differenziate CRD | 5 5.074 | - | 5 5.074 | 5 5.074 | - | 5 5.074 | 5 5.074 | - | 5 5.074 | 5 5.074 | - | 5 5.074 | 
+Costi operativi variabili previsionali di cui all'articolo 17.2 del MTR-3 CTS∆expTV | - | 1 1.076 | 1 1.076 | - | 1 3.508 | 1 3.508 | - | - | - | - | - | - | 
+Costi operativi variabili previsionali di cui all'articolo 17.3 del MTR-3 COEXP116,TV | - | - | - | - | - | - | - | - | - | - | - | - | 
+Costi operativi variabili previsionali di cui all'articolo 17.4 del MTR-3 CQEXPTV | - | - | - | - | - | - | - | - | - | - | - | - | 
+Costi operativi variabili previsionali di cui all'articolo 17.5 del MTR-3 COANT,TV | - | - | - | - | - | - | - | - | - | - | - | - | 
+Costi operativi incentivanti sistematici variabili di cui all'articolo 10 del MTR-3 COnewEXPTV | - | - | - | - | - | - | - | - | - | - | - | - | 
+Costi operativi incentivanti non sistematici variabili di cui all'articolo 10 del MTR-3 COIEXPTV | - | - | - | - | - | - | - | - | - | - | - | - | 
+Fattore di Sharing b | 0 ,48 | 0 ,48 | 0 ,48 | 0 ,48 | 0 ,48 | 0 ,48 | 0 ,48 | 0 ,48 | 0 ,48 | 0 ,48 | 0 ,48 | 0 ,48 | 
+Proventi della vendita di materiale ed energia derivante da rifiuti AR | - | - | - | - | - | - | - | - | - | - | - | - | 
+Ricavi derivanti dai corrispettivi riconosciuti dai sistemi collettivi di compliance ARsc | - | - | - | - | - | - | - | - | - | - | - | - | 
+Ricavi derivanti dai corrispettivi riconosciuti dal dai sistemi collettivi di compliance dopo sharing b(ARa + ARsc,a) | - | - | - | - | - | - | - | - | - | - | - | - | 
+Componente a conguaglio relativa ai costi variabili RCtotTV | - | - | - | - | 1 1.275 | 1 1.275 | - | 1 2.874 | 1 2.874 | - | - | - | 
+di cui quote pregresse recuperate nell'anno a - quota variabile RC∆(T-Tmax)pre,TV,a | - | - | - | - | 1 1.275 | 1 1.275 | - | 1 2.874 | 1 2.874 | - | - | - | 
+Oneri relativi all'IVA indetraibile - PARTE VARIABILE |  | 2 3.818 | 2 3.818 |  | 2 3.818 | 2 3.818 |  | 2 3.818 | 2 3.818 |  | 2 3.818 | 2 3.818 | 
+∑TVa totale delle entrate tariffarie relative alle componenti di costo variabile dopo le detrazioni di cui al. Art, 4.5 Del. 397/2025/R/Rif | 6 2.418 | 9 0.395 | 1 52.812 | 6 2.418 | 8 9.194 | 1 51.611 | 6 2.418 | 7 7.285 | 1 39.703 | 6 2.418 | 6 4.411 | 1 26.829 | 
+Costi dell’attività di spazzamento e di lavaggio CSL | 2 0.806 | - | 2 0.806 | 2 0.806 | - | 2 0.806 | 2 0.806 | - | 2 0.806 | 2 0.806 | - | 2 0.806 | 
+Costi per l’attività di gestione delle tariffe e dei rapporti con gli utenti CARC | - | - | - | - | - | - | - | - | - | - | - | - | 
+Costi generali di gestione CGG | - | - | - | - | - | - | - | - | - | - | - | - | 
+Costi relativi alla quota di crediti inesigibili CCD | - | - | - | - | - | - | - | - | - | - | - | - | 

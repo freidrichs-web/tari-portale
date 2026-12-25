@@ -1,0 +1,36 @@
+===== pagina 1: testo =====
+Comune di BOSSICO
+RIPARTIZIONE COSTI TARI ANNO 2026
+ENTRATA TEORICA
+138.094,87
+QUOTA FISSA QUOTA VARIABILE
+36% 64%
+49.244,30 88.850,57
+UTENZE NON UTENZE NON
+UTENZE DOMESTICHE DOMESTICHE UTENZE DOMESTICHE DOMESTICHE
+86% 14% 86% 14%
+42.251,61 6.992,69 76.233,79 12.616,78
+TOTALE UTENZE TOTALE UTENZE
+DOMESTICHE NON DOMESTICHE
+86% 14%
+118.485,40 19.609,47
+ripartizione costi TARI
+all. deliberazione tariffe
+----- pagina 1, tabella 1 (2 righe) -----
+UTENZE DOMESTICHE
+86%⏎42.251,61
+----- pagina 1, tabella 2 (2 righe) -----
+UTENZE NON⏎DOMESTICHE
+14%⏎6.992,69
+----- pagina 1, tabella 3 (2 righe) -----
+UTENZE DOMESTICHE
+86%⏎76.233,79
+----- pagina 1, tabella 4 (2 righe) -----
+UTENZE NON⏎DOMESTICHE
+14%⏎12.616,78
+----- pagina 1, tabella 5 (2 righe) -----
+TOTALE UTENZE⏎DOMESTICHE
+86%⏎118.485,40
+----- pagina 1, tabella 6 (2 righe) -----
+TOTALE UTENZE⏎NON DOMESTICHE
+14%⏎19.609,47

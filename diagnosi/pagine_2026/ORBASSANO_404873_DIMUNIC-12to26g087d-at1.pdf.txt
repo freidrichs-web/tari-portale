@@ -1,0 +1,50 @@
+===== pagina 1: testo =====
+PEF 2026-2029
+2026 2027 2028 2029
+Comune di Orbassano Comune di Orbassano Comune di Orbassano Comune di Orbassano
+dCivoesrtsi od/ei ld/ia gl eCsotmoruen/ie del/i CCoosmtiu ne/i C RicUlo ( TinOtTe gPrEaFto) dCivoesrtsi od/ei ld/ia gl eCsotmoruen/ie del/i CCoosmtiu ne/i C RicUlo ( TinOtTe gPrEaFto) dCivoesrtsi od/ei ld/ia gl eCsotmoruen/ie del/i CCoosmtiu ne/i C RicUlo ( TinOtTe gPrEaFto) dCivoesrtsi od/ei ld/ia gl eCsotmoruen/ie del/i CCoosmtiu ne/i C RicUlo ( TinOtTe gPrEaFto)
+Costi dell’attività di raccolta e trasporto dei rifiuti urbani indifferenziati CRT 447,016 - 447,016 434,231 - 434,231 434,231 - 434,231 434,231 - 434,231
+Costi dell’attività di trattamento e smaltimento dei rifiuti urbani CTS 630,028 - 630,028 695,009 - 695,009 695,009 - 695,009 695,009 - 695,009
+Costi dell’attività di trattamento e recupero dei rifiuti urbani CTR 321,174 - 321,174 316,637 - 316,637 316,637 - 316,637 316,637 - 316,637
+Costi dell’attività di raccolta e trasporto delle frazioni differenziate CRD 1,310,806 - 1,310,806 1,353,124 - 1,353,124 1,353,124 - 1,353,124 1,353,124 - 1,353,124
+Costi operativi variabili previsionali di cui all'articolo 17.2 del MTR-3 CTS∆expTV - - - - - - - - - - - -
+Costi operativi variabili previsionali di cui all'articolo 17.3 del MTR-3 COEXP116,TV - - - - - - - - - - - -
+Costi operativi variabili previsionali di cui all'articolo 17.4 del MTR-3 CQEXPTV - - - - - - - - - - - -
+Costi operativi variabili previsionali di cui all'articolo 17.5 del MTR-3 COANT,TV 28,422 - 28,422 78,454 - 78,454 - - - - - -
+Costi operativi incentivanti sistematici variabili di cui all'articolo 10 del MTR-3 COnewEXPTV - - - - - - - - - - - -
+Costi operativi incentivanti non sistematici variabili di cui all'articolo 10 del MTR-3 COIEXPTV - - - - - - - - - - - -
+Fattore di Sharing b 0.40 0.40 0.40 0.40 0.40 0.40 0.40 0.40 0.40 0.40 0.40 0.40
+Proventi della vendita di materiale ed energia derivante da rifiuti AR 1,009 - 1,009 1,985 - 1,985 1,985 - 1,985 1,985 - 1,985
+Ricavi derivanti dai corrispettivi riconosciuti dai sistemi collettivi di compliance ARsc 340,340 - 340,340 354,712 - 354,712 354,712 - 354,712 354,712 - 354,712
+Ricavi derivanti dai corrispettivi riconosciuti dal dai sistemi collettivi di compliance dopo sharing b(ARa + ARsc,a) 136,540 - 136,540 142,679 - 142,679 142,679 - 142,679 142,679 - 142,679
+Componente a conguaglio relativa ai costi variabili RCtotTV - - - - - - - - - - - -
+di cui quote pregresse recuperate nell'anno a - quota variabile RC∆(T-Tmax)pre,TV,a - - - - - - - - - - - -
+Oneri relativi all'IVA indetraibile - PARTE VARIABILE 260,091 260,091 273,478 273,478 265,632 265,632 265,632 265,632
+∑TVa totale delle entrate tariffarie relative alle componenti di costo variabile dopo le detrazioni di cui al. Art, 4.5 Del. 397/2025/R/Rif 2,600,907 260,091 2,860,997 2,734,775 273,478 3,008,253 2,656,321 265,632 2,921,953 2,656,321 265,632 2,921,953
+Costi dell’attività di spazzamento e di lavaggio CSL 527,788 - 527,788 515,821 - 515,821 515,821 - 5
+----- pagina 1, tabella 1 (87 righe) -----
+PEF 2026-2029 |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | 2026 |  |  | 2027 |  |  | 2028 |  |  | 2029 |  | 
+ |  | Comune di Orbassano |  |  | Comune di Orbassano |  |  | Comune di Orbassano |  |  | Comune di Orbassano |  | 
+ |  | dCivoesrtsi od/ei ld/ia gl eCsotmoruen/ie | del/i CCoosmtiu ne/i | C RicUlo ( TinOtTe gPrEaFto) | dCivoesrtsi od/ei ld/ia gl eCsotmoruen/ie | del/i CCoosmtiu ne/i | C RicUlo ( TinOtTe gPrEaFto) | dCivoesrtsi od/ei ld/ia gl eCsotmoruen/ie | del/i CCoosmtiu ne/i | C RicUlo ( TinOtTe gPrEaFto) | dCivoesrtsi od/ei ld/ia gl eCsotmoruen/ie | del/i CCoosmtiu ne/i | 
+ | Costi dell’attività di raccolta e trasporto dei rifiuti urbani indifferenziati CRT | 447,016 | - | 447,016 | 434,231 | - | 434,231 | 434,231 | - | 434,231 | 434,231 | - | 434,231
+ | Costi dell’attività di trattamento e smaltimento dei rifiuti urbani CTS | 630,028 | - | 630,028 | 695,009 | - | 695,009 | 695,009 | - | 695,009 | 695,009 | - | 695,009
+ | Costi dell’attività di trattamento e recupero dei rifiuti urbani CTR | 321,174 | - | 321,174 | 316,637 | - | 316,637 | 316,637 | - | 316,637 | 316,637 | - | 316,637
+ | Costi dell’attività di raccolta e trasporto delle frazioni differenziate CRD | 1,310,806 | - | 1,310,806 | 1,353,124 | - | 1,353,124 | 1,353,124 | - | 1,353,124 | 1,353,124 | - | 1,353,124
+ | Costi operativi variabili previsionali di cui all'articolo 17.2 del MTR-3 CTS∆expTV | - | - | - | - | - | - | - | - | - | - | - | -
+ | Costi operativi variabili previsionali di cui all'articolo 17.3 del MTR-3 COEXP116,TV | - | - | - | - | - | - | - | - | - | - | - | -
+ | Costi operativi variabili previsionali di cui all'articolo 17.4 del MTR-3 CQEXPTV | - | - | - | - | - | - | - | - | - | - | - | -
+ | Costi operativi variabili previsionali di cui all'articolo 17.5 del MTR-3 COANT,TV | 28,422 | - | 28,422 | 78,454 | - | 78,454 | - | - | - | - | - | -
+ | Costi operativi incentivanti sistematici variabili di cui all'articolo 10 del MTR-3 COnewEXPTV | - | - | - | - | - | - | - | - | - | - | - | -
+ | Costi operativi incentivanti non sistematici variabili di cui all'articolo 10 del MTR-3 COIEXPTV | - | - | - | - | - | - | - | - | - | - | - | -
+ | Fattore di Sharing b | 0.40 | 0.40 | 0.40 | 0.40 | 0.40 | 0.40 | 0.40 | 0.40 | 0.40 | 0.40 | 0.40 | 0.40
+ | Proventi della vendita di materiale ed energia derivante da rifiuti AR | 1,009 | - | 1,009 | 1,985 | - | 1,985 | 1,985 | - | 1,985 | 1,985 | - | 1,985
+ | Ricavi derivanti dai corrispettivi riconosciuti dai sistemi collettivi di compliance ARsc | 340,340 | - | 340,340 | 354,712 | - | 354,712 | 354,712 | - | 354,712 | 354,712 | - | 354,712
+ | Ricavi derivanti dai corrispettivi riconosciuti dal dai sistemi collettivi di compliance dopo sharing b(ARa + ARsc,a) | 136,540 | - | 136,540 | 142,679 | - | 142,679 | 142,679 | - | 142,679 | 142,679 | - | 142,679
+ | Componente a conguaglio relativa ai costi variabili RCtotTV | - | - | - | - | - | - | - | - | - | - | - | -
+ | di cui quote pregresse recuperate nell'anno a - quota variabile RC∆(T-Tmax)pre,TV,a | - | - | - | - | - | - | - | - | - | - | - | -
+ | Oneri relativi all'IVA indetraibile - PARTE VARIABILE |  | 260,091 | 260,091 |  | 273,478 | 273,478 |  | 265,632 | 265,632 |  | 265,632 | 265,632
+ | ∑TVa totale delle entrate tariffarie relative alle componenti di costo variabile dopo le detrazioni di cui al. Art, 4.5 Del. 397/2025/R/Rif | 2,600,907 | 260,091 | 2,860,997 | 2,734,775 | 273,478 | 3,008,253 | 2,656,321 | 265,632 | 2,921,953 | 2,656,321 | 265,632 | 2,921,953
+ |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | Costi dell’attività di spazzamento e di lavaggio CSL | 527,788 | - | 527,788 | 515,821 | - | 515,821 | 515,821 | - | 515,821 | 515,821 | - | 515,821
+ | Costi per l’attività di gestione delle tariffe e dei rapporti con gli utenti CARC | 237,017 | - | 237,017 | 232,909 | - | 232,909 | 232,909 | - | 232,909 | 232,909 | - | 232,909

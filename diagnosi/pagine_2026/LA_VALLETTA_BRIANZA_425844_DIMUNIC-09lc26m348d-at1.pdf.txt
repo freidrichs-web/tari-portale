@@ -1,0 +1,59 @@
+===== pagina 1: testo =====
+COMUNE DI LA V ALLETTA BRIANZA
+T ARIFFE T ARI 2026
+, UTENZEDOMESTICHE-2026
+QUOT A V ARIABILE determinata in QUOTA FISSA relaìiva alle superflci
+relazlone al numero degll occupanti dichiirate
+NCF NFC
+componenti componenti
+Variabile € Fisso € /mQ
+nucleo nucleo
+familiare familiare
+î 62,70 î 0,695
+PERTINENZE 0,695
+2 66,88 2 0,695
+PERTINENZE 0,695
+3'i 71,05 . ª -3 'I- 0,695 -
+'PER:nlNENZE .. ,,, 0,695 . ,
+4' 75,23 4 0;.695
+PERTINffllZE o;sgs
+5 77,32 s 0,695
+PERTINENZE 0,695
+6 o piÙ 79,41 6 o piÙ 0,695
+PERTINENZE 0,695
+Codice categoria Descrìzione categoria Fisso € /mq Variabile € /mq Totale tariffa
+NDO1 Musei, biblioteche, scuole, associazioni, luoghi di culto 1,577 1,278 2,855
+ND02 Cinenìatografi e teatri 1,015 0,813 1,828
+ND03 Autorimesse e magazzini senza alcuna vendita dìretta 1,405 1,139 2,544
+ND04 Campeggi, distributori carburanti, impianti spoíivi 2,061 L676 3,737
+ND05 Stabilimenti balneari í,«gg L213 2,712
+ND06 Esposizioni, autosaloni '1,194 o,gsî 2,175
+ND07 Alberghi con ristorante 3,840 3,126 6,966
+ND08 Alberghi senza ristorante 2,529 2,064 4,593
+ND09 Case di cura e riposo 2,927 2,375 5,302
+ND10 Ospedale 3,021 2,452 5,473
+ND11 Llffici, agenzie 3,559 2,894 6,453
+ND12 Banche, istituti di credito e studi professionali 1,436 1A69 2,605
+ND13 Negozi abbigliamento, calzature, libreria, cartoleria, ferramenta, e altri beni 3,310 2,684 5,994
+ND14 edicola, farmacia, tabaccaio, plurilicenze 4,215 3,43S 7,650
+ND15 Negozí particolari quaíi fílatelia, tende e tessutí, tappeti, cappelli e ombrelli, î,gsî î,583 3,534
+ND16 Banchi di mercato beni durevoli 4,168 3,389 7,557
+- idem utenze gíornaliere 8,336 6,777 15,113
+ND17 AttiVità artigianali tipO botteghe: Parrucchierei barbiere, estetista 3,466 2,817 6,283
+ND18 Attività artigianali tipo botteghe: falegname, idraulico, fabbro, elettricista 2,420 1,971 4,391
+ND19 Carrozzeria, autofficina, elettrauto 3,310 2,684 5,994
+ND20 Attivìtà industriali con capannoni di produzione 2,154 1,750 3,904
+ND21 Attività artigianali di praduzione beni specifici 2,552 2,071 4,623
+ND22 Ristoranti, trattorie, osterie, plzzerie, mense, pub, birrerie 4,355 3,539 7,894
+- idem utenze giornaliere 8,695 7,076 15,771
+ND23 Mense, birrerie, arnburgherie 3,793 3,082 6,875
+ND24 Bar, caffè, pasticceria 3,091 2,513 5,604
+- idem utenze gíornaliere 6,182 5,026 1L208
+ND25 Supermercato, pane e pasta, macelleria, salumi e formaggi, generi alimentari 4,309 3,513 7,822
+ND26 Plurilicenze a_1ìmenta 7ei/o miste 1,202 . 0,976 2,178
+ND27 Ortofrutta, pescherie, fiorí e píante, pízza al taglio 5,604 4,552 10,156
+ND28 Ipermercati dì generi misti 6,416 5,218 11,634
+ND29 Banchi di mercato genere alimentari 16,204 13,197 29,401
+- idem uteme giornalière 32,409 26,394 58,803
+ND30 Discoteche, night-club 4,473 3,644 8,117
+alle taíiffe di cui sopra deve esseíe sommaìo il tíibuto píovinciale e le componenti peíequative

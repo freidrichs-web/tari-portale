@@ -1,0 +1,55 @@
+===== pagina 1: testo =====
+Coeff. per l'attribuzione della parte fissa e variabile della tariffa alle utenze domestiche
+KA applicato KB applicato
+Cod Coeff. adattamento per Coeff. proporzionale di
+Descrizione tariffa superficie produttività
+uso
+(per attribuzione parte (per attribuzione parte
+fissa della tariffa) variabile della tariffa)
+1 .1 Un componente 0,82 1,00
+1 .2 Due componenti 0,92 1,60
+1 .3 Tre componenti 1,03 2,00
+1 .4 Quattro componenti 1,10 2,20
+1 .5 Cinque componenti 1,17 2,90
+1 .6 Sei o piu` componenti 1,21 3,40
+Coeff. per l'attribuzione della parte fissa e variabile della tariffa alle utenze non domestiche
+KC applicato KD applicato
+Cod Coeff. potenziale di Coeff. di produzione
+Descrizione tariffa produzione kg/m anno
+uso
+(per attribuzione parte (per attribuzione parte
+fissa della tariffa) variabile della tariffa)
+2 .1 Musei,biblioteche,scuole,associazioni,luoghi di cu 0,52 4,40
+2 .4 Esposizioni,autosaloni 0,36 3,05
+2 .8 Uffici,agenzie 1,09 9,25
+2 .9 Banche,istituti di credito e studi professionali 0,53 4,52
+2 .11 Edicola,farmacia,tabaccaio,plurilicenze 0,86 10,19
+2 .12 Attivita` artigianali tipo botteghe(falegname,idra 0,84 7,15
+2 .13 Carrozzeria,autofficina,elettrauto 1,05 8,96
+2 .14 Attivita` industriali con capannoni di produzione 0,88 7,50
+2 .15 Attivita` artigianali di produzione beni specifici 0,77 6,50
+2 .16 Ristoranti,trattorie,osterie,pizzerie 5,01 42,56
+2 .18 Supermercato,pane e pasta,macelleria,salumi e form 1,91 16,20
+----- pagina 1, tabella 1 (8 righe) -----
+Coeff. per l'attribuzione della parte fissa e variabile della tariffa alle utenze domestiche |  |  | 
+Cod⏎uso | Descrizione tariffa | KA applicato⏎Coeff. adattamento per⏎superficie⏎(per attribuzione parte⏎fissa della tariffa) | KB applicato⏎Coeff. proporzionale di⏎produttività⏎(per attribuzione parte⏎variabile della tariffa)
+1 .1 | Un componente | 0,82 | 1,00
+1 .2 | Due componenti | 0,92 | 1,60
+1 .3 | Tre componenti | 1,03 | 2,00
+1 .4 | Quattro componenti | 1,10 | 2,20
+1 .5 | Cinque componenti | 1,17 | 2,90
+1 .6 | Sei o piu` componenti | 1,21 | 3,40
+----- pagina 1, tabella 2 (13 righe) -----
+Coeff. per l'attribuzione della parte fissa e variabile della tariffa alle utenze non domestiche |  |  | 
+Cod⏎uso | Descrizione tariffa | KC applicato⏎Coeff. potenziale di⏎produzione⏎(per attribuzione parte⏎fissa della tariffa) | KD applicato⏎Coeff. di produzione⏎kg/m anno⏎(per attribuzione parte⏎variabile della tariffa)
+2 .1 | Musei,biblioteche,scuole,associazioni,luoghi di cu | 0,52 | 4,40
+2 .4 | Esposizioni,autosaloni | 0,36 | 3,05
+2 .8 | Uffici,agenzie | 1,09 | 9,25
+2 .9 | Banche,istituti di credito e studi professionali | 0,53 | 4,52
+2 .11 | Edicola,farmacia,tabaccaio,plurilicenze | 0,86 | 10,19
+2 .12 | Attivita` artigianali tipo botteghe(falegname,idra | 0,84 | 7,15
+2 .13 | Carrozzeria,autofficina,elettrauto | 1,05 | 8,96
+2 .14 | Attivita` industriali con capannoni di produzione | 0,88 | 7,50
+2 .15 | Attivita` artigianali di produzione beni specifici | 0,77 | 6,50
+2 .16 | Ristoranti,trattorie,osterie,pizzerie | 5,01 | 42,56
+2 .18 | Supermercato,pane e pasta,macelleria,salumi e form | 1,91 | 16,20

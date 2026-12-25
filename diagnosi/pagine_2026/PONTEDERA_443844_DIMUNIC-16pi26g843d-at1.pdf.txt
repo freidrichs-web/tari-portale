@@ -1,0 +1,80 @@
+===== pagina 1: testo =====
+ALLEGATO A) TARIFFE TARI 2026
+UTENZE DOMESTICHE
+Coefficiente Coefficiente
+a(cid:425)ribuzione parte a(cid:425)ribuzione parte QUOTA VARIABILE per FAMIGLIA
+Famiglie fissa Ka variabile Kb QUOTA FISSA Euro/m2 Euro/Utenza
+Utenze con 1 componen(cid:415) 0,86 1 0,71993 € 121,88819 €
+Utenze con 2 componen(cid:415) 0,94 1,8 0,78690 € 219,39875 €
+Utenze con 3 componen(cid:415) 1,02 2,12 0,85387 € 258,40297 €
+Utenze con 4 componen(cid:415) 1,1 2,55 0,92084 € 310,81489 €
+Utenze con 5 componen(cid:415) 1,17 2,9 0,97944 € 353,47576 €
+Utenze con 6 o più componen(cid:415) 1,23 3,4 1,02967 € 414,41985 €
+----- pagina 1, tabella 1 (7 righe) -----
+Famiglie | Coefficiente⏎a(cid:425)ribuzione parte⏎fissa Ka | Coefficiente⏎a(cid:425)ribuzione parte⏎variabile Kb | QUOTA FISSA Euro/m2 | QUOTA VARIABILE per FAMIGLIA⏎Euro/Utenza
+Utenze con 1 componen(cid:415) | 0,86 | 1 | 0,71993 € | 121,88819 €
+Utenze con 2 componen(cid:415) | 0,94 | 1,8 | 0,78690 € | 219,39875 €
+Utenze con 3 componen(cid:415) | 1,02 | 2,12 | 0,85387 € | 258,40297 €
+Utenze con 4 componen(cid:415) | 1,1 | 2,55 | 0,92084 € | 310,81489 €
+Utenze con 5 componen(cid:415) | 1,17 | 2,9 | 0,97944 € | 353,47576 €
+Utenze con 6 o più componen(cid:415) | 1,23 | 3,4 | 1,02967 € | 414,41985 €
+===== pagina 2: testo =====
+UTENZE NON DOMESTICHE
+QUOTA VARIABILE Euro/m2 TARIFFA TOTALE Euro/m2
+Categoria Descrizione categoria Kc Kd QUOTA FISSA Euro/m2 Quf*Kc Quv*Kd QF+QV
+1Musei, biblioteche, scuole, associazioni, luoghi di culto 0,45 3,98 1,06256 € € 2,66 3,72098 €
+2Cinematografi e teatri 0,43 3,88 1,01533 € € 2,59 3,60696 €
+3Autorimesse e magazzini senza alcuna vendita dire(cid:425)a 0,43 4,05 1,01533 € € 2,71 3,72051 €
+4Campeggi, distributori carburan(cid:415), impian(cid:415) spor(cid:415)vi 0,75 7,02 1,77093 € € 4,69 6,45990 €
+5Stabilimen(cid:415) balneari 0,56 5,15 1,32229 € € 3,44 4,76220 €
+6Esposizioni, autosaloni 0,35 3,38 0,82643 € € 2,26 3,08408 €
+7Alberghi con ristorante 1,15 9,92 2,71542 € € 6,63 9,34143 €
+8Alberghi senza ristorante 0,9 7,8 2,12511 € € 5,21 7,33508 €
+9Case di cura e riposo 1,07 10,49 2,52652 € € 7,01 9,53326 €
+10Ospedali 1,1 10,45 2,59736 € € 6,98 9,57738 €
+11Uffici ed agenzie 1 8,98 2,36124 € € 6,00 8,35938 €
+12Banche, is(cid:415)tu(cid:415) di credito e studi professionali 0,55 5,03 1,29868 € € 3,36 4,65844 €
+13Negozi abbigliamento, calzature, libreria, cartoleria, ferr 0,98 8,45 2,31401 € € 5,64 7,95814 €
+14Edicola, farmacia, tabaccaio, plurilicenze 1,35 11,6 3,18767 € € 7,75 10,93583 €
+15Negozi par(cid:415)colari quali filatelia, tende e tessu(cid:415), tappe(cid:415), 0,69 7 1,62925 € € 4,68 6,30486 €
+16Banchi di mercato beni durevoli(*) 1,2 12,1 2,83349 € € 8,08 10,91562 €
+17A(cid:427)vità ar(cid:415)gianali (cid:415)po bo(cid:425)eghe: parrucchiere, barbiere, 0,95 9,3 2,24318 € € 6,21 8,45507 €
+18A(cid:427)vità ar(cid:415)gianali (cid:415)po bo(cid:425)eghe: falegname, idraulico, fa 0,79 6,9 1,86538 € € 4,61 6,47420 €
+19Carrozzeria, autofficina, ele(cid:425)rauto 0,95 8,55 2,24318 € € 5,71 7,95411 €
+20A(cid:427)vità industriali con capannoni di produzione 0,44 3,45 1,03894 € € 2,30 3,34335 €
+21A(cid:427)vità ar(cid:415)gianali di produzione beni specifici 0,65 4,95 1,53480 € € 3,31 4,84113 €
+22Ristoran(cid:415), tra(cid:425)orie, osterie, pizzerie, pub 3,35 30,15 7,91015 € € 20,14 28,04868 €
+23Mense, birrerie, amburgherie 3,45 30,1 8,14627 € € 20,11 28,25140 €
+24Bar, caffè, pas(cid:415)cceria 3,2 28 7,55596 € € 18,70 26,25841 €
+25Supermercato, pane e pasta, macelleria, salumi e formag 1,79 16 4,22662 € € 10,69 14,91373 €
+26Plurilicenze alimentari e/o miste 1,94 18,39 4,58080 € € 12,28 16,86430 €
+27Ortofru(cid:425)a, pescherie, fiori e piante, pizza al taglio 4,34 39,49 10,24777 € € 26,38 36,62490 €
+28Ipermerca(cid:415) di generi mis(cid:415) 1,75 16,4 4,13217 € € 10,95 15,08646 €
+29Banchi di mercato generi alimentari(*) 3,55 32,2 8,38240 € € 21,51 29,89022 €
+30Discoteche, night club 1,2 11,7 2,83349 € € 7,81 10,64844 €
+----- pagina 2, tabella 1 (31 righe) -----
+Categoria | Descrizione categoria | Kc | Kd | QUOTA FISSA Euro/m2 Quf*Kc | QUOTA VARIABILE Euro/m2⏎Quv*Kd | TARIFFA TOTALE Euro/m2⏎QF+QV
+1 | Musei, biblioteche, scuole, associazioni, luoghi di culto | 0,45 | 3,98 | 1,06256 € | € 2,66 | 3,72098 €
+2 | Cinematografi e teatri | 0,43 | 3,88 | 1,01533 € | € 2,59 | 3,60696 €
+3 | Autorimesse e magazzini senza alcuna vendita dire(cid:425)a | 0,43 | 4,05 | 1,01533 € | € 2,71 | 3,72051 €
+4 | Campeggi, distributori carburan(cid:415), impian(cid:415) spor(cid:415)vi | 0,75 | 7,02 | 1,77093 € | € 4,69 | 6,45990 €
+5 | Stabilimen(cid:415) balneari | 0,56 | 5,15 | 1,32229 € | € 3,44 | 4,76220 €
+6 | Esposizioni, autosaloni | 0,35 | 3,38 | 0,82643 € | € 2,26 | 3,08408 €
+7 | Alberghi con ristorante | 1,15 | 9,92 | 2,71542 € | € 6,63 | 9,34143 €
+8 | Alberghi senza ristorante | 0,9 | 7,8 | 2,12511 € | € 5,21 | 7,33508 €
+9 | Case di cura e riposo | 1,07 | 10,49 | 2,52652 € | € 7,01 | 9,53326 €
+10 | Ospedali | 1,1 | 10,45 | 2,59736 € | € 6,98 | 9,57738 €
+11 | Uffici ed agenzie | 1 | 8,98 | 2,36124 € | € 6,00 | 8,35938 €
+12 | Banche, is(cid:415)tu(cid:415) di credito e studi professionali | 0,55 | 5,03 | 1,29868 € | € 3,36 | 4,65844 €
+13 | Negozi abbigliamento, calzature, libreria, cartoleria, ferr | 0,98 | 8,45 | 2,31401 € | € 5,64 | 7,95814 €
+14 | Edicola, farmacia, tabaccaio, plurilicenze | 1,35 | 11,6 | 3,18767 € | € 7,75 | 10,93583 €
+15 | Negozi par(cid:415)colari quali filatelia, tende e tessu(cid:415), tappe(cid:415), | 0,69 | 7 | 1,62925 € | € 4,68 | 6,30486 €
+16 | Banchi di mercato beni durevoli(*) | 1,2 | 12,1 | 2,83349 € | € 8,08 | 10,91562 €
+17 | A(cid:427)vità ar(cid:415)gianali (cid:415)po bo(cid:425)eghe: parrucchiere, barbiere, | 0,95 | 9,3 | 2,24318 € | € 6,21 | 8,45507 €
+18 | A(cid:427)vità ar(cid:415)gianali (cid:415)po bo(cid:425)eghe: falegname, idraulico, fa | 0,79 | 6,9 | 1,86538 € | € 4,61 | 6,47420 €
+19 | Carrozzeria, autofficina, ele(cid:425)rauto | 0,95 | 8,55 | 2,24318 € | € 5,71 | 7,95411 €
+20 | A(cid:427)vità industriali con capannoni di produzione | 0,44 | 3,45 | 1,03894 € | € 2,30 | 3,34335 €
+21 | A(cid:427)vità ar(cid:415)gianali di produzione beni specifici | 0,65 | 4,95 | 1,53480 € | € 3,31 | 4,84113 €
+22 | Ristoran(cid:415), tra(cid:425)orie, osterie, pizzerie, pub | 3,35 | 30,15 | 7,91015 € | € 20,14 | 28,04868 €
+23 | Mense, birrerie, amburgherie | 3,45 | 30,1 | 8,14627 € | € 20,11 | 28,25140 €
+24 | Bar, caffè, pas(cid:415)cceria | 3,2 | 28 | 7,55596 € | € 18,70 | 26,25841 €

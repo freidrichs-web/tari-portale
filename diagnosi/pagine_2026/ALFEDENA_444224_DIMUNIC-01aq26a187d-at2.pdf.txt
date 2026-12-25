@@ -1,0 +1,53 @@
+===== pagina 1: testo =====
+1
+COMUNE DI ALFEDENA
+Allegato A) alla deliberazione Consiglio Comunale n 17 del 16-07-2026
+TARIFFA PER LA DETERMINAZIONE DELLA TASSA SUI RIFIUTI (TARI) ANNO 2026
+AL NETTO DEL TRIBUTO PROVINCIALE
+TARIFFA UTENZE DOMESTICHE
+Le tariffe delle singole utenze risultano:
+1 Per le abitazioni dalla combinazione delle due quote previste (fissa e variabile)
+2 Per le pertinenze dalla sola quota fissa prevista
+In base al numero dei componenti e superficie, come da seguente tabella:
+UTENZE DOMESTICHE
+QUOTA FISSA QUOTA VARIABILE
+COD. TARIFFA NUMERO OCC.
+coefficiente coefficiente produttivo
+Euro/mq Anno Euro/anno
+adattamento Ka (kb)
+T0001 CAT. DOM. 1 OCC. 1 0,75 0,39 0,80 30,70
+T0002 CAT. DOM. 2 OCC. 2 0,88 0,45 1,40 53,72
+T0003 CAT. DOM. 3 OCC. 3 1,00 0,51 1,80 69,07
+T0004 CAT. DOM. 4 OCC. 4 1,08 0,56 2,20 84,42
+T0005 CAT. DOM. 5 OCC. 5 1,11 0,57 2,90 111,28
+T0006 CAT. DOM. 6+ OCC. 6+ 1,10 0,57 3,40 130,47
+PERTINENZE UTENZE DOMESTICHE
+QUOTA FISSA
+COD. TARIFFA NUMERO OCC.
+coefficiente
+Euro/mq Anno
+adattamento Ka
+T0011 CAT. PERT. DOM. 1 OCC. 1 0,75 0,39
+T0012 CAT. PERT. DOM. 2 OCC. 2 0,88 0,45
+T0013 CAT. PERT. DOM. 3 OCC. 3 1,00 0,51
+T0014 CAT. PERT. DOM. 4 OCC. 4 1,08 0,56
+T0015 CAT. PERT. DOM. 5 OCC. 5 1,11 0,57
+T0016 CAT. PERT. DOM. 6+ OCC. 6+ 1,10 0,57
+----- pagina 1, tabella 1 (8 righe) -----
+COD. | TARIFFA | NUMERO OCC. | QUOTA FISSA |  | QUOTA VARIABILE | 
+ |  |  | coefficiente⏎adattamento Ka | Euro/mq Anno | coefficiente produttivo⏎(kb) | Euro/anno
+T0001 | CAT. DOM. 1 OCC. | 1 | 0,75 | 0,39 | 0,80 | 30,70
+T0002 | CAT. DOM. 2 OCC. | 2 | 0,88 | 0,45 | 1,40 | 53,72
+T0003 | CAT. DOM. 3 OCC. | 3 | 1,00 | 0,51 | 1,80 | 69,07
+T0004 | CAT. DOM. 4 OCC. | 4 | 1,08 | 0,56 | 2,20 | 84,42
+T0005 | CAT. DOM. 5 OCC. | 5 | 1,11 | 0,57 | 2,90 | 111,28
+T0006 | CAT. DOM. 6+ OCC. | 6+ | 1,10 | 0,57 | 3,40 | 130,47
+----- pagina 1, tabella 2 (8 righe) -----
+COD. | TARIFFA | NUMERO OCC. | QUOTA FISSA | 
+ |  |  | coefficiente⏎adattamento Ka | Euro/mq Anno
+T0011 | CAT. PERT. DOM. 1 OCC. | 1 | 0,75 | 0,39
+T0012 | CAT. PERT. DOM. 2 OCC. | 2 | 0,88 | 0,45
+T0013 | CAT. PERT. DOM. 3 OCC. | 3 | 1,00 | 0,51
+T0014 | CAT. PERT. DOM. 4 OCC. | 4 | 1,08 | 0,56
+T0015 | CAT. PERT. DOM. 5 OCC. | 5 | 1,11 | 0,57
+T0016 | CAT. PERT. DOM. 6+ OCC. | 6+ | 1,10 | 0,57

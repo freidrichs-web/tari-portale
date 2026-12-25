@@ -1,0 +1,59 @@
+===== pagina 1: testo =====
+TARIFFE TARI 2026
+COMUNE DI PIETRAROJA (BN)
+Categoria Rsu Nucleo Familiare Tariffa Fissa Tariffa Variabile Ka Kb Kc Kd
+010000 - Utenze domestiche - Abitazioni Uno 0,5091 45,3474 0,75 0,8 0 0
+010000 - Utenze domestiche - Abitazioni Due 0,6198 88,322 0,88 1,8 0 0
+010000 - Utenze domestiche - Abitazioni Tre 0,7099 108,412 1 2,05 0 0
+010000 - Utenze domestiche - Abitazioni Quattro 0,768 150,353 1,08 2,59 0 0
+010000 - Utenze domestiche - Abitazioni Cinque 0,7877 178,2103 1,11 3,25 0 0
+010000 - Utenze domestiche - Abitazioni Sei o più 0,7938 205,051 1,1 4,1 0 0
+010900 - Altri Immobi./aree ad. usi var 0,52 26,2 1 2,05 0 0
+011100 - Domestiche doppia riduzione 0,53 25,16 0 0 0 0
+011900 - Altri Immobi./aree ad. usi var 0,52 26,2 0 0 0 0
+ND1 - Musei, biblioteche, scuole,... 0,1012 0,989 0 0 0,57 5,5
+ND2 - Campeggi, distributori carb... 0,3875 2,5609 0 0 0,74 8,5
+ND3 - Stabilimenti balneari 0 0 0 0 0 0
+ND4 - Esposizioni, autosaloni 0,1074 1,5918 0 0 0,6 6,5
+ND5 - Alberghi con ristorante 0,815 4,1022 0 0 1,55 13,64
+ND6 - Alberghi senza ristorante 0,5301 2,464 0 0 0,99 8,7
+ND7 - Case di cura e riposo 0,5516 3,131 0 0 1,04 11
+ND8 - Uffici, agenzie, studi prof... 0,5498 4,1055 0 0 1,05 12
+ND9 - Banche ed istituti di credi... 0,3313 2,1466 0 0 0,63 7,51
+ND10 - Negozi di abbigliamento, ca... 0,1774 3,3248 0 0 0,6 11
+ND11 - Edicola, farmacia, tabaccai... 0,7813 5,7122 0 0 1,52 18
+ND12 - Attivita' artigianali tipo ... 0,5488 3,2517 0 0 1,06 11,34
+ND13 - Carrozzeria, autofficina, e... 0,3752 3,844 0 0 0,63 12
+ND14 - Attivita' industriali con cap. 0,3996 2,612 0 0 0,65 10
+ND15 - Attivita' artigianali di pr... 0,4995 3,2225 0 0 0,95 11,3
+ND16 - Ristoranti, trattorie, oste... 2,9077 14,338 0 0 5,54 48,74
+ND17 - Bar, caffe', pasticceria 2,331 11,077 0 0 4,38 38,5
+ND18 - Supermercato,pane e pasta, ... 0,2944 5,0146 0 0 0,57 14,84
+ND19 - Plurilicenze alimentari e/o... 1,5701 9,893 0 0 3,02 30,55
+ND20 - Ortofrutta, pescherie, fior... 5,6503 29,9688 0 0 6 34
+----- pagina 1, tabella 1 (28 righe) -----
+Uno | 0,5091 | 45,3474 | 0,75 | 0,8 | 0
+Due | 0,6198 | 88,322 | 0,88 | 1,8 | 0
+Tre | 0,7099 | 108,412 | 1 | 2,05 | 0
+Quattro | 0,768 | 150,353 | 1,08 | 2,59 | 0
+Cinque | 0,7877 | 178,2103 | 1,11 | 3,25 | 0
+Sei o più | 0,7938 | 205,051 | 1,1 | 4,1 | 0
+ | 0,52 | 26,2 | 1 | 2,05 | 0
+ | 0,53 | 25,16 | 0 | 0 | 0
+ | 0,52 | 26,2 | 0 | 0 | 0
+ | 0,1012 | 0,989 | 0 | 0 | 0,57
+ | 0,3875 | 2,5609 | 0 | 0 | 0,74
+ | 0 | 0 | 0 | 0 | 0
+ | 0,1074 | 1,5918 | 0 | 0 | 0,6
+ | 0,815 | 4,1022 | 0 | 0 | 1,55
+ | 0,5301 | 2,464 | 0 | 0 | 0,99
+ | 0,5516 | 3,131 | 0 | 0 | 1,04
+ | 0,5498 | 4,1055 | 0 | 0 | 1,05
+ | 0,3313 | 2,1466 | 0 | 0 | 0,63
+ | 0,1774 | 3,3248 | 0 | 0 | 0,6
+ | 0,7813 | 5,7122 | 0 | 0 | 1,52
+ | 0,5488 | 3,2517 | 0 | 0 | 1,06
+ | 0,3752 | 3,844 | 0 | 0 | 0,63
+ | 0,3996 | 2,612 | 0 | 0 | 0,65
+ | 0,4995 | 3,2225 | 0 | 0 | 0,95
+ | 2,9077 | 14,338 | 0 | 0 | 5,54

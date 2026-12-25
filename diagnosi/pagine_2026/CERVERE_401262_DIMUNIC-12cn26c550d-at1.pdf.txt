@@ -1,0 +1,77 @@
+===== pagina 1: testo =====
+COMUNE DI CERVERE
+PROVINCIA DI CUNEO
+_____________
+Tariffe TARI 2026
+GETTITO UTENZE DOMESTICHE
+Parte Fissa Parte Variabile Totale
+Utenza domestica (1 componente) 20.589,10 12.975,39 33.564,49
+Utenza domestica (2 componenti) 33.148,17 37.988,68 71.136,85
+Utenza domestica (3 componenti) 18.691,88 22.443,32 41.135,20
+Utenza domestica (4 componenti) 16.166,13 22.183,26 38.349,39
+Utenza domestica (5 componenti) 8.113,74 10.977,16 19.090,90
+Utenza domestica (6 componenti e oltre) 2.863,95 3.824,32 6.688,27
+Totale 99.572,97 110.392,13 209.965,10
+GETTITO ATTIVITA’ PRODUTTIVE
+Parte Fissa Parte Variabile Totale
+Musei, biblioteche, scuole, associazioni, luoghi di culto 309,39 919,52 1.228,91
+Campeggi, distributori carburanti 283,05 851,49 1.134,54
+Stabilimenti balneari 0,00 0,00 0,00
+Esposizioni, autosaloni 175,65 535,40 711,05
+Alberghi con ristorante 0,00 0,00 0,00
+Alberghi senza ristorante 0,00 0,00 0,00
+Case di cura e riposo 416,58 1.254,30 1.670,88
+Uffici, agenzie 1.702,91 5.042,47 6.745,38
+Banche, istituti di credito e studi professionali 180,99 541,65 722,64
+Negozi abbigliamento, calzature, libreria, cartoleria, ferramenta e altri
+1.659,59 4.031,47 5.691,06
+beni durevoli
+Edicola, farmacia, tabaccaio, plurilicenze 49,94 150,23 200,17
+Attività artigianali tipo botteghe (falegname, idraulico, fabbro, elettricista,
+187,24 561,23 748,47
+parrucchiere)
+Carrozzeria, autofficina, elettrauto 853,24 2.019,35 2.872,59
+Attività industriali con capannoni di produzione 534,34 1.332,13 1.866,47
+Attività artigianali di produzione beni specifici 1.217,02 2.909,90 4.126,92
+Ristoranti, trattorie, osterie, pizzerie 2.497,82 7.488,71 9.986,53
+Bar, caffè, pasticceria 599,66 1.796,96 2.396,62
+Supermercato, pane e pasta, macelleria, salumi e formaggi, generi
+327,03 985,53 1.312,56
+alimentari
+Plurilicenze alimentari e/o miste 1.299,09 3.713,31 5.012,40
+Ortofrutta, pescherie, fiori e piante 356,70 1.055,00 1.411,70
+Discoteche, night club 0,00 0,00 0,00
+Autorimesse, magazzini senza vendita diretta 4.921,38 12.120,79 17.042,17
+----- pagina 1, tabella 1 (8 righe) -----
+GETTITO UTENZE DOMESTICHE | Parte Fissa | Parte Variabile | Totale
+Utenza domestica (1 componente) | 20.589,10 | 12.975,39 | 33.564,49
+Utenza domestica (2 componenti) | 33.148,17 | 37.988,68 | 71.136,85
+Utenza domestica (3 componenti) | 18.691,88 | 22.443,32 | 41.135,20
+Utenza domestica (4 componenti) | 16.166,13 | 22.183,26 | 38.349,39
+Utenza domestica (5 componenti) | 8.113,74 | 10.977,16 | 19.090,90
+Utenza domestica (6 componenti e oltre) | 2.863,95 | 3.824,32 | 6.688,27
+Totale | 99.572,97 | 110.392,13 | 209.965,10
+----- pagina 1, tabella 2 (23 righe) -----
+GETTITO ATTIVITA’ PRODUTTIVE | Parte Fissa | Parte Variabile | Totale
+Musei, biblioteche, scuole, associazioni, luoghi di culto | 309,39 | 919,52 | 1.228,91
+Campeggi, distributori carburanti | 283,05 | 851,49 | 1.134,54
+Stabilimenti balneari | 0,00 | 0,00 | 0,00
+Esposizioni, autosaloni | 175,65 | 535,40 | 711,05
+Alberghi con ristorante | 0,00 | 0,00 | 0,00
+Alberghi senza ristorante | 0,00 | 0,00 | 0,00
+Case di cura e riposo | 416,58 | 1.254,30 | 1.670,88
+Uffici, agenzie | 1.702,91 | 5.042,47 | 6.745,38
+Banche, istituti di credito e studi professionali | 180,99 | 541,65 | 722,64
+Negozi abbigliamento, calzature, libreria, cartoleria, ferramenta e altri⏎beni durevoli | 1.659,59 | 4.031,47 | 5.691,06
+Edicola, farmacia, tabaccaio, plurilicenze | 49,94 | 150,23 | 200,17
+Attività artigianali tipo botteghe (falegname, idraulico, fabbro, elettricista,⏎parrucchiere) | 187,24 | 561,23 | 748,47
+Carrozzeria, autofficina, elettrauto | 853,24 | 2.019,35 | 2.872,59
+Attività industriali con capannoni di produzione | 534,34 | 1.332,13 | 1.866,47
+Attività artigianali di produzione beni specifici | 1.217,02 | 2.909,90 | 4.126,92
+Ristoranti, trattorie, osterie, pizzerie | 2.497,82 | 7.488,71 | 9.986,53
+Bar, caffè, pasticceria | 599,66 | 1.796,96 | 2.396,62
+Supermercato, pane e pasta, macelleria, salumi e formaggi, generi⏎alimentari | 327,03 | 985,53 | 1.312,56
+Plurilicenze alimentari e/o miste | 1.299,09 | 3.713,31 | 5.012,40
+Ortofrutta, pescherie, fiori e piante | 356,70 | 1.055,00 | 1.411,70
+Discoteche, night club | 0,00 | 0,00 | 0,00
+Autorimesse, magazzini senza vendita diretta | 4.921,38 | 12.120,79 | 17.042,17

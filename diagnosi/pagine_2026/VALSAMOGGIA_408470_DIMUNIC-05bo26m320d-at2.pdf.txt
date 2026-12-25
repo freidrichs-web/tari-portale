@@ -1,0 +1,68 @@
+===== pagina 1: testo =====
+TARIFFE TARI ANNO 2026
+Categoria TARI ips iqs Tariffa 2026
+DOMESTICHE €/mq
+D01. Abitazioni 1 componente familiare 0,78 0,60 1,42680
+D02. Abitazioni 2 componenti familiari 1,02 0,60 1,86582
+D03. Abitazioni 3 componenti familiari 1,10 0,60 2,01216
+D04. Abitazioni 4 componenti familiari 1,13 0,60 2,06703
+D05. Abitazioni 5 componenti familiari 1,18 0,60 2,15850
+D06. Abitazioni 6 o più componenti familiari 1,24 0,60 2,26825
+NON DOMESTICHE
+N01. Musei, biblioteche, scuole, associazioni, luoghi di culto, scuole dell'infanzia, primarie secondarie e I 0,85 1,10 2,85056
+N02. Cinematografi, teatri 0,54 1,10 1,81094
+N03. Autorimesse, magazzini senza vendita diretta 0,76 1,10 2,54873
+N04. Campeggi, distributori carburanti, impianti sportivi 0,97 1,10 3,25299
+N05. Stabilimenti balneari, stazioni ferroviarie e autobus 1,00 1,10 3,35360
+N06. Autosaloni, esposizioni 0,65 1,10 2,17984
+N07. Alberghi con ristorante, Agriturismi con ristorazione 1,52 1,10 5,09747
+N08. Alberghi senza ristorante, case e appartamenti per vacanze 1,29 1,10 4,32614
+N09. Carceri, case di cura e di riposo, caserme 1,27 1,10 4,25907
+N010. Ospedali 1,50 1,10 5,03039
+N011. Uffici ed agenzie 1,93 1,10 6,47244
+N12. Banche, istituti di credito, studi professionali 0,78 1,10 2,61580
+N13. Negozi di abbigliamento, Cartolerie, librerie, calzature, ferramenta ed altri beni durevoli 1,79 1,10 6,00294
+N14. Edicole, farmacie, plurilicenza, tabaccai 2,29 1,10 7,67973
+N15. Negozi antiquariato, cappelli, filatelia, ombrelli, tappeti, tende e tessuti, commercio ingrosso 1,05 1,10 3,52128
+N16. Banchi di mercato di beni durevoli, posteggi di mercato 0,00 1,10 0,00000
+N17. Barbiere, estetista, parrucchiere, lavanderia 1,88 1,10 6,30476
+N18. Elettricista, fabbro, falegname, idraulico 1,31 1,10 4,39321
+N19. Autofficina, carrozzeria, elettrauto, autolavaggi 1,05 1,10 3,52128
+N20. Attività industriali con capannoni di produzione 1,17 1,10 3,92371
+N21. Attività artigianali di produzione beni specifici 1,38 1,10 4,62796
+N22. Osterie, pizzerie, pub, ristoranti, trattorie 3,53 1,10 11,83819
+N23. Birrerie, hamburgerie, mense 3,08 1,10 10,32907
+N24. Bar, caffè, pasticceria 2,51 1,10 8,41753
+N25. Generi alimentari (macellerie, pane e pasta, salumi e formaggi, supermercati) 2,56 1,10 8,58520
+N26. Plurilicenze alimentari e miste, frantoi, molini, produttori di vino, oleifici 0,00 1,10 0,00000
+N27. Fiori e piante, ortofrutta, pescherie, pizza al taglio 4,55 1,10 15,25886
+N28. Ipermercati di generi misti 1,98 1,10 6,64012
+N29. Banchi di mercato generi alimentari 0,00 1,10 0,00000
+N30. Discoteche, night club, sale scommesse 1,32 1,10 4,42675
+N31 B&B 1,29 1,10 4,32614
+----- pagina 1, tabella 1 (42 righe) -----
+TARIFFE TARI ANNO 2026 |  |  | 
+Categoria TARI⏎DOMESTICHE | ips | iqs | Tariffa 2026⏎€/mq
+D01. Abitazioni 1 componente familiare | 0,78 | 0,60 | 1,42680
+D02. Abitazioni 2 componenti familiari | 1,02 | 0,60 | 1,86582
+D03. Abitazioni 3 componenti familiari | 1,10 | 0,60 | 2,01216
+D04. Abitazioni 4 componenti familiari | 1,13 | 0,60 | 2,06703
+D05. Abitazioni 5 componenti familiari | 1,18 | 0,60 | 2,15850
+D06. Abitazioni 6 o più componenti familiari | 1,24 | 0,60 | 2,26825
+NON DOMESTICHE |  |  | 
+N01. Musei, biblioteche, scuole, associazioni, luoghi di culto, scuole dell'infanzia, primarie secondarie e I | 0,85 | 1,10 | 2,85056
+N02. Cinematografi, teatri | 0,54 | 1,10 | 1,81094
+N03. Autorimesse, magazzini senza vendita diretta | 0,76 | 1,10 | 2,54873
+N04. Campeggi, distributori carburanti, impianti sportivi | 0,97 | 1,10 | 3,25299
+N05. Stabilimenti balneari, stazioni ferroviarie e autobus | 1,00 | 1,10 | 3,35360
+N06. Autosaloni, esposizioni | 0,65 | 1,10 | 2,17984
+N07. Alberghi con ristorante, Agriturismi con ristorazione | 1,52 | 1,10 | 5,09747
+N08. Alberghi senza ristorante, case e appartamenti per vacanze | 1,29 | 1,10 | 4,32614
+N09. Carceri, case di cura e di riposo, caserme | 1,27 | 1,10 | 4,25907
+N010. Ospedali | 1,50 | 1,10 | 5,03039
+N011. Uffici ed agenzie | 1,93 | 1,10 | 6,47244
+N12. Banche, istituti di credito, studi professionali | 0,78 | 1,10 | 2,61580
+N13. Negozi di abbigliamento, Cartolerie, librerie, calzature, ferramenta ed altri beni durevoli | 1,79 | 1,10 | 6,00294
+N14. Edicole, farmacie, plurilicenza, tabaccai | 2,29 | 1,10 | 7,67973
+N15. Negozi antiquariato, cappelli, filatelia, ombrelli, tappeti, tende e tessuti, commercio ingrosso | 1,05 | 1,10 | 3,52128
+N16. Banchi di mercato di beni durevoli, posteggi di mercato | 0,00 | 1,10 | 0,00000

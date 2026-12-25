@@ -1,0 +1,51 @@
+===== pagina 1: testo =====
+Allegato 1
+PEF 2026-2029
+2026 2027 2028 2029 Post 2029
+Comune di San Giorgio di Lomellina Comune di San Giorgio di Lomellina Comune di San Giorgio di Lomellina Comune di San Giorgio di Lomellina Comune di San Giorgio di Lomellina
+Costi del/i gestore/i Costi Ciclo integrato Costi del/i gestore/i Costi Ciclo integrato Costi del/i gestore/i Costi Ciclo integrato Costi del/i gestore/i Costi Ciclo integrato Costi del/i gestore/i Costi Ciclo integrato
+diverso/i dal Comune del/i Comune/i RU (TOT PEF) diverso/i dal Comune del/i Comune/i RU (TOT PEF) diverso/i dal Comune del/i Comune/i RU (TOT PEF) diverso/i dal Comune del/i Comune/i RU (TOT PEF) diverso/i dal Comune del/i Comune/i RU (TOT PEF)
+Costi dell’attività di raccolta e trasporto dei rifiuti urbani indifferenziati CRT 1 7.333 - 1 7.333 1 7.333 - 1 7.333 1 7.333 - 1 7.333 1 7.333 - 1 7.333
+Costi dell’attività di trattamento e smaltimento dei rifiuti urbani CTS - - - - - - - - - - - -
+Costi dell’attività di trattamento e recupero dei rifiuti urbani CTR 4 8.788 - 4 8.788 4 8.788 - 4 8.788 4 8.788 - 4 8.788 4 8.788 - 4 8.788
+Costi dell’attività di raccolta e trasporto delle frazioni differenziate CRD 9 8.180 - 9 8.180 9 8.180 - 9 8.180 9 8.180 - 9 8.180 9 8.180 - 9 8.180
+Costi operativi variabili previsionali di cui all'articolo 17.2 del MTR-3 CTS∆expTV - - - - - - - - - - - -
+Costi operativi variabili previsionali di cui all'articolo 17.3 del MTR-3 COEXP116,TV - - - - - - - - - - - -
+Costi operativi variabili previsionali di cui all'articolo 17.4 del MTR-3 CQEXPTV - - - - - - - - - - - -
+Costi operativi variabili previsionali di cui all'articolo 17.5 del MTR-3 COANT,TV 1 .552 - 1 .552 4 .060 - 4 .060 4 .060 - 4 .060 4 .060 - 4 .060
+Costi operativi incentivanti sistematici variabili di cui all'articolo 10 del MTR-3 COnewEXPTV - - - - - - - - - - - -
+Costi operativi incentivanti non sistematici variabili di cui all'articolo 10 del MTR-3 COIEXPTV - - - - - - - - - - - -
+Fattore di Sharing b 0 ,40 0 ,40 0 ,40 0 ,40 0 ,40 0 ,40 0 ,40 0 ,40 0 ,40 0 ,40 0 ,40 0 ,40
+Proventi della vendita di materiale ed energia derivante da rifiuti AR 5 .371 - 5 .371 5 .371 - 5 .371 5 .371 - 5 .371 5 .371 - 5 .371
+Ricavi derivanti dai corrispettivi riconosciuti dai sistemi collettivi di compliance ARsc 9 54 - 9 54 9 54 - 9 54 9 54 - 9 54 9 54 - 9 54
+Ricavi derivanti dai corrispettivi riconosciuti dal dai sistemi collettivi di compliance dopo sharing b(ARa + ARsc,a) 2 .530 - 2 .530 2 .530 - 2 .530 2 .530 - 2 .530 2 .530 - 2 .530
+Componente a conguaglio relativa ai costi variabili RCtotTV - - - 1 .807 - 1 .807 - - - - - -
+di cui quote pregresse recuperate nell'anno a - quota variabile RC∆(T-Tmax)pre,TV,a - - - - - - - - - - - - - - -
+Oneri relativi all'IVA indetraibile - PARTE VARIABILE 1 6.332 1 6.332 1 6.764 1 6.764 1 6.764 1 6.764 1 6.764 1 6.764
+∑TVa totale delle entrate tariffarie relative alle componenti di costo variabile dopo le detrazioni di cui al. Art, 4.5 Del. 397/2025/R/Rif 1 63.323 1 6.332 1 79.655 1 67.637 1 6.
+----- pagina 1, tabella 1 (84 righe) -----
+PEF 2026-2029 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | 2026 |  |  | 2027 |  |  | 2028 |  |  | 2029 |  |  | Post 2029 |  | 
+ |  | Comune di San Giorgio di Lomellina |  |  | Comune di San Giorgio di Lomellina |  |  | Comune di San Giorgio di Lomellina |  |  | Comune di San Giorgio di Lomellina |  |  | Comune di San Giorgio di Lomellina |  | 
+ |  | Costi del/i gestore/i⏎diverso/i dal Comune | Costi⏎del/i Comune/i | Ciclo integrato⏎RU (TOT PEF) | Costi del/i gestore/i⏎diverso/i dal Comune | Costi⏎del/i Comune/i | Ciclo integrato⏎RU (TOT PEF) | Costi del/i gestore/i⏎diverso/i dal Comune | Costi⏎del/i Comune/i | Ciclo integrato⏎RU (TOT PEF) | Costi del/i gestore/i⏎diverso/i dal Comune | Costi⏎del/i Comune/i | Ciclo integrato⏎RU (TOT PEF) | Costi del/i gestore/i⏎diverso/i dal Comune | Costi⏎del/i Comune/i | Ciclo integrato⏎RU (TOT PEF)
+ | Costi dell’attività di raccolta e trasporto dei rifiuti urbani indifferenziati CRT | 1 7.333 | - | 1 7.333 | 1 7.333 | - | 1 7.333 | 1 7.333 | - | 1 7.333 | 1 7.333 | - | 1 7.333 |  |  | 
+ | Costi dell’attività di trattamento e smaltimento dei rifiuti urbani CTS | - | - | - | - | - | - | - | - | - | - | - | - |  |  | 
+ | Costi dell’attività di trattamento e recupero dei rifiuti urbani CTR | 4 8.788 | - | 4 8.788 | 4 8.788 | - | 4 8.788 | 4 8.788 | - | 4 8.788 | 4 8.788 | - | 4 8.788 |  |  | 
+ | Costi dell’attività di raccolta e trasporto delle frazioni differenziate CRD | 9 8.180 | - | 9 8.180 | 9 8.180 | - | 9 8.180 | 9 8.180 | - | 9 8.180 | 9 8.180 | - | 9 8.180 |  |  | 
+ | Costi operativi variabili previsionali di cui all'articolo 17.2 del MTR-3 CTS∆expTV | - | - | - | - | - | - | - | - | - | - | - | - |  |  | 
+ | Costi operativi variabili previsionali di cui all'articolo 17.3 del MTR-3 COEXP116,TV | - | - | - | - | - | - | - | - | - | - | - | - |  |  | 
+ | Costi operativi variabili previsionali di cui all'articolo 17.4 del MTR-3 CQEXPTV | - | - | - | - | - | - | - | - | - | - | - | - |  |  | 
+ | Costi operativi variabili previsionali di cui all'articolo 17.5 del MTR-3 COANT,TV | 1 .552 | - | 1 .552 | 4 .060 | - | 4 .060 | 4 .060 | - | 4 .060 | 4 .060 | - | 4 .060 |  |  | 
+ | Costi operativi incentivanti sistematici variabili di cui all'articolo 10 del MTR-3 COnewEXPTV | - | - | - | - | - | - | - | - | - | - | - | - |  |  | 
+ | Costi operativi incentivanti non sistematici variabili di cui all'articolo 10 del MTR-3 COIEXPTV | - | - | - | - | - | - | - | - | - | - | - | - |  |  | 
+ | Fattore di Sharing b | 0 ,40 | 0 ,40 | 0 ,40 | 0 ,40 | 0 ,40 | 0 ,40 | 0 ,40 | 0 ,40 | 0 ,40 | 0 ,40 | 0 ,40 | 0 ,40 |  |  | 
+ | Proventi della vendita di materiale ed energia derivante da rifiuti AR | 5 .371 | - | 5 .371 | 5 .371 | - | 5 .371 | 5 .371 | - | 5 .371 | 5 .371 | - | 5 .371 |  |  | 
+ | Ricavi derivanti dai corrispettivi riconosciuti dai sistemi collettivi di compliance ARsc | 9 54 | - | 9 54 | 9 54 | - | 9 54 | 9 54 | - | 9 54 | 9 54 | - | 9 54 |  |  | 
+ | Ricavi derivanti dai corrispettivi riconosciuti dal dai sistemi collettivi di compliance dopo sharing b(ARa + ARsc,a) | 2 .530 | - | 2 .530 | 2 .530 | - | 2 .530 | 2 .530 | - | 2 .530 | 2 .530 | - | 2 .530 |  |  | 
+ | Componente a conguaglio relativa ai costi variabili RCtotTV | - | - | - | 1 .807 | - | 1 .807 | - | - | - | - | - | - |  |  | 
+ | di cui quote pregresse recuperate nell'anno a - quota variabile RC∆(T-Tmax)pre,TV,a | - | - | - | - | - | - | - | - | - | - | - | - | - | - | -
+ | Oneri relativi all'IVA indetraibile - PARTE VARIABILE |  | 1 6.332 | 1 6.332 |  | 1 6.764 | 1 6.764 |  | 1 6.764 | 1 6.764 |  | 1 6.764 | 1 6.764 |  |  | 
+ | ∑TVa totale delle entrate tariffarie relative alle componenti di costo variabile dopo le detrazioni di cui al. Art, 4.5 Del. 397/2025/R/Rif | 1 63.323 | 1 6.332 | 1 79.655 | 1 67.637 | 1 6.764 | 1 84.401 | 1 65.830 | 1 6.764 | 1 82.594 | 1 65.830 | 1 6.764 | 1 82.594 |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | Costi dell’attività di spazzamento e di lavaggio CSL | - | 2 4.720 | 2 4.720 | - | 2 1.562 | 2 1.562 | - | 2 1.562 | 2 1.562 | - | 2 1.562 | 2 1.562 |  |  | 

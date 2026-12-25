@@ -1,0 +1,50 @@
+===== pagina 9: testo =====
+PEF 2026-2029
+2026 2027 2028 2029 Post 2029
+Loiano Loiano Loiano Loiano Loiano
+Costi del/i gestore/i Costi Ciclo integrato Costi del/i gestore/i Costi Ciclo integrato Costi del/i gestore/i Costi Ciclo integrato Costi del/i gestore/i Costi Ciclo integrato Costi del/i gestore/i Costi Ciclo integrato
+diverso/i dal Comune del/i Comune/i RU (TOT PEF) diverso/i dal Comune del/i Comune/i RU (TOT PEF) diverso/i dal Comune del/i Comune/i RU (TOT PEF) diverso/i dal Comune del/i Comune/i RU (TOT PEF) diverso/i dal Comune del/i Comune/i RU (TOT PEF)
+Costi dell’attività di raccolta e trasporto dei rifiuti urbani indifferenziati CRT 7 9.239 - 7 9.239 1 35.321 - 1 35.321 1 35.321 - 1 35.321 1 35.321 - 1 35.321
+Costi dell’attività di trattamento e smaltimento dei rifiuti urbani CTS - - - - - - - - - - - -
+Costi dell’attività di trattamento e recupero dei rifiuti urbani CTR 1 69.501 - 1 69.501 2 55.390 - 2 55.390 2 55.390 - 2 55.390 2 55.390 - 2 55.390
+Costi dell’attività di raccolta e trasporto delle frazioni differenziate CRD 2 62.871 - 2 62.871 4 48.165 - 4 48.165 4 48.165 - 4 48.165 4 48.165 - 4 48.165
+Costi operativi variabili previsionali di cui all'articolo 17.2 del MTR-3 CTS∆expTV - - - - - - - - - - - -
+Costi operativi variabili previsionali di cui all'articolo 17.3 del MTR-3 COEXP116,TV - - - - - - - - - - - -
+Costi operativi variabili previsionali di cui all'articolo 17.4 del MTR-3 CQEXPTV - - - - - - - - - - - -
+Costi operativi variabili previsionali di cui all'articolo 17.5 del MTR-3 COANT,TV - - - - - - - - - - - -
+Costi operativi incentivanti sistematici variabili di cui all'articolo 10 del MTR-3 COnewEXPTV - - - - - - - - - - - -
+Costi operativi incentivanti non sistematici variabili di cui all'articolo 10 del MTR-3 COIEXPTV - - - - - - - - - - - -
+Fattore di Sharing b 0 ,81 0 ,81 0 ,81 0 ,82 0 ,82 0 ,82 0 ,82 0 ,82 0 ,82 0 ,82 0 ,82 0 ,82
+Proventi della vendita di materiale ed energia derivante da rifiuti AR 7 .244 - 7 .244 1 3.319 - 1 3.319 1 3.319 - 1 3.319 1 3.319 - 1 3.319
+Ricavi derivanti dai corrispettivi riconosciuti dai sistemi collettivi di compliance ARsc 4 9.387 - 4 9.387 4 0.490 - 4 0.490 4 0.490 - 4 0.490 4 0.490 - 4 0.490
+Ricavi derivanti dai corrispettivi riconosciuti dal dai sistemi collettivi di compliance dopo sharing b(ARa + ARsc,a) 4 6.041 - 4 6.041 4 3.855 - 4 3.855 4 3.855 - 4 3.855 4 3.855 - 4 3.855
+Componente a conguaglio relativa ai costi variabili RCtotTV 2 2.864- 3 .264 1 9.601- 7 .997 1 .807- 6 .190 2 94.555 5 .190 2 99.745 5 62.606 7 .020 5 69.626
+di cui quote pregresse recuperate nell'anno a - quota variabile RC∆(T-Tmax)pre,TV,a - - 3 .264- 3 .264 - - - 2 94.555 5 .190 2 99.745 5 62.606 7 .020 5 69.626 7 95.301 6 .043 8 01.344
+Oneri relativi all'IVA indetraibile - PARTE VARIABILE 4 5.327 4 5.327 4 5.327 4 5.327 4 5.327 4 5.327 4 5.327 4 5.327
+∑TVa totale delle entrate tariffarie relative alle componenti di costo variabile dopo le detrazioni di cui al. Art, 4.5 Del. 397/2025/R/Rif 4 88.434 4 2.063 5 30.497 7 87.024 4 
+----- pagina 9, tabella 1 (79 righe) -----
+PEF 2026-2029 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | 2026 |  |  | 2027 |  |  | 2028 |  |  | 2029 |  |  | Post 2029 |  | 
+ |  | Loiano |  |  | Loiano |  |  | Loiano |  |  | Loiano |  |  | Loiano |  | 
+ |  | Costi del/i gestore/i⏎diverso/i dal Comune | Costi⏎del/i Comune/i | Ciclo integrato⏎RU (TOT PEF) | Costi del/i gestore/i⏎diverso/i dal Comune | Costi⏎del/i Comune/i | Ciclo integrato⏎RU (TOT PEF) | Costi del/i gestore/i⏎diverso/i dal Comune | Costi⏎del/i Comune/i | Ciclo integrato⏎RU (TOT PEF) | Costi del/i gestore/i⏎diverso/i dal Comune | Costi⏎del/i Comune/i | Ciclo integrato⏎RU (TOT PEF) | Costi del/i gestore/i⏎diverso/i dal Comune | Costi⏎del/i Comune/i | Ciclo integrato⏎RU (TOT PEF)
+ | Costi dell’attività di raccolta e trasporto dei rifiuti urbani indifferenziati CRT | 7 9.239 | - | 7 9.239 | 1 35.321 | - | 1 35.321 | 1 35.321 | - | 1 35.321 | 1 35.321 | - | 1 35.321 |  |  | 
+ | Costi dell’attività di trattamento e smaltimento dei rifiuti urbani CTS | - | - | - | - | - | - | - | - | - | - | - | - |  |  | 
+ | Costi dell’attività di trattamento e recupero dei rifiuti urbani CTR | 1 69.501 | - | 1 69.501 | 2 55.390 | - | 2 55.390 | 2 55.390 | - | 2 55.390 | 2 55.390 | - | 2 55.390 |  |  | 
+ | Costi dell’attività di raccolta e trasporto delle frazioni differenziate CRD | 2 62.871 | - | 2 62.871 | 4 48.165 | - | 4 48.165 | 4 48.165 | - | 4 48.165 | 4 48.165 | - | 4 48.165 |  |  | 
+ | Costi operativi variabili previsionali di cui all'articolo 17.2 del MTR-3 CTS∆expTV | - | - | - | - | - | - | - | - | - | - | - | - |  |  | 
+ | Costi operativi variabili previsionali di cui all'articolo 17.3 del MTR-3 COEXP116,TV | - | - | - | - | - | - | - | - | - | - | - | - |  |  | 
+ | Costi operativi variabili previsionali di cui all'articolo 17.4 del MTR-3 CQEXPTV | - | - | - | - | - | - | - | - | - | - | - | - |  |  | 
+ | Costi operativi variabili previsionali di cui all'articolo 17.5 del MTR-3 COANT,TV | - | - | - | - | - | - | - | - | - | - | - | - |  |  | 
+ | Costi operativi incentivanti sistematici variabili di cui all'articolo 10 del MTR-3 COnewEXPTV | - | - | - | - | - | - | - | - | - | - | - | - |  |  | 
+ | Costi operativi incentivanti non sistematici variabili di cui all'articolo 10 del MTR-3 COIEXPTV | - | - | - | - | - | - | - | - | - | - | - | - |  |  | 
+ | Fattore di Sharing b | 0 ,81 | 0 ,81 | 0 ,81 | 0 ,82 | 0 ,82 | 0 ,82 | 0 ,82 | 0 ,82 | 0 ,82 | 0 ,82 | 0 ,82 | 0 ,82 |  |  | 
+ | Proventi della vendita di materiale ed energia derivante da rifiuti AR | 7 .244 | - | 7 .244 | 1 3.319 | - | 1 3.319 | 1 3.319 | - | 1 3.319 | 1 3.319 | - | 1 3.319 |  |  | 
+ | Ricavi derivanti dai corrispettivi riconosciuti dai sistemi collettivi di compliance ARsc | 4 9.387 | - | 4 9.387 | 4 0.490 | - | 4 0.490 | 4 0.490 | - | 4 0.490 | 4 0.490 | - | 4 0.490 |  |  | 
+ | Ricavi derivanti dai corrispettivi riconosciuti dal dai sistemi collettivi di compliance dopo sharing b(ARa + ARsc,a) | 4 6.041 | - | 4 6.041 | 4 3.855 | - | 4 3.855 | 4 3.855 | - | 4 3.855 | 4 3.855 | - | 4 3.855 |  |  | 
+ | Componente a conguaglio relativa ai costi variabili RCtotTV | 2 2.864 | - 3 .264 | 1 9.601 | - 7 .997 | 1 .807 | - 6 .190 | 2 94.555 | 5 .190 | 2 99.745 | 5 62.606 | 7 .020 | 5 69.626 |  |  | 
+ | di cui quote pregresse recuperate nell'anno a - quota variabile RC∆(T-Tmax)pre,TV,a | - | - 3 .264 | - 3 .264 | - | - | - | 2 94.555 | 5 .190 | 2 99.745 | 5 62.606 | 7 .020 | 5 69.626 | 7 95.301 | 6 .043 | 8 01.344
+ | Oneri relativi all'IVA indetraibile - PARTE VARIABILE |  | 4 5.327 | 4 5.327 |  | 4 5.327 | 4 5.327 |  | 4 5.327 | 4 5.327 |  | 4 5.327 | 4 5.327 |  |  | 
+ | ∑TVa totale delle entrate tariffarie relative alle componenti di costo variabile dopo le detrazioni di cui al. Art, 4.5 Del. 397/2025/R/Rif | 4 88.434 | 4 2.063 | 5 30.497 | 7 87.024 | 4 7.134 | 8 34.157 | 1 .089.576 | 5 0.516 | 1 .140.092 | 1 .357.627 | 5 2.347 | 1 .409.974 |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | Costi dell’attività di spazzamento e di lavaggio CSL | 3 7.999 | - | 3 7.999 | 6 5.265 | - | 6 5.265 | 6 5.265 | - | 6 5.265 | 6 5.265 | - | 6 5.265 |  |  | 

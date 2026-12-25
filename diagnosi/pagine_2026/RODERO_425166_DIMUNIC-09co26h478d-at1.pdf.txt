@@ -1,0 +1,130 @@
+===== pagina 1: testo =====
+TARIFFE UTENZE NON DOMESTICHE
+ATTIVITA' PRODUTTIVE
+1 Musei, biblioteche, scuole, associazioni, luoghi di culto
+2 Campeggi, distributori carburanti
+3 Stabilimenti balneari
+4 Esposizioni, autosaloni
+5 Alberghi con ristorante
+6 Alberghi senza ristorante
+7 Case di cura e riposo
+8 Uffici ed agenzie
+9 Banche, istituti di credito ed studi professionali
+10 Negozi abbigliamento, calzature, libreria, cartoleria, ferramenta e altri beni durevoli
+11 Edicola, farmacia, tabaccaio, plurilicenze
+12 Attività artigianali tipo botteghe: (falegname, idraulico, fabbro, elettricista, parrucchiere)
+13 Carrozzeria, autofficina, elettrauto
+14 Attività industriali con capannoni di produzione
+15 Attività artigianali di produzione beni specifici
+16 Ristoranti, trattorie, osterie, pizzerie, pub
+17 Bar, caffè, pasticceria
+18 Supermercato, pane e pasta, macelleria, salumi e formaggi, generi alimentari
+19 Plurilicenze alimentari e/o miste
+20 Ortofrutta, pescherie, fiori e piante, pizza al taglio
+21 Discoteche, night club
+TARIFFE PER UTENZE DOMESTICHE
+componenti nucleo familiare
+1
+2
+3
+4
+5
+6 e magg
+----- pagina 1, tabella 1 (22 righe) -----
+ATTIVITA' PRODUTTIVE | 
+1 | Musei, biblioteche, scuole, associazioni, luoghi di culto
+2 | Campeggi, distributori carburanti
+3 | Stabilimenti balneari
+4 | Esposizioni, autosaloni
+5 | Alberghi con ristorante
+6 | Alberghi senza ristorante
+7 | Case di cura e riposo
+8 | Uffici ed agenzie
+9 | Banche, istituti di credito ed studi professionali
+10 | Negozi abbigliamento, calzature, libreria, cartoleria, ferramenta e altri beni durevoli
+11 | Edicola, farmacia, tabaccaio, plurilicenze
+12 | Attività artigianali tipo botteghe: (falegname, idraulico, fabbro, elettricista, parrucchiere)
+13 | Carrozzeria, autofficina, elettrauto
+14 | Attività industriali con capannoni di produzione
+15 | Attività artigianali di produzione beni specifici
+16 | Ristoranti, trattorie, osterie, pizzerie, pub
+17 | Bar, caffè, pasticceria
+18 | Supermercato, pane e pasta, macelleria, salumi e formaggi, generi alimentari
+19 | Plurilicenze alimentari e/o miste
+20 | Ortofrutta, pescherie, fiori e piante, pizza al taglio
+21 | Discoteche, night club
+----- pagina 1, tabella 2 (7 righe) -----
+componenti nucleo familiare
+1
+2
+3
+4
+5
+6 e magg
+===== pagina 2: testo =====
+TARIFFE UTENZE NON DOMESTICHE
+Parte Fissa Parte Variabile
+Kc Fissa Kd Variabile
+0,32 0,57 2,60 0,77
+0,80 1,42 6,55 1,94
+0,63 1,11 5,20 1,54
+0,43 0,76 3,55 1,05
+1,33 2,35 10,93 3,24
+0,86 1,52 6,55 1,94
+1,00 1,77 8,19 2,43
+1,10 1,95 8,76 2,60
+0,75 1,33 6,21 1,84
+1,11 1,96 9,12 2,70
+1,07 1,89 8,80 2,61
+0,72 1,27 5,90 1,75
+1,16 2,05 9,48 2,81
+0,65 1,15 5,30 1,57
+0,60 1,06 6,00 1,78
+4,84 8,56 39,67 11,76
+1,82 3,22 14,91 4,42
+1,76 3,11 14,43 4,28
+2,61 4,62 21,41 6,35
+6,06 10,72 49,72 14,74
+1,64 2,90 13,45 3,99
+TARIFFE PER UTENZE DOMESTICHE
+Parte Fissa Parte Variabile
+Ka Fissa Kb Variabile
+0,84 0,81 1,10 105,22
+0,98 0,95 1,80 172,18
+1,08 1,05 2,25 215,23
+1,16 1,12 2,80 267,84
+1,24 1,20 3,25 310,88
+1,30 1,26 3,40 325,23
+----- pagina 2, tabella 1 (23 righe) -----
+Parte Fissa |  | Parte Variabile | 
+Kc | Fissa | Kd | Variabile
+0,32 | 0,57 | 2,60 | 0,77
+0,80 | 1,42 | 6,55 | 1,94
+0,63 | 1,11 | 5,20 | 1,54
+0,43 | 0,76 | 3,55 | 1,05
+1,33 | 2,35 | 10,93 | 3,24
+0,86 | 1,52 | 6,55 | 1,94
+1,00 | 1,77 | 8,19 | 2,43
+1,10 | 1,95 | 8,76 | 2,60
+0,75 | 1,33 | 6,21 | 1,84
+1,11 | 1,96 | 9,12 | 2,70
+1,07 | 1,89 | 8,80 | 2,61
+0,72 | 1,27 | 5,90 | 1,75
+1,16 | 2,05 | 9,48 | 2,81
+0,65 | 1,15 | 5,30 | 1,57
+0,60 | 1,06 | 6,00 | 1,78
+4,84 | 8,56 | 39,67 | 11,76
+1,82 | 3,22 | 14,91 | 4,42
+1,76 | 3,11 | 14,43 | 4,28
+2,61 | 4,62 | 21,41 | 6,35
+6,06 | 10,72 | 49,72 | 14,74
+1,64 | 2,90 | 13,45 | 3,99
+----- pagina 2, tabella 2 (8 righe) -----
+Parte Fissa |  | Parte Variabile | 
+Ka | Fissa | Kb | Variabile
+0,84 | 0,81 | 1,10 | 105,22
+0,98 | 0,95 | 1,80 | 172,18
+1,08 | 1,05 | 2,25 | 215,23
+1,16 | 1,12 | 2,80 | 267,84
+1,24 | 1,20 | 3,25 | 310,88
+1,30 | 1,26 | 3,40 | 325,23

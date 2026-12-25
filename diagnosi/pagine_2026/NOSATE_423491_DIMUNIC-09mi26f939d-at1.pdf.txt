@@ -1,0 +1,134 @@
+===== pagina 2: testo =====
+Premessa
+La Legge n. 147 del 27 Dicembre 2013 ha istituito a far data dal 1° gennaio 2014 la tassa sui rifiuti
+(TARI), destinata a finanziare i costi del servizio di raccolta e smaltimento dei rifiuti. Tale tributo (o
+corrispettivo, in caso di applicazione del comma 668, dell’art. 1, della suddetta Legge) sostituisce
+tutti i vigenti prelievi relativi alla gestione dei rifiuti urbani, sia di natura patrimoniale sia di natura
+tributaria.
+Il Comune, nella commisurazione della tassa o della tariffa corrispettiva, può tenere conto dei criteri
+determinati con il regolamento di cui al D.P.R. 27 aprile 1999 n. 158, recante le “Norme per la
+elaborazione del metodo normalizzato per definire la tariffa del servizio di gestione del ciclo dei rifiuti
+urbani”.
+La TARI è suddivisa in una quota fissa, determinata in relazione alle componenti essenziali del costo
+del servizio di gestione dei rifiuti, e in una quota variabile, rapportata alle quantità di rifiuti conferiti
+al servizio fornito e all’entità dei costi di gestione, ed è articolata in utenze domestiche e non
+domestiche. La ripartizione dei costi totali del servizio è stabilita dal Consiglio Comunale,
+contestualmente all’approvazione delle tariffe per la gestione dei rifiuti urbani e assimilati.
+L’articolazione tariffaria di cui al presente documento è stata redatta secondo quanto previsto
+dall'art. 8 del D.P.R. 158/99, come rivisto e integrato dalle Deliberazioni ARERA n° 443/2019, n°
+363/2021 e n° 397/2025 che hanno introdotto il MTR (Metodo tariffario servizio integrato di gestione
+dei rifiuti), al fine della copertura integrale dei costi di servizio.
+Il PEF 2026_2029, elaborato ai sensi della Delibera Arera n° 397 del 5 Agosto 2025 e della successiva
+Determinazione n. 1/DTAC del 7 Novembre 2025, è stato validato entro i termini di approvazione
+della tariffa 2026 ed è sviluppato sull’intero periodo regolatorio che copre le annualità dal 2026 al
+2029.
+Il PEF 2026-2029 è stato elaborato sulla base delle fonti contabili obbligatorie del gestore relative
+all’annualità 2024.
+Con il PEF 2026-2029 sono state quindi già determinate le entrate tariffarie da considerare per
+l’articolazione tariffaria 2026.
+2
+===== pagina 5: testo =====
+2. Parametri K per la determinazione delle tariffe unitarie
+Si riportano i parametri approvati dal Comune per la determinazione della Tari per l’anno 2026.
+I coefficienti Ka e Kb relativi alla componente domestica rientrano nei limiti previsti dal DPR 158/99.
+La tabella sotto riportata riguarda invece i coefficienti Kc e Kd relativi alla componente non
+domestica; si confermano per il 2026 i parametri già applicati negli anni precedenti.
+3. Fatturazione del servizio agli utenti
+La fatturazione sarà emessa e riscossa con le seguenti modalità:
+- 1° emissione di acconto con richiesta di quota fissa e variabile, calcolata sui 10/12 con
+tariffe deliberate per l’anno precedente - scadenza 31/03 e 30/06 (rata unica il 31/03);
+- 2° emissione di saldo, che tiene conto di quanto già fatturato in acconto ed è emessa per
+i 12/12 utilizzando le tariffe di competenza dell’anno - scadenza 15/12.
+Nel caso in cui i documenti siano di importo inferiore ai 60 Euro sarà comunque previsto il pagamento
+in un’unica rata.
+Le modalità di versamento sono individuate nel Pago PA, BP o SDD, oppure con servizi Web o POS
+nella disponibilità di CN.
+5
+C a te g o
+1 R
+2 R
+3 R
+4 R
+5 R
+6 R
+C ate go ria
+0 1
+0 4
+0 5
+0 6
+0 7
+0 8
+0 9
+1 1
+1 2
+1 3
+1 4
+1 8
+1 9
+2 0
+2 1
+2 2
+2 4
+2 5
+2 6
+2 7
+3 0
+ria D e s c riz io n e c a te g o ria K a K b N ° u
+N U C L E O 1 0 ,8 4 0 ,6 0
+N U C L E O 2 0 ,9 8 1 ,4 0
+N U C L E O 3 1 ,0 8 1 ,8 0
+N U C L E O 4 1 ,1 6 2 ,2 0
+N U C L E O 5 1 ,2 4 2 ,9 0
+N U C L E O 6 1 ,3 0 3 ,4 0
+D e scrizio n e cate go ria
+M U SEI, B IB LIO TEC H E,SC U O LE,A SSO C IA ZIO N I,LU O G H I D I C U LTO
+C A M P EG G I,D ISTR IB U TO R I C A R B U R A N TI, IM P IA N TI SP O R TIV I
+STA B ILIM EN TI B A LN EA R I
+ESP O SIZIO N I, A U TO SA LO N I
+A LB ER G H I C O N R ISTO R A N TE
+A LB ER G H I SEN ZA R ISTO R A N TE
+C A SE D I C U R A E R IP O SO
+U FFIC I, A G EN ZIE
+B A N C H E, ISTITU TI D I C R ED ITO E STU D I P R O FESSIO N A LI
+N EG O ZI A B B IG L.,C A LZ., LIB R .,C A R T.,FER R .,B EN I D U R EV O LI
+ED IC O LA ,FA R M A C IA ,TA B A C C A IO ,P LU R ILIC EN ZE
+A TTIV ITA ' A R TIG IA N A LI TIP O B O TTEG H E: FA LEG N A M E,ID R A U LIC O , FA B B R
+C A R R O ZZER IA ,A U TO FFIC IN A ,ELETTR A U TO
+A TTIV ITA ' IN D U STR IA LI C O N C A P A N N O N I D I P R O D U ZIO N E
+A TTIV ITA ' A R TIG IA N A LI D I P R O D U ZIO N E B EN I SP EC IFIC I
+R ISTO R A N TI,TR A TTO R IE,O STER IE,P IZZER IE,P U B
+B A R ,C A FFE',P A STIC C ER IA
+SU P ER M .,P A N E E P A STA , M A C ELL.,SA LU M I, FO R M .,G EN ER I A LIM EN TA R I
+P LU R ILIC EN ZE A LIM EN TA R I E/O M ISTE
+O R TO FR U TTA ,P ESC H ER IE,FIO R I E P IA N TE,P IZZA A L TA G LIO
+D ISC O TEC H E,N IG H T C LU B
+te n z e
+1 5 4
+1 0 8
+6 2
+4 461
+3 7 5
+,ELETTR
+€
+K
+/ m q fis s a
+0 ,9 7 9 4
+1 ,1 4 2 7
+1 ,2 5 9 3
+1 ,3 5 2 6
+1 ,4 4 5 8
+1 ,5 1 5 8
+c K d
+0 ,5 1 4 ,2 0
+0 ,8 0 6 ,5 5
+0 ,6 3 5 ,2 0
+0 ,4 3 3 ,5 5
+1 ,3 3 1 0 ,9 3
+0 ,9 1 7 ,4 9
+1 ,0 0 8 ,1 9
+1 ,1 3 9 ,3 0
+0 ,5 8 4 ,7 8
+1 ,1 1 9 ,1 2
+1 ,5 2 1 2 ,4 5
+1 ,0 4 8 ,5 0
+1 

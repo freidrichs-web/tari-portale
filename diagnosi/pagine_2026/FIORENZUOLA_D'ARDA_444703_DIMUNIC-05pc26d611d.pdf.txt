@@ -1,0 +1,119 @@
+===== pagina 12: testo =====
+PEF 2026-2029
+Costi dell’attività di raccolta e trasporto dei rifiuti urbani indifferenziati CRT
+Costi dell’attività di trattamento e smaltimento dei rifiuti urbani CTS
+Costi dell’attività di trattamento e recupero dei rifiuti urbani CTR
+Costi dell’attività di raccolta e trasporto delle frazioni differenziate CRD
+Costi operativi variabili previsionali di cui all'articolo 17.2 del MTR-3 CTS∆exp
+TV
+Costi operativi variabili previsionali di cui all'articolo 17.3 del MTR-3 COEXP
+116,TV
+Costi operativi variabili previsionali di cui all'articolo 17.4 del MTR-3 CQEXP
+TV
+Costi operativi variabili previsionali di cui all'articolo 17.5 del MTR-3 CO
+ANT,TV
+Costi operativi incentivanti sistematici variabili di cui all'articolo 10 del MTR-3 COnewEXP
+TV
+Costi operativi incentivanti non sistematici variabili di cui all'articolo 10 del MTR-3 COIEXP
+TV
+Fattore di Sharing b
+Proventi della vendita di materiale ed energia derivante da rifiuti AR
+Ricavi derivanti dai corrispettivi riconosciuti dai sistemi collettivi di compliance AR
+sc
+Ricavi derivanti dai corrispettivi riconosciuti dal dai sistemi collettivi di compliance dopo sharing b(AR + AR )
+a sc,a
+Componente a conguaglio relativa ai costi variabili RCtot
+TV
+di cui quote pregresse recuperate nell'anno a - quota variabile RC∆(T-Tmax)
+pre,TV,a
+Oneri relativi all'IVA indetraibile - PARTE VARIABILE
+∑TVa totale delle entrate tariffarie relative alle componenti di costo variabile dopo le detrazioni di cui al. Art, 4.5 Del. 397/2025/R/Rif
+Copia conforme di originale informatico ai sensi artt. 18 e 20 DPR 445/2000, artt. 23/23bis D.Lgs. 82/2005
+----- pagina 12, tabella 1 (23 righe) -----
+PEF 2026-2029
+
+
+
+Costi dell’attività di raccolta e trasporto dei rifiuti urbani indifferenziati CRT
+Costi dell’attività di trattamento e smaltimento dei rifiuti urbani CTS
+Costi dell’attività di trattamento e recupero dei rifiuti urbani CTR
+Costi dell’attività di raccolta e trasporto delle frazioni differenziate CRD
+Costi operativi variabili previsionali di cui all'articolo 17.2 del MTR-3 CTS∆exp⏎TV
+Costi operativi variabili previsionali di cui all'articolo 17.3 del MTR-3 COEXP⏎116,TV
+Costi operativi variabili previsionali di cui all'articolo 17.4 del MTR-3 CQEXP⏎TV
+Costi operativi variabili previsionali di cui all'articolo 17.5 del MTR-3 CO⏎ANT,TV
+Costi operativi incentivanti sistematici variabili di cui all'articolo 10 del MTR-3 COnewEXP⏎TV
+Costi operativi incentivanti non sistematici variabili di cui all'articolo 10 del MTR-3 COIEXP⏎TV
+Fattore di Sharing b
+Proventi della vendita di materiale ed energia derivante da rifiuti AR
+Ricavi derivanti dai corrispettivi riconosciuti dai sistemi collettivi di compliance AR⏎sc
+Ricavi derivanti dai corrispettivi riconosciuti dal dai sistemi collettivi di compliance dopo sharing b(AR + AR )⏎a sc,a
+Componente a conguaglio relativa ai costi variabili RCtot⏎TV
+di cui quote pregresse recuperate nell'anno a - quota variabile RC∆(T-Tmax)⏎pre,TV,a
+Oneri relativi all'IVA indetraibile - PARTE VARIABILE
+∑TVa totale delle entrate tariffarie relative alle componenti di costo variabile dopo le detrazioni di cui al. Art, 4.5 Del. 397/2025/R/Rif
+
+===== pagina 13: testo =====
+Costi dell’attività di spazzamento e di lavaggio CSL
+Costi per l’attività di gestione delle tariffe e dei rapporti con gli utenti CARC
+Costi generali di gestione CGG
+Costi relativi alla quota di crediti inesigibili CCD
+Altri costi CO
+AL
+Costi comuni CC
+Ammortamenti Amm
+Accantonamenti Acc
+- di cui costi di gestione post-operativa delle discariche
+- di cui per crediti
+- di cui per rischi e oneri previsti da normativa di settore e/o dal contratto di affidamento
+- di cui per altri non in eccesso rispetto a norme tributarie
+Remunerazione del capitale investito netto R
+Remunerazione delle immobilizzazioni in corso R
+LIC
+Costi d'uso del capitale di cui all'art. 13.11 del MTR-3 CK
+proprietari
+Costi d'uso del capitale CK
+Costi operativi fissi previsionali di cui all'articolo 17.3 del MTR-3 COEXP
+116,TF
+Costi operativi fissi previsionali di cui all'articolo 17.4 del MTR-3 CQEXP
+TF
+Costi operativi variabili previsionali di cui all'articolo 17.5 del MTR-3 CO ,
+ANT TV
+Costi operativi incentivanti fissi di cui all'articolo 10 del MTR-3 COnewEXP
+TV
+Costi operativi incentivanti fissi di cui all'articolo 10 del MTR-3 COIEXP
+TF
+Componente a conguaglio relativa ai costi fissi RCtot
+TF
+di cui quote pregresse recuperate nell'anno a - quota fissa RC∆(T-Tmax)
+pre,TF,a
+Oneri relativi all'IVA indetraibile - PARTE FISSA
+∑TFa totale delle entrate tariffarie relative alle componenti di costo fisse dopo le detrazioni di cui al. Art. 4.5 Del. 397/2025/R/Rif
+∑Ta= ∑TVa + ∑TFa prima delle detrazioni di cui al. Art. 4.5 Del. 397/2025/R/Rif
+Copia conforme di originale informatico ai sensi artt. 18 e 20 DPR 445/2000, artt. 23/23bis D.Lgs. 82/2005
+----- pagina 13, tabella 1 (27 righe) -----
+Costi dell’attività di spazzamento e di lavaggio CSL
+Costi per l’attività di gestione delle tariffe e dei rapporti con gli utenti CARC
+Costi generali di gestione CGG
+Costi relativi alla quota di crediti inesigibili CCD
+Altri costi CO⏎AL
+Costi comuni CC
+Ammortamenti Amm
+Accantonamenti Acc
+- di cui costi di gestione post-operativa delle discariche
+- di cui per crediti
+- di cui per rischi e oneri previsti da normativa di settore e/o dal contratto di affidamento
+- di cui per altri non in eccesso rispetto a norme tributarie
+Remunerazione del capitale investito netto R
+Remunerazione delle immobilizzazioni in corso R⏎LIC
+Costi d'uso del capitale di cui all'art. 13.11 del MTR-3 CK⏎proprietari
+Costi d'uso del capitale CK
+Costi operativi fissi previsionali di cui all'articolo 17.3 del MTR-3 COEXP⏎116,TF
+Costi operativi fissi previsionali di cui all'articolo 17.4 del MTR-3 CQEXP⏎TF
+Costi operativi variabili previsionali di cui all'articolo 17.5 del MTR-3 CO ,⏎ANT TV
+Costi operativi incentivanti fissi di cui all'articolo 10 del MTR-3 COnewEXP⏎TV
+Costi operativi incentivanti fissi di cui all'articolo 10 del MTR-3 COIEXP⏎TF
+Componente a conguaglio relativa ai costi fissi RCtot⏎TF
+di cui quote pregresse recuperate nell'anno a - quota fissa RC∆(T-Tmax)⏎pre,TF,a
+Oneri relativi all'IVA indetraibile - PARTE FISSA
+∑TFa totale delle entrate tariffarie relative alle componenti di costo fisse dopo le detrazioni di cui al. Art. 4.5 Del. 397/2025/R/Rif

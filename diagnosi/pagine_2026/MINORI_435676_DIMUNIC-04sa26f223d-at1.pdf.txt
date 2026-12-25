@@ -1,0 +1,178 @@
+===== pagina 14: testo =====
+TARI ANNO 2026 - art. 1 comma 652 L. 147/2013 - TARI Comma 652 2026_
+Tabella 7. – indici per la determinazione della tari
+13 -
+GF ambiente S.r.l.
+Via della Corte,2
+40012 Calderara di Reno (BO)
+Tel. 051726291 Fax 051726293
+info@gfambiente.it – www.gfambiente.it
+C o m u n e d i M IN O R I
+T A R I 2 0 2 6 L e g g e 1 4 7 /2 0 1 3 - a r t. 1 c . 6 5 2 T A R I C o m m a 6 5 2 2 0 2 6
+In d ic i p a r a m e tr ic i p e r la d e te r m in a z io n e d e lla ta s s a
+P r o d u z io n e m e d ia d e i r ifiu ti in k g /m q * a n n o
+C o s to g e s tio n e p e r k g d i r ifiu to s m a ltito € /k g
+T a riffa m e d ia in e u ro /m q * a n n o s u l c o s to re a le d e l s e rv iz io € /m q * a n n o
+T a riffa m e d ia s u l c o s to d i c o p e rtu ra d e l s e rv iz io € /m q * a n n o
+T a riffa m e d ia c o n s id e ra n d o d e tra z io n e c o s to a re e d e ta s s a te € /m q * a n n o
+C o e ffic ie n te c o rre ttiv o m o d u la z io n e g e ttito a tte s o e ta riffa m e d ia c m g
+T a r iffa m e d ia r im o d u la ta (C M G ) p e r c a lc o lo ta r iffe € /m q * a n n o
+P ro d u z io n e rifiu ti d a p a rte d e lle a b ita z io n i c iv ili (d a s c e lta ip s ) k g /a n n o
+P ro d u z io n e rifiu ti d a p a rte d e lle a ltre a ttiv ità (d a s c e lta ip s ) k g /a n n o
+P ro d u z io n e rifiu ti to ta le (d a s c e lta ip s ) k g /a n n o
+S c o s ta m e n to ris p e tto a p ro d u z io n e e ffe ttiv a %
+F r a z io n e d i r .s .u . p r o d o tti d a lle a b ita z io n i c iv ili %
+F r a z io n e d e i r ifiu ti p r o d o tti d a lle a ttiv ità p r o d u ttiv e e s o c ia li %
+Q u a n tità d i r.s .u . d a a b ita z io n e p e r a b ita n te in k g /a b d ie
+Q u a n tita d i r.s .u .to ta le (d a a ttiv ità e a b ita z io n i) p e r a b ita n te in k g /a b d ie
+C o s to d a im p u ta re p e r s in g o lo a b ita n te p e r p ro d u z io n e r.s .u . d a a ttiv ità d
+G e ttito c o p e rto d a u te n z a d o m e s tic a € /a n n o
+G e ttito c o p e rto d a u te n z a n o n d o m e s tic a € /a n n o
+G e ttito c o p e r to d a u te n z a d o m e s tic a %
+G e ttito c o p e r to d a u te n z a n o n d o m e s tic a %
+M a n c a to G e ttito rid u z io n i U T E N Z A D O M E S T IC A € /a n n o
+M a n c a to G e ttito rid u z io n i U T E N Z A N O N D O M E S T IC A € /a n n o
+M a n c a to G e ttito r id u z io n i p r e v is to € /a n n o
+_
+o m e s tic a € /k g a b
+€
+€
+€
+€
+€
+€
+€
+€
+€
+€
+€
+7 ,9 8 8 6 9
+0 ,7 3 5 9 6
+6 ,0 5 0 2 5
+6 ,0 5 0 2 5
+5 ,8 7 9 3 3
+0 ,8 6 0 4 0
+6 ,8 3 3 2 9
+9 1 7 .9 9 8 ,8 2
+5 5 2 .3 3 4 ,2 5
+1 .4 7 0 .3 3 3 ,0 7
+-2 ,5 5 %
+6 2 ,4 3 %
+3 7 ,5 7 %
+1 ,0 0 9 1 0
+1 ,5 7 6 1 2
+0 ,7 4
+5 9 2 .8 4 1 ,4 1
+4 6 2 .3 9 4 ,8 3
+5 6 ,1 8 %
+4 3 ,8 2 %
+1 6 .3 5 1 ,9 4
+1 5 .4 7 5 ,5 2
+3 1 .8 2 7 ,4 6
+Comune di Minori Prot. n. 0007420 del 22-07-2026 arrivo Cat. 4 Cl. 4
+L’analisi dei dati rilevati e la relativa elaborazione ai fini della corretta determinazione delle tariffe
+evidenzia i seguenti parametri:
+Tariffa media in relazione al totale delle 
+===== pagina 17: testo =====
+Comune di Minori Prot. n. 0007420 del 22-07-2026 arrivo Cat. 4 Cl. 4
+TARI ANNO 2026 - art. 1 comma 652 L. 147/2013 - TARI Comma 652 2026_
+Con tale parametro, definito in base alla composizione merceologica dei rifiuti prodotti dalle
+singole tipologie di utenza, si intende un coefficiente moltiplicatore da introdurre nella
+formula finale che determina la tariffa unitaria. Esso viene anche desunto dal rapporto tra il
+costo di smaltimento per unità di peso dei rifiuti producibili dal tipo di utilizzazione
+considerata ed il costo medio generale per unità di peso dei rifiuti raccolti.
+Classe di contribuenza
+Per classe di contribuenza si intende un gruppo di attività caratterizzato da valori del coefficiente di
+produttività simili, da analoghe caratteristiche del rifiuto nonché da una certa aggregazione per il
+tipo di attività.
+Coefficiente di produttività specifico della classe (qcs)
+Rappresenta un valore medio di produttività della classe i-sima il quale è sempre espresso in
+kg/m2 anno.
+Indice di produttività specifica della classe (ipsr)
+Con tale parametro si intende il rapporto tra il coefficiente di produttività specifico della classe e il
+coefficiente di produttività media: ipsr = qcs/qm
+5.3 Determinazione tariffa unitaria monomia
+Al fine di considerare il concetto del “chi più inquina più paga”, l’applicazione degli indici di quantità
+e qualità sono ponderati prendendo a riferimento i valori del DPR 158/99.
+La ponderazione è eseguita prendendo a riferimento per l’utenza domestica i Ka e per l’utenza non
+domestica i Kc, essendo questi ottenuti dal rapporto tra quantità specifica dei rifiuti a metro
+quadrato e produzione media generale per unità di superficie.
+A maggiore riprova della correttezza della scelta, l’assegnazione degli ips viene effettuata in
+modo tale che il quantitativo dei rifiuti che complessivamente producono le categorie
+domestiche e non domestiche (ottenuto dalla somma del prodotto dell’ips di ciascuna
+categoria per la superficie imponibile per la produzione media dei rifiuti), dovrà condurre ad
+un valore prossimo al quantitativo effettivamente prodotto all’interno del territorio
+comunale, dato certo, desunto dall’Ufficio Ambiente del Comune.
+Il coefficiente di qualità è determinato considerando, per lo specifico territorio, alcuni parametri
+quali la composizione dei rifiuti, la massa volumica e il conseguente ingombro dei rifiuti all’interno
+del contenitore, i costi di ripartizione della raccolta ecc.
+Il principio del “chi più inquina più paga” ha inoltre previsto, per la determinazione del listino
+dell’utenza domestica, la variabile della composizione dei nuclei domestici che abitano l’immobile e
+della relativa differente produttività dei rifiuti, che conduce ad un listino differenziato per nuclei con
+differenti componenti familiari, pur mantenendo comunque la logica del costo unitario per unità di
+superficie.
+16 -
+GF ambiente S.r.l.
+Via della Corte,2
+40012 Calderara di Reno (BO)
+Tel. 051726291 Fax 051726293
+info@gfambiente.it
+===== pagina 22: testo =====
+Comune di Minori Prot. n. 0007420 d el 22-07-2026 arrivo Cat. 4 Cl. 4
+TARI ANNO 2026 - art. 1 comma 652 L. 147/2013 - TARI Comma 652 2026_
+Tabella 10. – RIEPILOGO TARIFFE
+Comune di MINORI
+TARI 2026 Legge 147/2013 - art. 1 c. 652 TARI Comma 652 2026_
+Categorie e Tariffe/3
+Categoria TARI n ogg sup ips iqs Tariffa 2026 Gettito 2026 Tariffa 2025 Diff tariffe
+mq €/mq €/anno €/mq %
+D01. Abitazioni 1 componente familiare 358,00 22.508,29 0,76 0,80 4,13113 € 92.984,77 4,04583 2,11%
+D02. Abitazioni 2 componenti familiari 1.161,44 69.746,69 0,81 0,80 4,44328 € 309.903,99 4,35153 2,11%
+D03. Abitazioni 3 componenti familiari 299,25 19.092,60 0,86 0,80 4,70677 € 89.864,49 4,60958 2,11%
+D04. Abitazioni 4 componenti familiari 201,96 13.478,88 0,91 0,80 4,96917 € 66.978,83 4,86656 2,11%
+D05. Abitazioni 5 componenti familiari 60,77 4.626,35 0,96 0,80 5,23703 € 24.228,35 5,12889 2,11%
+D06. Abitazioni 6 o più componenti familiari 21,93 1.614,89 1,01 0,80 5,49943 € 8.880,98 5,38587 2,11%
+N01. Uffici della Pubblica Amministrazione, musei, biblioteche, scuole, associazioni, luoghi di culto 12,00 2.415,00 0,81 1,00 5,54795 € 13.398,30 5,43364 2,10%
+N02. Campeggi, distributori carburanti 7,00 268,60 1,22 1,00 8,35995 € 2.245,48 8,18732 2,11%
+N03. Stabilimenti balneari, stazioni ferroviarie e autobus, autorimesse e magazzini senza alcuna vendita diretta 15,00 2.699,00 0,99 1,00 6,75484 € 18.231,31 6,61536 2,11%
+N04. Esposizioni, autosaloni 17,75 3.633,60 0,70 1,00 4,81533 € 17.496,99 4,71590 2,11%
+N05. Alberghi con ristorante 21,00 8.175,70 1,62 1,00 11,10201 € 90.766,74 10,87276 2,11%
+N06. Alberghi senza ristorante 59,67 5.397,64 1,48 1,00 10,09882 € 54.509,80 9,89028 2,11%
+N07. Case di cura e riposo 0,00 0,00 0,89 1,00 6,06472 € - 5,93948 2,11%
+N08. Uffici e agenzie 48,92 3.810,50 1,04 1,00 7,08924 € 27.013,54 6,94285 2,11%
+N09. Banche, Istituti di credito e Studi professionali 2,00 270,00 1,04 1,00 7,08924 € 1.914,09 6,94285 2,11%
+N10. Negozi abbigliamento, calzature, libreria, cartoleria, ferramenta e altri beni durevoli 31,65 1.552,42 1,15 1,00 7,82491 € 12.147,55 7,66333 2,11%
+N11. Edicola, farmacia, tabaccaio, plurilicenze 15,00 558,80 1,50 1,00 10,23258 € 5.717,97 10,02128 2,11%
+N12. Attività artigianali tipo botteghe (falegname, idraulico, fabbro, elettricista parrucchiere) 39,00 2.067,00 0,84 1,00 5,75165 € 11.888,65 5,63288 2,11%
+N13. Carrozzeria, autofficina, elettrauto 2,00 98,00 0,90 1,00 6,15292 € 602,99 6,02587 2,11%
+N14. Attività industriali con capannoni di produzione 1,00 0,00 1,18 1,00 8,09243 € - 7,92533 2,11%
+N15. Attività artigianali di produzione beni specifici 9,00 539,00 1,18 1,00 8,09243 € 4.361,82 7,92533 2,11%
+N16. Ristoranti, trattorie osterie, pizzerie, Agriturismi solo ristorazione 44,51 1.984,95 2,96 1,00 20,19764 € 40.091,31 19,78057 2,11%
+N17. Bar, caffè, pasticceria 32,00 2.094,00 2,76 1,00 18,86005 € 39.492,94 18,47060 2,11%
+N18. Supermercato, pane e pasta, macelleria, salumi e formaggi, generi alimentari 20,17 844,77 2,11 1,00 14,445
+----- pagina 22, tabella 1 (39 righe) -----
+n ogg | sup⏎mq | ips | iqs | Tariffa 2026⏎€/mq | Gettito 2026⏎€/anno | Tariffa 2025⏎€/mq
+358,00 | 22.508,29 | 0,76 | 0,80 | 4,13113 | € 92.984,77 | 4,04583
+1.161,44 | 69.746,69 | 0,81 | 0,80 | 4,44328 | € 309.903,99 | 4,35153
+299,25 | 19.092,60 | 0,86 | 0,80 | 4,70677 | € 89.864,49 | 4,60958
+201,96 | 13.478,88 | 0,91 | 0,80 | 4,96917 | € 66.978,83 | 4,86656
+60,77 | 4.626,35 | 0,96 | 0,80 | 5,23703 | € 24.228,35 | 5,12889
+21,93 | 1.614,89 | 1,01 | 0,80 | 5,49943 | € 8.880,98 | 5,38587
+ |  |  |  |  |  | 
+12,00 | 2.415,00 | 0,81 | 1,00 | 5,54795 | € 13.398,30 | 5,43364
+ |  |  |  |  |  | 
+ |  |  |  |  |  | 
+7,00 | 268,60 | 1,22 | 1,00 | 8,35995 | € 2.245,48 | 8,18732
+15,00 | 2.699,00 | 0,99 | 1,00 | 6,75484 | € 18.231,31 | 6,61536
+17,75 | 3.633,60 | 0,70 | 1,00 | 4,81533 | € 17.496,99 | 4,71590
+21,00 | 8.175,70 | 1,62 | 1,00 | 11,10201 | € 90.766,74 | 10,87276
+59,67 | 5.397,64 | 1,48 | 1,00 | 10,09882 | € 54.509,80 | 9,89028
+0,00 | 0,00 | 0,89 | 1,00 | 6,06472 | € - | 5,93948
+ |  |  |  |  |  | 
+48,92 | 3.810,50 | 1,04 | 1,00 | 7,08924 | € 27.013,54 | 6,94285
+2,00 | 270,00 | 1,04 | 1,00 | 7,08924 | € 1.914,09 | 6,94285
+31,65 | 1.552,42 | 1,15 | 1,00 | 7,82491 | € 12.147,55 | 7,66333
+15,00 | 558,80 | 1,50 | 1,00 | 10,23258 | € 5.717,97 | 10,02128
+ |  |  |  |  |  | 
+ |  |  |  |  |  | 
+39,00 | 2.067,00 | 0,84 | 1,00 | 5,75165 | € 11.888,65 | 5,63288

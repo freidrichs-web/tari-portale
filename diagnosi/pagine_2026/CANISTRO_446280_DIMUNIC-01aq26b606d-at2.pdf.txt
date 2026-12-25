@@ -1,0 +1,82 @@
+===== pagina 1: testo =====
+1
+COMUNE DI CANISTRO
+Allegato A) alla deliberazione Consiglio Comunale n del
+TARIFFA PER LA DETERMINAZIONE DELLA TASSA SUI RIFIUTI (TARI) ANNO 2026
+AL NETTO DEL TRIBUTO PROVINCIALE
+TARIFFA UTENZE DOMESTICHE
+Le tariffe delle singole utenze risultano:
+1 Per le abitazioni dalla combinazione delle due quote previste (fissa e variabile)
+2 Per le pertinenze dalla sola quota fissa prevista
+In base al numero dei componenti e superficie, come da seguente tabella:
+UTENZE DOMESTICHE
+QUOTA FISSA QUOTA VARIABILE
+COD. TARIFFA NUMERO OCC. coefficiente coefficiente
+Euro/mq Anno Euro/anno
+adattamento Ka produttivo (kb)
+T0001 CAT. DOM. 1 OCC. 1 0,75 0,95 0,86 86,54
+T0002 CAT. DOM. 2 OCC. 2 0,88 1,12 1,40 140,88
+T0003 CAT. DOM. 3 OCC. 3 1,00 1,27 1,80 181,13
+T0004 CAT. DOM. 4 OCC. 4 1,08 1,37 2,20 221,38
+T0005 CAT. DOM. 5 OCC. 5 1,11 1,41 2,90 291,82
+T0006 CAT. DOM. 6+ OCC. 6+ 1,10 1,39 3,40 342,13
+PERTINENZE UTENZE DOMESTICHE
+QUOTA FISSA
+COD. TARIFFA NUMERO OCC. coefficiente
+Euro/mq Anno
+adattamento Ka
+T0011 CAT. PERT. DOM. 1 OCC. 1 0,75 0,95
+T0012 CAT. PERT. DOM. 2 OCC. 2 0,88 1,12
+T0013 CAT. PERT. DOM. 3 OCC. 3 1,00 1,27
+T0014 CAT. PERT. DOM. 4 OCC. 4 1,08 1,37
+T0015 CAT. PERT. DOM. 5 OCC. 5 1,11 1,41
+T0016 CAT. PERT. DOM. 6+ OCC. 6+ 1,10 1,39
+----- pagina 1, tabella 1 (8 righe) -----
+COD. | TARIFFA | NUMERO OCC. | QUOTA FISSA |  | QUOTA VARIABILE | 
+ |  |  | coefficiente⏎adattamento Ka | Euro/mq Anno | coefficiente⏎produttivo (kb) | Euro/anno
+T0001 | CAT. DOM. 1 OCC. | 1 | 0,75 | 0,95 | 0,86 | 86,54
+T0002 | CAT. DOM. 2 OCC. | 2 | 0,88 | 1,12 | 1,40 | 140,88
+T0003 | CAT. DOM. 3 OCC. | 3 | 1,00 | 1,27 | 1,80 | 181,13
+T0004 | CAT. DOM. 4 OCC. | 4 | 1,08 | 1,37 | 2,20 | 221,38
+T0005 | CAT. DOM. 5 OCC. | 5 | 1,11 | 1,41 | 2,90 | 291,82
+T0006 | CAT. DOM. 6+ OCC. | 6+ | 1,10 | 1,39 | 3,40 | 342,13
+----- pagina 1, tabella 2 (8 righe) -----
+COD. | TARIFFA | NUMERO OCC. | QUOTA FISSA | 
+ |  |  | coefficiente⏎adattamento Ka | Euro/mq Anno
+T0011 | CAT. PERT. DOM. 1 OCC. | 1 | 0,75 | 0,95
+T0012 | CAT. PERT. DOM. 2 OCC. | 2 | 0,88 | 1,12
+T0013 | CAT. PERT. DOM. 3 OCC. | 3 | 1,00 | 1,27
+T0014 | CAT. PERT. DOM. 4 OCC. | 4 | 1,08 | 1,37
+T0015 | CAT. PERT. DOM. 5 OCC. | 5 | 1,11 | 1,41
+T0016 | CAT. PERT. DOM. 6+ OCC. | 6+ | 1,10 | 1,39
+===== pagina 2: testo =====
+2
+COMUNE DI CANISTRO
+TARIFFA PER LA DETERMINAZIONE DELLA TASSA SUI RIFIUTI (TARI) ANNO 2026
+UTENZE DOMESTICHE UTILIZZATE DAI NON RESIDENTI, DAI RESIDENTI TEMPORANEAMENTE ALL'ESTERO QUELLE
+TENUTE A DISPOSIZIONE DEGLI UTENTI RESIDENTI NONCHE' QUELLE TENUTE A DISPOSIZIONE DA ENTI DIVERSI DA
+PERSONE FISICHE OCCUPATE DA SOGGETTI NON RESIDENTI NELL'IMMOBILE
+QUOTA FISSA QUOTA VARIABILE
+COMPOSIZIONE NUCLEO NUMERO coefficiente
+COD. TARIFFA coefficiente Euro/mq
+FAMILIARE OCC. produttivo Euro/anno
+adattamento Ka Anno
+(kb)
+T0001 CAT. DOM. 1 OCC. NON RESIDENTE 1 0,75 0,95 0,86 86,54
+PERTINENZE UTENZE DOMESTICHE UTILIZZATE DAI NON RESIDENTI, DAI RESIDENTI TEMPORANEAMENTE
+ALL'ESTERO QUELLE TENUTE A DISPOSIZIONE DEGLI UTENTI RESIDENTI NONCHE' QUELLE TENUTE A DISPOSIZIONE DA
+ENTI DIVERSI DA PERSONE FISICHE OCCUPATE DA SOGGETTI NON RESIDENTI NELL'IMMOBILE
+QUOTA FISSA
+COMPOSIZIONE NUCLEO NUMERO
+COD. TARIFFA coefficiente Totale
+FAMILIARE OCC.
+adattamento Ka Euro/mq
+T0011 CAT. PERT. DOM. 1 OCC. NON RESIDENTE 1 0,75 0,95
+----- pagina 2, tabella 1 (3 righe) -----
+COD. | TARIFFA | COMPOSIZIONE NUCLEO⏎FAMILIARE | NUMERO⏎OCC. | QUOTA FISSA |  | QUOTA VARIABILE | 
+ |  |  |  | coefficiente⏎adattamento Ka | Euro/mq⏎Anno | coefficiente⏎produttivo⏎(kb) | Euro/anno
+T0001 | CAT. DOM. 1 OCC. | NON RESIDENTE | 1 | 0,75 | 0,95 | 0,86 | 86,54
+----- pagina 2, tabella 2 (3 righe) -----
+COD. | TARIFFA | COMPOSIZIONE NUCLEO⏎FAMILIARE | NUMERO⏎OCC. | QUOTA FISSA | 
+ |  |  |  | coefficiente⏎adattamento Ka | Totale⏎Euro/mq
+T0011 | CAT. PERT. DOM. 1 OCC. | NON RESIDENTE | 1 | 0,75 | 0,95

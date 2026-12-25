@@ -1,0 +1,173 @@
+===== pagina 1: testo =====
+ALLEGATO "A" - ALLA DELIBERAZIONE anno 2026
+CALCOLO TARIFFA PARTE FISSA PER LE UTENZE
+° = VALORI ARROTONDATI A 0.00001
+DOMESTICHE
+COMPONENTI
+TARIFFA CENTRO TARIFFA
+DEL NUCLEO MQ. KA [_] TOTALE [€]
+[€/mq]° BORGATE [€/mq]°
+FAMILIARE
+1 146.656 0,840 0,39502 0,31602 € 53.447,79
+2 113.579 0,980 0,46086 0,36869 € 48.234,46
+3 64.339 1,080 0,50788 0,40631 € 30.287,09
+4 53.316 1,160 0,54551 0,4364 € 26.657,09
+5 9.568 1,240 0,58313 0,4665 € 5.217,77
+6 + 8.663 1,300 0,61134 0,48907 € 4.856,18
+TOTALI € 168.700,38
+COPERTURA RICHIESTA = € 168.700,38
+CALCOLO TARIFFA PARTE FISSA PER LE ATTIVITA' ° = VALORI ARROTONDATI A 0.00001
+TARIFFA TARIFFA
+CATEGORIE DESCRIZIONE MQ. KC [_] CENTRO BORGATE TOTALE [€]
+[€/mq]° [€/mq]°
+1 Musei, biblioteche, scuole, associazioni, luoghi di culto,archivi 2.140 0,510 0,21509 0,17207 € 445,16
+2 Campeggi, distributori carburanti,impianti sportivi 323 0,800 0,33740 0,26992 € 108,99
+3 Stabilimenti balneari 0 0,630 0,26570 0,21256 € -
+4 Esposizioni, autosaloni 4.480 0,430 0,18135 0,14508 € 797,08
+5 Alberghi con ristorante per prima colazione e agriturismi 7.113 1,330 0,56093 0,44874 € 3.426,27
+6 Alberghi senza ristorante e pensioni 1.447 0,910 0,38380 0,30704 € 472,69
+7 Case di cura e riposo 5.325 1,000 0,42175 0,33740 € 1.943,61
+8 Uffici 3.684 1,130 0,47658 0,38126 € 1.715,53
+9 Banche, istituti di credito, agenzie, studi professionali 5.594 0,580 0,24462 0,19570 € 1.368,41
+10 Negozi abbigliamento, calzature, libreria, cartoleria, ferramenta, e altri beni durevoli 4.542 1,110 0,46815 0,37452 € 2.124,56
+11 Edicola, farmacia, tabaccaio, plurilicenze 534 1,520 0,64106 0,51285 € 342,34
+12 Attività artigianali tipo botteghe: parrucchiere, barbiere, estetista, falegname, idraulico, fabbro, elettricista 5.548 1,040 0,43862 0,35090 € 2.405,23
+13 Carrozzeria, autofficina, elettrauto 1.780 0,920 0,38801 0,31041 € 690,66
+14 Attività industriali con capannoni di produzione 839 0,910 0,38380 0,30704 € 291,38
+15 Attività artigianali di produzione beni specifici 3.550 1,090 0,45971 0,36777 € 1.521,56
+16 Ristoranti, Trattorie, osterie, pizzerie, pub 3.071 4,840 2,04128 1,63302 € 5.937,27
+17 Bar, caffè, pasticceria 1.183 3,640 1,53518 1,22814 € 1.816,12
+18 Supermercato, pane e pasta, macelleria, salumi, e formaggi, generi alimentari 4.060 2,380 1,00377 0,80302 € 4.075,31
+19 Plurilicenze alimentari e/o miste 811 2,610 1,10077 0,88062 € 824,27
+20 Ortofrutta, pescherie, fiori e piante 366 6,060 2,55582 2,04466 € 935,43
+21 Discoteche, night club, spettacolo viaggiante 1,640 0,69167 0,55334 € -
+22 Autorimesse e magazzini senza alcuna vendita diretta 33.165 0,555 0,23407 0,18726 € 7.267,97
+23 Banchi di mercato beni durevoli 0 1,435 0,60522 0,48418 € -
+24 Banchi di mercato generi alimentari e non alimentari deperibili 0 5,210 2,19733 1,75786 € -
+25 Attività connesse all'agricoltura 10.728 1,160 0,48923 0,39138 € 4.198,78
+TOTALI € 42.708,62
+COPERTURA RICHIESTA = € 42.708,62
+1
+----- pagina 1, tabella 1 (10 righe) -----
+ |  |  | ° = VALORI ARROTONDATI A 0.00001 |  | 
+COMPONENTI⏎TARIFFA CENTRO TARIFFA⏎DEL NUCLEO MQ. KA [_] TOTALE [€]⏎[€/mq]° BORGATE [€/mq]°⏎FAMILIARE |  |  |  |  | 
+1 | 146.656 | 0,840 | 0,39502 | 0,31602 | € 53.447,79
+2 | 113.579 | 0,980 | 0,46086 | 0,36869 | € 48.234,46
+3 | 64.339 | 1,080 | 0,50788 | 0,40631 | € 30.287,09
+4 | 53.316 | 1,160 | 0,54551 | 0,4364 | € 26.657,09
+5 | 9.568 | 1,240 | 0,58313 | 0,4665 | € 5.217,77
+6 + | 8.663 | 1,300 | 0,61134 | 0,48907 | € 4.856,18
+TOTALI |  |  |  |  | € 168.700,38
+ |  |  |  |  | € 168.700,38
+----- pagina 1, tabella 2 (29 righe) -----
+ |  | ° = VALORI ARROTONDATI A 0.00001 |  |  |  | 
+TARIFFA TARIFFA⏎CATEGORIE DESCRIZIONE MQ. KC [_] CENTRO BORGATE TOTALE [€]⏎[€/mq]° [€/mq]° |  |  |  |  |  | 
+1 | Musei, biblioteche, scuole, associazioni, luoghi di culto,archivi | 2.140 | 0,510 | 0,21509 | 0,17207 | € 445,16
+2 | Campeggi, distributori carburanti,impianti sportivi | 323 | 0,800 | 0,33740 | 0,26992 | € 108,99
+3 | Stabilimenti balneari | 0 | 0,630 | 0,26570 | 0,21256 | € -
+4 | Esposizioni, autosaloni | 4.480 | 0,430 | 0,18135 | 0,14508 | € 797,08
+5 | Alberghi con ristorante per prima colazione e agriturismi | 7.113 | 1,330 | 0,56093 | 0,44874 | € 3.426,27
+6 | Alberghi senza ristorante e pensioni | 1.447 | 0,910 | 0,38380 | 0,30704 | € 472,69
+7 | Case di cura e riposo | 5.325 | 1,000 | 0,42175 | 0,33740 | € 1.943,61
+8 | Uffici | 3.684 | 1,130 | 0,47658 | 0,38126 | € 1.715,53
+9 | Banche, istituti di credito, agenzie, studi professionali | 5.594 | 0,580 | 0,24462 | 0,19570 | € 1.368,41
+10 | Negozi abbigliamento, calzature, libreria, cartoleria, ferramenta, e altri beni durevoli | 4.542 | 1,110 | 0,46815 | 0,37452 | € 2.124,56
+11 | Edicola, farmacia, tabaccaio, plurilicenze | 534 | 1,520 | 0,64106 | 0,51285 | € 342,34
+12 | Attività artigianali tipo botteghe: parrucchiere, barbiere, estetista, falegname, idraulico, fabbro, elettricista | 5.548 | 1,040 | 0,43862 | 0,35090 | € 2.405,23
+13 | Carrozzeria, autofficina, elettrauto | 1.780 | 0,920 | 0,38801 | 0,31041 | € 690,66
+14 | Attività industriali con capannoni di produzione | 839 | 0,910 | 0,38380 | 0,30704 | € 291,38
+15 | Attività artigianali di produzione beni specifici | 3.550 | 1,090 | 0,45971 | 0,36777 | € 1.521,56
+16 | Ristoranti, Trattorie, osterie, pizzerie, pub | 3.071 | 4,840 | 2,04128 | 1,63302 | € 5.937,27
+17 | Bar, caffè, pasticceria | 1.183 | 3,640 | 1,53518 | 1,22814 | € 1.816,12
+18 | Supermercato, pane e pasta, macelleria, salumi, e formaggi, generi alimentari | 4.060 | 2,380 | 1,00377 | 0,80302 | € 4.075,31
+19 | Plurilicenze alimentari e/o miste | 811 | 2,610 | 1,10077 | 0,88062 | € 824,27
+20 | Ortofrutta, pescherie, fiori e piante | 366 | 6,060 | 2,55582 | 2,04466 | € 935,43
+21 | Discoteche, night club, spettacolo viaggiante |  | 1,640 | 0,69167 | 0,55334 | € -
+22 | Autorimesse e magazzini senza alcuna vendita diretta | 33.165 | 0,555 | 0,23407 | 0,18726 | € 7.267,97
+23 | Banchi di mercato beni durevoli | 0 | 1,435 | 0,60522 | 0,48418 | € -
+===== pagina 2: testo =====
+CALCOLO TARIFFA PARTE VARIABILE PER LE
+UTENZE DOMESTICHE
+° = VALORI ARROTONDATI A 0.00001
+TARIFFA
+COMPONENTI TARIFFA
+TOTALE NUCLEI NUCLEI BORGATE
+DEL NUCLEO KB [_] PIENA TOTALE [€]
+[_] COMPOST. [_] [€/NUCLEO]°
+FAMILIARE [€/NUCLEO]°
+*
+1 735 387 0,6000 69,14 44,25 € 43.140,41
+2 589 337 1,4000 161,32 103,24 € 79.728,65
+3 332 181 1,8000 207,41 132,74 € 58.131,71
+4 271 144 2,2000 253,50 162,24 € 57.868,07
+5 63 23 2,9000 334,15 213,86 € 18.659,15
+6 + 39 16 3,4000 391,77 250,73 € 13.711,83
+TOTALI 2.029 1.088 € 271.239,82
+COPERTURA RICHIESTA = € 271.239,82
+* comprensivo della riduzione per compostaggio obbligatorio
+CALCOLO TARIFFA PARTE VARIABILE PER LE ATTIVITA' ° = VALORI ARROTONDATI A 0.00001
+TARIFFA TARIFFA
+CATEGORIE DESCRIZIONE MQ. KD [kg/mq] CENTRO BORGATE TOTALE [€]
+[€/mq] ° [€/mq] °
+1 Musei, biblioteche, scuole, associazioni, luoghi di culto,archivi 2.140 3,530 € 1,11330 € 0,89064 € 2.304,07
+2 Campeggi, distributori carburanti,impianti sportivi 323 5,510 € 1,73776 € 1,39021 € 561,28
+3 Stabilimenti balneari 0 4,360 € 1,37507 € 1,10006 € -
+4 Esposizioni, autosaloni 4.480 2,970 € 0,93669 € 0,74935 € 4.116,93
+5 Alberghi con ristorante per prima colazione e agriturismi 7.113 9,160 € 2,88890 € 2,31112 € 17.645,96
+6 Alberghi senza ristorante e pensioni 1.447 6,550 € 2,06575 € 1,65260 € 2.544,17
+7 Case di cura e riposo 5.325 8,190 € 2,58298 € 2,06638 € 11.903,40
+8 Uffici 3.684 8,210 € 2,58929 € 2,07143 € 9.320,39
+9 Banche, istituti di credito, agenzie, studi professionali 5.594 4,780 € 1,50753 € 1,20602 € 8.433,12
+10 Negozi abbigliamento, calzature, libreria, cartoleria, ferramenta, e altri beni durevoli 4.542 7,650 € 2,41267 € 1,93014 € 10.949,13
+11 Edicola, farmacia, tabaccaio, plurilicenze 534 10,450 € 3,29574 € 2,63659 € 1.759,92
+12 Attività artigianali tipo botteghe: parrucchiere, barbiere, estetista falegname, idraulico, fabbro, elettricista 5.548 7,120 € 2,24552 € 1,79642 € 12.313,53
+13 Carrozzeria, autofficina, elettrauto 1.780 7,550 € 2,38114 € 1,90491 € 4.238,42
+14 Attività industriali con capannoni di produzione 839 6,280 € 1,98060 € 1,58448 € 1.503,67
+15 Attività artigianali di produzione beni specifici 3.550 7,480 € 2,35906 € 1,88725 € 7.808,01
+16 Ristoranti, Trattorie, osterie, pizzerie, pub 3.071 39,370 € 12,41660 € 9,93328 € 36.114,90
+17 Bar, caffè, pasticceria 1.183 29,820 € 9,40470 € 7,52376 € 11.125,76
+18 Supermercato, pane e pasta, macelleria, salumi, e formaggi, generi alimentari 4.060 16,400 € 5,17227 € 4,13782 € 20.999,41
+19 Plurilicenze alimentari e/o miste 811 17,960 € 5,66426 € 4,53141 € 4.241,39
+20 Ortofrutta, pescherie, fiori e piante 366 49,720 € 15,68080 € 12,54464 € 5.739,17
+21 Discoteche, night club, spettacolo viaggiante 11,290 € 3,56067 € 2,84854
+22 Autorimesse e magazzini senza alcuna vendita diretta 33.165 4,200 € 1,32461 € 1,05969 € 41.129,67
+23 Banchi di mercato beni durevoli 0 11,650 € 3,67420 € 2,93936 € -
+24 Banchi di mercato generi alimentari e non alimentari deperibili 0 28,700 € 9,05147 € 7,24118 € -
+25 Attivit
+----- pagina 2, tabella 1 (10 righe) -----
+ |  |  | ° = VALORI ARROTONDATI A 0.00001 |  |  | 
+TARIFFA⏎COMPONENTI TARIFFA⏎TOTALE NUCLEI NUCLEI BORGATE⏎DEL NUCLEO KB [_] PIENA TOTALE [€]⏎[_] COMPOST. [_] [€/NUCLEO]°⏎FAMILIARE [€/NUCLEO]°⏎* |  |  |  |  |  | 
+1 | 735 | 387 | 0,6000 | 69,14 | 44,25 | € 43.140,41
+2 | 589 | 337 | 1,4000 | 161,32 | 103,24 | € 79.728,65
+3 | 332 | 181 | 1,8000 | 207,41 | 132,74 | € 58.131,71
+4 | 271 | 144 | 2,2000 | 253,50 | 162,24 | € 57.868,07
+5 | 63 | 23 | 2,9000 | 334,15 | 213,86 | € 18.659,15
+6 + | 39 | 16 | 3,4000 | 391,77 | 250,73 | € 13.711,83
+TOTALI | 2.029 | 1.088 |  |  |  | € 271.239,82
+ |  |  |  |  |  | € 271.239,82
+----- pagina 2, tabella 2 (29 righe) -----
+ |  | ° = VALORI ARROTONDATI A 0.00001 |  |  |  | 
+TARIFFA TARIFFA⏎CATEGORIE DESCRIZIONE MQ. KD [kg/mq] CENTRO BORGATE TOTALE [€]⏎[€/mq] ° [€/mq] ° |  |  |  |  |  | 
+1 | Musei, biblioteche, scuole, associazioni, luoghi di culto,archivi | 2.140 | 3,530 | € 1,11330 | € 0,89064 | € 2.304,07
+2 | Campeggi, distributori carburanti,impianti sportivi | 323 | 5,510 | € 1,73776 | € 1,39021 | € 561,28
+3 | Stabilimenti balneari | 0 | 4,360 | € 1,37507 | € 1,10006 | € -
+4 | Esposizioni, autosaloni | 4.480 | 2,970 | € 0,93669 | € 0,74935 | € 4.116,93
+5 | Alberghi con ristorante per prima colazione e agriturismi | 7.113 | 9,160 | € 2,88890 | € 2,31112 | € 17.645,96
+6 | Alberghi senza ristorante e pensioni | 1.447 | 6,550 | € 2,06575 | € 1,65260 | € 2.544,17
+7 | Case di cura e riposo | 5.325 | 8,190 | € 2,58298 | € 2,06638 | € 11.903,40
+8 | Uffici | 3.684 | 8,210 | € 2,58929 | € 2,07143 | € 9.320,39
+9 | Banche, istituti di credito, agenzie, studi professionali | 5.594 | 4,780 | € 1,50753 | € 1,20602 | € 8.433,12
+10 | Negozi abbigliamento, calzature, libreria, cartoleria, ferramenta, e altri beni durevoli | 4.542 | 7,650 | € 2,41267 | € 1,93014 | € 10.949,13
+11 | Edicola, farmacia, tabaccaio, plurilicenze | 534 | 10,450 | € 3,29574 | € 2,63659 | € 1.759,92
+12 | Attività artigianali tipo botteghe: parrucchiere, barbiere, estetista falegname, idraulico, fabbro, elettricista | 5.548 | 7,120 | € 2,24552 | € 1,79642 | € 12.313,53
+13 | Carrozzeria, autofficina, elettrauto | 1.780 | 7,550 | € 2,38114 | € 1,90491 | € 4.238,42
+14 | Attività industriali con capannoni di produzione | 839 | 6,280 | € 1,98060 | € 1,58448 | € 1.503,67
+15 | Attività artigianali di produzione beni specifici | 3.550 | 7,480 | € 2,35906 | € 1,88725 | € 7.808,01
+16 | Ristoranti, Trattorie, osterie, pizzerie, pub | 3.071 | 39,370 | € 12,41660 | € 9,93328 | € 36.114,90
+17 | Bar, caffè, pasticceria | 1.183 | 29,820 | € 9,40470 | € 7,52376 | € 11.125,76
+18 | Supermercato, pane e pasta, macelleria, salumi, e formaggi, generi alimentari | 4.060 | 16,400 | € 5,17227 | € 4,13782 | € 20.999,41
+19 | Plurilicenze alimentari e/o miste | 811 | 17,960 | € 5,66426 | € 4,53141 | € 4.241,39
+20 | Ortofrutta, pescherie, fiori e piante | 366 | 49,720 | € 15,68080 | € 12,54464 | € 5.739,17
+21 | Discoteche, night club, spettacolo viaggiante |  | 11,290 | € 3,56067 | € 2,84854 | 
+22 | Autorimesse e magazzini senza alcuna vendita diretta | 33.165 | 4,200 | € 1,32461 | € 1,05969 | € 41.129,67
+23 | Banchi di mercato beni durevoli | 0 | 11,650 | € 3,67420 | € 2,93936 | € -

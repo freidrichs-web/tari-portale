@@ -1,0 +1,65 @@
+===== pagina 1: testo =====
+1
+COMUNE DI MORRO REATINO
+Allegato B) alla deliberazione Consiglio Comunale n 9 del 30-06-2026
+TASSA SUI RIFIUTI (TARI) AL NETTO DEL TRIBUTO PROVINCIALE
+TARIFFE UTENZE NON DOMESTICHE - PER L'ANNO 2026
+QUOTA
+QUOTA VARIABILE
+FISSA
+ATTIVITA' Totale
+Euro/mq coefficiente di Euro/mq
+produzione kg/mq
+Anno Anno
+anno(kd)
+T0101 Musei biblioteche scuole ass e luoghi di culto 0,72 4,55 0,27 0,99
+T0102 Campeggi distributori di carburanti 0,72 6,50 0,39 1,11
+T0103 Stabilimenti balneari 0,72 6,64 0,39 1,11
+T0104 Esposizioni autosaloni 0,72 4,55 0,27 0,99
+T0105 Alberghi con ristorante 0,72 19,50 1,16 1,88
+T0106 Alberghi senza ristorante 0,72 8,70 0,52 1,24
+T0107 Case di cura e riposo 0,72 10,54 0,63 1,35
+T0108 Uffici agenzie studi professionali 0,72 9,26 0,55 1,27
+T0109 Banche ed istituti di credito 0,72 5,51 0,33 1,05
+T0110 Negozi di abbigliamento, calzature, libreria 0,72 10,21 0,61 1,33
+T0111 Edicola, farmacia tabaccaio plurilicenze 0,72 13,34 0,79 1,51
+T0112 Attività artigianali tipo botteghe 0,72 9,34 0,55 1,27
+T0113 Carrozzeria, autofficina, elettrauto 0,72 12,75 0,76 1,48
+T0114 Attività industriali con capannoni di produzione 0,72 7,53 0,45 1,17
+T0115 Attività artigianali di produzione beni specifici 0,72 5,91 0,35 1,07
+T0116 Ristoranti, trattorie, osterie pizzerie pub 0,72 35,50 2,11 2,83
+T0117 Bar caffè pasticceria 0,72 30,00 1,78 2,50
+T0118 Supermercato pane e pasta macelleria 0,72 20,68 1,23 1,95
+T0119 Plurilicenze alimentari e/o miste 0,72 20,69 1,23 1,95
+T0120 Ortofrutta pescherie fiori e piante pizza al taglio 0,72 28,00 1,66 2,38
+T0121 Discoteche night club 0,72 15,43 0,92 1,64
+T0122 Aree scoperte operative 0,72 1,10 0,07 0,79
+T0123 B & B e agriturismo 0,72 7,60 0,45 1,17
+T0124 Magazzini agricoli e rimesse agricole 0,72 1,10 0,07 0,79
+T0125 Locali non utilizzati 0,72 0,00 0,00 0,72
+----- pagina 1, tabella 1 (27 righe) -----
+ | ATTIVITA' | QUOTA⏎FISSA | QUOTA VARIABILE |  | Totale
+ |  | Euro/mq⏎Anno | coefficiente di⏎produzione kg/mq⏎anno(kd) | Euro/mq⏎Anno | 
+T0101 | Musei biblioteche scuole ass e luoghi di culto | 0,72 | 4,55 | 0,27 | 0,99
+T0102 | Campeggi distributori di carburanti | 0,72 | 6,50 | 0,39 | 1,11
+T0103 | Stabilimenti balneari | 0,72 | 6,64 | 0,39 | 1,11
+T0104 | Esposizioni autosaloni | 0,72 | 4,55 | 0,27 | 0,99
+T0105 | Alberghi con ristorante | 0,72 | 19,50 | 1,16 | 1,88
+T0106 | Alberghi senza ristorante | 0,72 | 8,70 | 0,52 | 1,24
+T0107 | Case di cura e riposo | 0,72 | 10,54 | 0,63 | 1,35
+T0108 | Uffici agenzie studi professionali | 0,72 | 9,26 | 0,55 | 1,27
+T0109 | Banche ed istituti di credito | 0,72 | 5,51 | 0,33 | 1,05
+T0110 | Negozi di abbigliamento, calzature, libreria | 0,72 | 10,21 | 0,61 | 1,33
+T0111 | Edicola, farmacia tabaccaio plurilicenze | 0,72 | 13,34 | 0,79 | 1,51
+T0112 | Attività artigianali tipo botteghe | 0,72 | 9,34 | 0,55 | 1,27
+T0113 | Carrozzeria, autofficina, elettrauto | 0,72 | 12,75 | 0,76 | 1,48
+T0114 | Attività industriali con capannoni di produzione | 0,72 | 7,53 | 0,45 | 1,17
+T0115 | Attività artigianali di produzione beni specifici | 0,72 | 5,91 | 0,35 | 1,07
+T0116 | Ristoranti, trattorie, osterie pizzerie pub | 0,72 | 35,50 | 2,11 | 2,83
+T0117 | Bar caffè pasticceria | 0,72 | 30,00 | 1,78 | 2,50
+T0118 | Supermercato pane e pasta macelleria | 0,72 | 20,68 | 1,23 | 1,95
+T0119 | Plurilicenze alimentari e/o miste | 0,72 | 20,69 | 1,23 | 1,95
+T0120 | Ortofrutta pescherie fiori e piante pizza al taglio | 0,72 | 28,00 | 1,66 | 2,38
+T0121 | Discoteche night club | 0,72 | 15,43 | 0,92 | 1,64
+T0122 | Aree scoperte operative | 0,72 | 1,10 | 0,07 | 0,79
+T0123 | B & B e agriturismo | 0,72 | 7,60 | 0,45 | 1,17

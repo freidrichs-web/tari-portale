@@ -1,0 +1,50 @@
+===== pagina 11: testo =====
+COPIA
+il Piano Economico Finanziario (PEF) 2026-2029 del servizio di gestione integrata dei rifiuti urbani, come
+predisposto e validato da AGER Puglia ai sensi della Deliberazione ARERA n. 397/2025/R/RIF, con le
+seguenti entrate tariffarie di riferimento:
+Parte Variabile Parte Fissa
+Anno TOTALE (ΣTa)
+(ΣTVa) (ΣTFa)
+2026 € 210.009 € 51.451 € 261.459
+2027 € 213.561 € 52.085 € 265.646
+2028 € 219.461 € 50.446 € 269.907
+2029 € 222.389 € 51.845 € 274.234
+4. Di dare atto che:
+il PEF validato da AGER Puglia è stato predisposto applicando i seguenti parametri regolatori ai sensi della
+metodologia MTR-3:
+· Limite alla crescita annuale (ρa): 1,60%
+· Tasso di inflazione programmata (RPIa): 1,9%
+· Coefficiente di recupero produttività (Xa): 0,30%
+· Coefficiente di potenziamento (Ka): 0,00%
+· Coefficiente di recupero inflazione (CRIa): 0,00%
+· Fattore di sharing dei proventi EPR (b): 0,70
+· Schema regolatorio: Schema II (ordinario)
+· Coefficiente di gradualità qualità (1+γ): 0,50
+5. Di prendere atto che:
+ La percentuale di raccolta differenziata conseguita (anno a-2) risulta pari al 53% (anno 2026) e 47%
+(anni 2027-2029), inferiore all'obiettivo normativo del 65% previsto dall'art. 205 del D.Lgs. n.
+152/2006;
+ La produzione totale di rifiuti urbani (anno a-2) è pari a 522 tonnellate;
+ Il costo unitario effettivo del servizio è pari a:
+ Anno 2026: 48,27 cent€/kg
+ Anno 2027: 52,00 cent€/kg
+ Anno 2028: 52,83 cent€/kg
+ Anno 2029: 53,68 cent€/kg
+ Il fabbisogno standard MEF di riferimento è pari a 47,07 cent€/kg;
+ Non sono state valorizzate componenti previsionali straordinarie;
+ Il PEF rispetta il limite annuale di crescita in tutte le annualità del periodo regolatorio;
+Delibera C.C. n. 21 del 30/07/2026 - pag. 11 di 13
+----- pagina 11, tabella 1 (12 righe) -----
+ | Parte Variabile⏎(ΣTVa) | Parte Fissa⏎(ΣTFa) | 
+Anno |  |  | TOTALE (ΣTa)
+ |  |  | 
+ |  |  | 
+2026 | € 210.009 | € 51.451 | € 261.459
+ |  |  | 
+2027 | € 213.561 | € 52.085 | € 265.646
+ |  |  | 
+2028 | € 219.461 | € 50.446 | € 269.907
+ |  |  | 
+2029 | € 222.389 | € 51.845 | € 274.234
+ |  |  | 
