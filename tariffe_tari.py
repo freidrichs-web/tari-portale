@@ -507,7 +507,7 @@ def _serie(trovate: List[tuple], righe: List[str]) -> List[List[tuple]]:
     return valide
 
 
-def _colonne_serie(s: List[tuple]) -> Optional[tuple]:
+def _colonne_serie(s: List[tuple], righe_testo: Optional[List[str]] = None) -> Optional[tuple]:
     """(colonna quota fissa o None, colonna quota variabile o None) per una serie, o None se ambigua."""
     conteggi: Dict[int, int] = {}
     for t in s:
@@ -528,11 +528,25 @@ def _colonne_serie(s: List[tuple]) -> Optional[tuple]:
               and not all(float(x).is_integer() for x in v) and v != [float(x) for x in comp]]
     cand_v = [c for c, v in enumerate(colonne) if crescente(v) and all(5 <= x <= 1500 for x in v)]
 
+    def proporzionali(a, b):
+        r = [y / x for x, y in zip(colonne[a], colonne[b]) if x]
+        return len(r) == len(colonne[a]) and max(r) - min(r) <= 0.01 * max(r)
+
     def migliore(cand):
         if not cand:
             return None
         top = max(decimali[c] for c in cand)
         primi = [c for c in cand if decimali[c] == top]
+        # coefficiente Ka e quota fissa affiancati: la quota fissa è Ka per la tariffa al metro quadro, quindi
+        # le due colonne sono proporzionali; nelle tabelle il coefficiente viene prima della tariffa
+        if len(primi) == 2 and proporzionali(*primi):
+            # due anni affiancati ("ANNO 2026 2025"): vale l'anno più recente, nell'ordine dell'intestazione;
+            # altrimenti è coefficiente + tariffa e la tariffa viene dopo
+            sopra = " ".join((righe_testo or [])[max(0, s[0][0] - 10):s[0][0]])
+            anni = list(dict.fromkeys(re.findall(r"\b20[1-3]\d\b", sopra)))
+            if len(anni) == 2:
+                return primi[0] if anni[0] > anni[1] else primi[1]
+            return primi[1]
         # più colonne con gli stessi decimali (es. Ka e quota fissa a 2 decimali, o due anni affiancati):
         # non si sa quale sia la tariffa
         return primi[0] if len(primi) == 1 else "ambigua"
@@ -550,7 +564,7 @@ def tariffe_domestiche_multicolonna(testo: str) -> List[Dict[str, Any]]:
     righe = [re.sub(r"\s+", " ", r).strip() for r in testo.splitlines()]
     risultati: List[Dict[str, Any]] = []
     for s in _serie(_righe_domestiche(righe), righe):
-        scelta = _colonne_serie(s)
+        scelta = _colonne_serie(s, righe)
         if not scelta:
             continue
         c_f, c_v = scelta
@@ -576,6 +590,9 @@ def tariffe_domestiche_multicolonna(testo: str) -> List[Dict[str, Any]]:
 
 
 def tariffe_da_testo(testo: str) -> List[Dict[str, Any]]:
+    # cifre spezzate dall'estrazione dopo il simbolo dell'euro: "€ 1 ,24187" -> "€ 1,24187", "€ 1 40,04251" -> "€ 140,04251"
+    testo = re.sub(r"(€\s?\d{1,3}) (,\d)", r"\1\2", testo)
+    testo = re.sub(r"(€\s?\d) (\d{1,2},\d{3,})", r"\1\2", testo)
     risultati = _tariffe_da_testo_due_importi(testo)
     # le righe domestiche a più colonne servono solo dove la lettura a due importi non ha trovato
     # una tariffa plausibile per quel numero di componenti
