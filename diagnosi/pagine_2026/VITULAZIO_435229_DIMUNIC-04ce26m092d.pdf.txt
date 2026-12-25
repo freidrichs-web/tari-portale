@@ -1,0 +1,95 @@
+===== pagina 3: testo =====
+I L SINDACO
+Premesso che:
+•l’art. 1, comma 639, della Legge 27 dicembre 2013, n. 147 ha istituito, dal 1° gennaio 2014, la tassa sui rifiuti
+(TARI), destinata a finanziare i costi del servizio di raccolta e smaltimento dei rifiuti;
+• l’art. 1, comma 738, della Legge 27 dicembre 2019, n. 160 ha abolito, con decorrenza del 2020, l’Imposta Unica
+Comunale, ad eccezione della Tassa sui Rifiuti (TARI);
+•l’art. 8 del D.P.R. 27 aprile 1999, n. 158 disciplina il piano finanziario del servizio di gestione dei rifiuti;
+• il comma 702 dell’art. 1 della Legge 27 dicembre 2013, n. 147 fa salva la potestà regolamentare degli Enti
+Locali in materia di entrate prevista dall’art. 52 del D. Lgs. 15 dicembre 1997, n. 446;
+Richiamato il vigente Regolamento comunale l’applicazione della Tari, approvato con deliberazione del Consiglio
+Comunale n. 9 del 12.03.2024;
+Richiamato l’art. 1, comma 527, della Legge 27 dicembre 2017, n. 205, che ha attribuito all’Autorità di
+Regolazione per Energia, Reti e Ambiente (ARERA), tra l’altro, le funzioni di regolazione in materia di
+predisposizione ed aggiornamento del metodo tariffario per la determinazione dei corrispettivi del servizio integrato
+dei rifiuti e dei singoli servizi che costituiscono attività di gestione, a copertura dei costi di esercizio e di investimento,
+compresa la remunerazione dei capitali, sulla base della valutazione dei costi efficienti e del principio « chi inquina
+paga »;
+Tenuto conto che l’art. 1, comma 683, della Legge 27 dicembre 2013, n. 147, prevede l’approvazione da parte del
+Consiglio Comunale delle tariffe del tributo da applicare alle utenze domestiche e non domestiche per ciascun anno
+solare, definite nelle componenti della quota fissa e delle quota variabile, con deliberazione da assumere entro il
+termine fissato da norme statali per l’approvazione del bilancio di previsione, in conformità al Piano Finanziario
+relativo al servizio per l’anno medesimo;
+Preso atto che, ai sensi dell’art 3 comma 5 quinquies del DL 228/2021 convertito con modificazioni dalla
+L.15/2022, a decorrere dall'anno 2022, i comuni, in deroga all'articolo 1, comma 683, della legge 27 dicembre 2013,
+n. 147, possono approvare i piani finanziari del servizio di gestione dei rifiuti urbani, le tariffe e i regolamenti della
+TARI e della tariffa corrispettiva entro il termine del 30 aprile di ciascun anno;
+La Legge di Bilancio 2026 (art. 1 c. 677 L. 199/2025), in tema di Tassa sui Rifiuti (TARI), ha prorogato la
+scadenza per la determinazione delle tariffe e l'approvazione del Piano Economico Finanziario (PEF), fissando al 31
+luglio 2026 la data ultima per la validazione e l'adozione degli atti tariffari.
+Dato atto che l’EDA di Caserta, con determina del Direttore Generale n. 205 del 23.07.2026, ha provveduto alla
+validazione del PEF 2026-2029 dal Comune di Vitulazio;
+===== pagina 19: testo =====
+COMUNE DI VITULAZIO - c_m092 - REG_PROT - 0008105 - Ingresso - 23/07/2026 - 10:17
+PEF 2026-2029
+2026 2027
+VITULAZIO VITULAZIO
+Costi del/i gestore/i Costi Ciclo integrato Costi del/i gestore/i Costi Ciclo integrato
+diverso/i dal Comune del/i Comune/i RU (TOT PEF) diverso/i dal Comune del/i Comune/i RU (TOT PEF)
+Costi dell’attività di raccolta e trasporto dei rifiuti urbani indifferenziati CRT 2 54.015 - 2 54.015 2 49.035 - 2 49.035
+Costi dell’attività di trattamento e smaltimento dei rifiuti urbani CTS - 3 70.247 3 70.247 - 3 63.466 3 63.466
+Costi dell’attività di trattamento e recupero dei rifiuti urbani CTR - 9 8.992 9 8.992 - 1 50.686 1 50.686
+Costi dell’attività di raccolta e trasporto delle frazioni differenziate CRD 2 82.108 - 2 82.108 2 76.577 - 2 76.577
+Costi operativi variabili previsionali di cui all'articolo 17.2 del MTR-3 CTS∆expTV - - - - - -
+Costi operativi variabili previsionali di cui all'articolo 17.3 del MTR-3 COEXP116,TV - - - - - -
+Costi operativi variabili previsionali di cui all'articolo 17.4 del MTR-3 CQEXPTV - - - - - -
+Costi operativi variabili previsionali di cui all'articolo 17.5 del MTR-3 COANT,TV - - - - - -
+Costi operativi incentivanti sistematici variabili di cui all'articolo 10 del MTR-3 COnewEXPTV - - - - - -
+Costi operativi incentivanti non sistematici variabili di cui all'articolo 10 del MTR-3 COIEXPTV - - - - - -
+Fattore di Sharing b - - - - - -
+Proventi della vendita di materiale ed energia derivante da rifiuti AR - - - - - -
+Ricavi derivanti dai corrispettivi riconosciuti dai sistemi collettivi di compliance ARsc - - - - - -
+Ricavi derivanti dai corrispettivi riconosciuti dal dai sistemi collettivi di compliance dopo sharing b(ARa + ARsc,a) - - - - - -
+Componente a conguaglio relativa ai costi variabili RCtotTV - - - - 8 6.285 8 6.285
+di cui quote pregresse recuperate nell'anno a - quota variabile RC∆(T-Tmax)pre,TV,a - - - - 8 6.285 8 6.285
+Oneri relativi all'IVA indetraibile - PARTE VARIABILE 1 12.511 1 12.511 1 17.858 1 17.858
+∑TVa totale delle entrate tariffarie relative alle componenti di costo variabile dopo le detrazioni di cui al. Art, 4.5 Del. 397/2025/R/Rif 5 36.124 5 81.751 1 .117.874 5 25.612 7 18.294 1 .243.906
+Costi dell’attività di spazzamento e di lavaggio CSL 1 34.031 - 1 34.031 1 31.403 - 1 31.403
+Costi per l’attività di gestione delle tariffe e dei rapporti con gli utenti CARC - 7 0.621 7 0.621 - 6 9.237 6 9.237
+Costi generali di gestione CGG - 9 .910 9 .910 - 9 .715 9 .715
+Costi relativi alla quota di crediti inesigibili CCD - - - - - -
+Altri costi COAL - 4 .102 4 .102 - 4 .021 4 .021
+Costi comuni CC - 8 4.633 8 4.633 - 8 2.973 8 2.973
+Ammortamenti Amm 4 8.830 - 4 8.830 4 8.830 - 4 8.830
+Accantonamenti Acc - 3 35.774 3 35.774 - 2 70.105 2 70.105
+- di cui costi di gestione post-operativa delle discariche - - - - - -
+- di cui per crediti - 3 35.774 3 35.774 - 2 70.105 2 70.105
+- di cui per rischi e oneri previsti da normativa di settore e/o dal contratto di affidamento - - - - - -
+- di cui per
+----- pagina 19, tabella 1 (125 righe) -----
+PEF 2026-2029 |  |  |  |  |  | 
+ |  |  |  |  |  | 
+ | 2026 |  |  | 2027 |  | 
+ | VITULAZIO |  |  | VITULAZIO |  | 
+ | Costi del/i gestore/i⏎diverso/i dal Comune | Costi⏎del/i Comune/i | Ciclo integrato⏎RU (TOT PEF) | Costi del/i gestore/i⏎diverso/i dal Comune | Costi⏎del/i Comune/i | Ciclo integrato⏎RU (TOT PEF)
+Costi dell’attività di raccolta e trasporto dei rifiuti urbani indifferenziati CRT | 2 54.015 | - | 2 54.015 | 2 49.035 | - | 2 49.035
+Costi dell’attività di trattamento e smaltimento dei rifiuti urbani CTS | - | 3 70.247 | 3 70.247 | - | 3 63.466 | 3 63.466
+Costi dell’attività di trattamento e recupero dei rifiuti urbani CTR | - | 9 8.992 | 9 8.992 | - | 1 50.686 | 1 50.686
+Costi dell’attività di raccolta e trasporto delle frazioni differenziate CRD | 2 82.108 | - | 2 82.108 | 2 76.577 | - | 2 76.577
+Costi operativi variabili previsionali di cui all'articolo 17.2 del MTR-3 CTS∆expTV | - | - | - | - | - | -
+Costi operativi variabili previsionali di cui all'articolo 17.3 del MTR-3 COEXP116,TV | - | - | - | - | - | -
+Costi operativi variabili previsionali di cui all'articolo 17.4 del MTR-3 CQEXPTV | - | - | - | - | - | -
+Costi operativi variabili previsionali di cui all'articolo 17.5 del MTR-3 COANT,TV | - | - | - | - | - | -
+Costi operativi incentivanti sistematici variabili di cui all'articolo 10 del MTR-3 COnewEXPTV | - | - | - | - | - | -
+Costi operativi incentivanti non sistematici variabili di cui all'articolo 10 del MTR-3 COIEXPTV | - | - | - | - | - | -
+Fattore di Sharing b | - | - | - | - | - | -
+Proventi della vendita di materiale ed energia derivante da rifiuti AR | - | - | - | - | - | -
+Ricavi derivanti dai corrispettivi riconosciuti dai sistemi collettivi di compliance ARsc | - | - | - | - | - | -
+Ricavi derivanti dai corrispettivi riconosciuti dal dai sistemi collettivi di compliance dopo sharing b(ARa + ARsc,a) | - | - | - | - | - | -
+Componente a conguaglio relativa ai costi variabili RCtotTV | - | - | - | - | 8 6.285 | 8 6.285
+di cui quote pregresse recuperate nell'anno a - quota variabile RC∆(T-Tmax)pre,TV,a | - | - | - | - | 8 6.285 | 8 6.285
+Oneri relativi all'IVA indetraibile - PARTE VARIABILE |  | 1 12.511 | 1 12.511 |  | 1 17.858 | 1 17.858
+∑TVa totale delle entrate tariffarie relative alle componenti di costo variabile dopo le detrazioni di cui al. Art, 4.5 Del. 397/2025/R/Rif | 5 36.124 | 5 81.751 | 1 .117.874 | 5 25.612 | 7 18.294 | 1 .243.906
+ |  |  |  |  |  | 
+Costi dell’attività di spazzamento e di lavaggio CSL | 1 34.031 | - | 1 34.031 | 1 31.403 | - | 1 31.403
