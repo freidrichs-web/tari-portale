@@ -42,11 +42,11 @@ COLONNE_TARIFFE = [
 ]
 # Versione del lettore delle tariffe (tariffe_tari.py + questo file). Va aumentata quando la lettura
 # migliora: le delibere lette con una versione precedente vengono rielaborate dai run successivi.
-VERSIONE_LETTORE = "8"
+VERSIONE_LETTORE = "9"
 # Versioni precedenti le cui letture restano valide quando la delibera ha già la serie delle tariffe
 # domestiche: la versione 6 aggiunge solo le righe domestiche a più colonne (Ka/Kb, codici del gestore,
 # variabile prima della fissa), quindi si rileggono solo le delibere che non le avevano.
-VERSIONI_VALIDE_CON_DOMESTICHE = {"5", "6", "7"}
+VERSIONI_VALIDE_CON_DOMESTICHE = {"5", "6", "7", "8"}
 
 COLONNE_RIEPILOGO = [
     "codice_catastale", "comune", "provincia", "regione", "anno", "numero_delibera", "data_delibera",
@@ -147,6 +147,12 @@ def _tariffe_pdf(path: str) -> tuple[List[tuple[List[Dict[str, Any]], str]], str
             letture.append((da_tabelle_ocr, "ocr_tabella"))
             letture.append((tt.tariffe_da_testo(testo_ocr), "ocr"))
             testo = f"{testo}\n{testo_ocr}"
+        except ImportError:
+            # librerie dell'OCR mancanti (opencv, pytesseract): meglio fermarsi che segnare la delibera
+            # come letta senza aver fatto l'OCR
+            raise
+        except TempoScaduto:
+            raise
         except Exception:
             pass
     if not letture:
