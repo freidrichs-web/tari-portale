@@ -125,6 +125,7 @@ anno;regione;provincia;tributo;tipo_atto;numero;data_atto;data_pubblicazione;mis
 2027;Toscana;Massa Carrara;TEFA;delibera tariffaria;91;;;3.5;testo;https://www.finanze.gov.it/export/sites/finanze/.galleries/Documenti/tributi/0900f23080d0c7cc-dlg0009122-10-2026.pdf;
 2025;Basilicata;Matera;TEFA;delibera tariffaria;24;;;5;testo;https://www.finanze.gov.it/export/sites/finanze/.galleries/Documenti/tributi/0900f230807eb7d3-DECRETOPRESIDENZIALE24DEL24022025.pdf;
 2026;Basilicata;Matera;TEFA;delibera tariffaria;193;;;5;testo;https://www.finanze.gov.it/export/sites/finanze/.galleries/Documenti/tributi/0900f23080adbed1-deliberadigiuntan.193-2025.pdf;
+2026;Sardegna;Medio Campidano;TEFA;delibera tariffaria;14;;;5;testo;https://www.finanze.gov.it/export/sites/finanze/.galleries/Documenti/tributi/0900f23080aed6a0-Deliberan.14Aliq.TEFA2026.pdf;
 2021;Lombardia;Milano;TEFAIPT;delibera tariffaria;25;;;5;testo;https://www.finanze.gov.it/export/sites/finanze/.galleries/Documenti/tributi/0900f2308007ec70-MilanoimpostaIPTeTEFA.pdf;
 2022;Lombardia;Milano;TEFAIPT;delibera tariffaria;37;;;5;testo;https://www.finanze.gov.it/export/sites/finanze/.galleries/Documenti/tributi/0900f2308019ce54-RG37del03032022.pdf;
 2023;Lombardia;Milano;TEFA, IPT;delibera tariffaria;56;;;5;testo;https://www.finanze.gov.it/export/sites/finanze/.galleries/Documenti/tributi/0900f230803674ad-RG562023COMPLETO.pdf;
@@ -154,7 +155,7 @@ anno;regione;provincia;tributo;tipo_atto;numero;data_atto;data_pubblicazione;mis
 2026;Piemonte;Novara;TEFA, IPT;delibera tariffaria;128;;;5;testo;https://www.finanze.gov.it/export/sites/finanze/.galleries/Documenti/tributi/0900f23080a98c6e-DELDEC1282025.pdf;
 2027;Piemonte;Novara;TEFA, IPT Canone unico - art. 1, commi 816 e ss. L. n. 160/2019,;delibera tariffaria;114;;;5;testo;https://www.finanze.gov.it/export/sites/finanze/.galleries/Documenti/tributi/0900f23080d085b9-DELDEC1142026.pdf;
 2025;Sardegna;Nuoro;TEFA;delibera tariffaria;49;;;;testo;https://www.finanze.gov.it/export/sites/finanze/.galleries/Documenti/tributi/0900f23080aaac01-delibera49DEL30-04-2025APPROV.BILANCIO2025-2027OG.pdf;
-2026;Sardegna;Nuoro;TEFA;delibera tariffaria;12;;;5;testo;https://www.finanze.gov.it/export/sites/finanze/.galleries/Documenti/tributi/0900f23080aaac8d-DECRETOPRESIDENTEPROVINCIAOGLIASTRAN.12DEL24-11-2025-APPROVAZIONETEFA2026.pdf;
+2026;Sardegna;Ogliastra;TEFA;delibera tariffaria;12;;;5;testo;https://www.finanze.gov.it/export/sites/finanze/.galleries/Documenti/tributi/0900f23080aaac8d-DECRETOPRESIDENTEPROVINCIAOGLIASTRAN.12DEL24-11-2025-APPROVAZIONETEFA2026.pdf;
 2023;Lombardia;Pavia;TEFA;regolamento;56;;;5;testo;https://www.finanze.gov.it/export/sites/finanze/.galleries/Documenti/tributi/0900f23080343606-DeliberaApprovazioneRegolamentoTEFA.pdf;https://www.finanze.gov.it/export/sites/finanze/.galleries/Documenti/tributi/0900f230803432e5-RegolamentoTEFA.pdf
 2021;Umbria;Perugia;TEFA;delibera tariffaria;204;;;;testo;https://www.finanze.gov.it/export/sites/finanze/.galleries/Documenti/tributi/0900f2308007f3ca-Perugiatefa.pdf;
 2022;Umbria;Perugia;TEFA;delibera tariffaria;246;;;;testo;https://www.finanze.gov.it/export/sites/finanze/.galleries/Documenti/tributi/0900f230801a2e7d-DELIBERAN.246del13122021.pdf;
@@ -232,9 +233,8 @@ anno;regione;provincia;tributo;tipo_atto;numero;data_atto;data_pubblicazione;mis
 2025;Sardegna;Sud Sardegna;TEFA;delibera tariffaria;8;;;5;testo;https://www.finanze.gov.it/export/sites/finanze/.galleries/Documenti/tributi/0900f23080aed67e-MedioCamp.Delib.8TEFA.pdf;
 2025;Sardegna;Sud Sardegna;TEFA;delibera tariffaria;9;;;5;testo;https://www.finanze.gov.it/export/sites/finanze/.galleries/Documenti/tributi/0900f23080ad8678-decreton.09del05.06.2025TEFA.pdf;
 2025;Sardegna;Sud Sardegna;TEFA;delibera tariffaria;6;;;5;testo;https://www.finanze.gov.it/export/sites/finanze/.galleries/Documenti/tributi/0900f230806f5858-d000001640016000cm1640.pdf;
-2026;Sardegna;Sud Sardegna;TEFA;delibera tariffaria;14;;;5;testo;https://www.finanze.gov.it/export/sites/finanze/.galleries/Documenti/tributi/0900f23080aed6a0-Deliberan.14Aliq.TEFA2026.pdf;
-2026;Sardegna;Sud Sardegna;TEFA;delibera tariffaria;8;;;5;testo;https://www.finanze.gov.it/export/sites/finanze/.galleries/Documenti/tributi/0900f23080ad81b8-DecretoDeliberativon.8del30.10.2025.pdf;
-2027;Sardegna;Sud Sardegna;TEFA;delibera tariffaria;128;;;5;testo;https://www.finanze.gov.it/export/sites/finanze/.galleries/Documenti/tributi/0900f23080d587cf-DecretoDeliberativon.128del14.10.2026.pdf;
+2026;Sardegna;Sulcis Iglesiente;TEFA;delibera tariffaria;8;;;5;testo;https://www.finanze.gov.it/export/sites/finanze/.galleries/Documenti/tributi/0900f23080ad81b8-DecretoDeliberativon.8del30.10.2025.pdf;
+2027;Sardegna;Sulcis Iglesiente;TEFA;delibera tariffaria;128;;;5;testo;https://www.finanze.gov.it/export/sites/finanze/.galleries/Documenti/tributi/0900f23080d587cf-DecretoDeliberativon.128del14.10.2026.pdf;
 2021;Piemonte;Torino;TEFAIPT;delibera tariffaria;154;;;5;testo;https://www.finanze.gov.it/export/sites/finanze/.galleries/Documenti/tributi/0900f2308007f55f-Torino.pdf;
 2022;Piemonte;Torino;TEFA;regolamento;64;;;5;testo;https://www.finanze.gov.it/export/sites/finanze/.galleries/Documenti/tributi/0900f2308034499b-DELCONS642022-Fileprimario-DELCONS-64-2022-TESTOATTO.pdf;https://www.finanze.gov.it/export/sites/finanze/.galleries/Documenti/tributi/0900f2308034499c-DELCons642022REGOLAMENTOTEFATesto.pdf
 2022;Piemonte;Torino;TEFAIPT;delibera tariffaria;116;;;5;testo;https://www.finanze.gov.it/export/sites/finanze/.galleries/Documenti/tributi/0900f230800d70d4-DCRS-116-2021-TESTOATTO.pdf;
