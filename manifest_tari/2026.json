@@ -260,6 +260,26 @@
    "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c83863&nome=436184_DIMUNIC-13fg26a015d.pdf",
    "url_variante_am": ""
   },
+  "D|2026|A015|480656_DIMUNIC-13fg26a015d.pdf": {
+   "altri_allegati": "",
+   "anno": "2026",
+   "codice_catastale": "A015",
+   "comune": "ACCADIA",
+   "data_atto": "08/10/2025",
+   "data_pubblicazione": "28/12/2026",
+   "link_completi": false,
+   "nome_file_principale": "480656_DIMUNIC-13fg26a015d.pdf",
+   "note": "TARIFFE INAPPLICABILI PER IL 2026 - PUBBLICATE OLTRE IL 28/10/26",
+   "numero_atto": "132",
+   "provincia": "FG",
+   "regione": "Puglia",
+   "tributo": "Canone unico - art. 1, commi 816 e ss. L. n. 160/2019",
+   "url_allegato_at1": "",
+   "url_allegato_at2": "",
+   "url_allegato_at3": "",
+   "url_documento": "",
+   "url_variante_am": ""
+  },
   "D|2026|A016|460352_DIMUNIC-12cn26a016d.pdf": {
    "altri_allegati": "",
    "anno": "2026",
@@ -52658,6 +52678,26 @@
    "url_allegato_at2": "",
    "url_allegato_at3": "",
    "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cedba5&nome=468108_DIMUNIC-12cn26c323d.pdf",
+   "url_variante_am": ""
+  },
+  "D|2026|C324|480412_DIMUNIC-09bg26c324d.pdf": {
+   "altri_allegati": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d97357&nome=480412_DIMUNIC-09bg26c324d-at4.pdf https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d97356&nome=480412_DIMUNIC-09bg26c324d-at5.pdf",
+   "anno": "2026",
+   "codice_catastale": "C324",
+   "comune": "CASTIONE DELLA PRESOLANA",
+   "data_atto": "29/06/2026",
+   "data_pubblicazione": "28/12/2026",
+   "link_completi": true,
+   "nome_file_principale": "480412_DIMUNIC-09bg26c324d.pdf",
+   "note": "TARIFFE INAPPLICABILI PER IL 2026 - PUBBLICATE OLTRE IL 28/10/26",
+   "numero_atto": "22",
+   "provincia": "BG",
+   "regione": "Lombardia",
+   "tributo": "TARI",
+   "url_allegato_at1": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d976eb&nome=480412_DIMUNIC-09bg26c324d-at1.pdf",
+   "url_allegato_at2": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d976e2&nome=480412_DIMUNIC-09bg26c324d-at2.pdf",
+   "url_allegato_at3": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d9734a&nome=480412_DIMUNIC-09bg26c324d-at3.pdf",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d976d9&nome=480412_DIMUNIC-09bg26c324d.pdf",
    "url_variante_am": ""
   },
   "D|2026|C325|412781_DIMUNIC-09so26c325d.pdf": {
