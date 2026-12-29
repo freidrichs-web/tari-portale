@@ -302960,6 +302960,26 @@
    "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c795c1&nome=426225_CIMUNIC-04av26i471d.pdf",
    "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c7923e&nome=426225_CIMUNIC-04av26i471AM.pdf"
   },
+  "R|2026|I473|480395_CIMUNIC-05mo26i473d.pdf": {
+   "altri_allegati": "",
+   "anno": "2026",
+   "codice_catastale": "I473",
+   "comune": "SAVIGNANO SUL PANARO",
+   "data_atto": "30/11/2026",
+   "data_pubblicazione": "29/12/2026",
+   "link_completi": true,
+   "nome_file_principale": "480395_CIMUNIC-05mo26i473d.pdf",
+   "note": "",
+   "numero_atto": "026",
+   "provincia": "MO",
+   "regione": "Emilia romagna",
+   "tributo": "Definizione agevolata",
+   "url_allegato_at1": "",
+   "url_allegato_at2": "",
+   "url_allegato_at3": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d971eb&nome=480395_CIMUNIC-05mo26i473d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d9720f&nome=480395_CIMUNIC-05mo26i473AM.pdf"
+  },
   "R|2026|I475|471397_CIMUNIC-08ge26i475d.pdf": {
    "altri_allegati": "",
    "anno": "2026",
@@ -310499,6 +310519,26 @@
    "url_allegato_at3": "",
    "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c6d44e&nome=408818_CIMUNIC-13bt26l328d.pdf",
    "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c6d44f&nome=408818_CIMUNIC-13bt26l328AM.pdf"
+  },
+  "R|2026|L328|480616_CIMUNIC-13bt26l328d.pdf": {
+   "altri_allegati": "",
+   "anno": "2026",
+   "codice_catastale": "L328",
+   "comune": "TRANI",
+   "data_atto": "26/01/2026",
+   "data_pubblicazione": "29/12/2026",
+   "link_completi": true,
+   "nome_file_principale": "480616_CIMUNIC-13bt26l328d.pdf",
+   "note": "",
+   "numero_atto": "3",
+   "provincia": "BT",
+   "regione": "Puglia",
+   "tributo": "Canone unico - art. 1, commi 816 e ss. L. n. 160/2019",
+   "url_allegato_at1": "",
+   "url_allegato_at2": "",
+   "url_allegato_at3": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d998c4&nome=480616_CIMUNIC-13bt26l328d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d999dc&nome=480616_CIMUNIC-13bt26l328AM.pdf"
   },
   "R|2026|L330|402722_CIMUNIC-09so26l330d.pdf": {
    "altri_allegati": "",
