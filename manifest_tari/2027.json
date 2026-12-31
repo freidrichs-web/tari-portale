@@ -1960,6 +1960,26 @@
    "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d48ef2&nome=475973_DIMUNIC-16fi27b684d.pdf",
    "url_variante_am": ""
   },
+  "D|2027|B703|480988_DIMUNIC-09bg27b703d.pdf": {
+   "altri_allegati": "",
+   "anno": "2027",
+   "codice_catastale": "B703",
+   "comune": "CAPRIATE SAN GERVASIO",
+   "data_atto": "16/12/2026",
+   "data_pubblicazione": "31/12/2026",
+   "link_completi": true,
+   "nome_file_principale": "480988_DIMUNIC-09bg27b703d.pdf",
+   "note": "",
+   "numero_atto": "157",
+   "provincia": "BG",
+   "regione": "Lombardia",
+   "tributo": "IMP. SOGGIORNO - Imposta di soggiorno",
+   "url_allegato_at1": "",
+   "url_allegato_at2": "",
+   "url_allegato_at3": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d9c3d7&nome=480988_DIMUNIC-09bg27b703d.pdf",
+   "url_variante_am": ""
+  },
   "D|2027|B719|477015_DIMUNIC-12cn27b719d.pdf": {
    "altri_allegati": "",
    "anno": "2027",
@@ -10098,6 +10118,26 @@
    "url_allegato_at2": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d979c6&nome=480451_DIMUNIC-14ss27i614d-at2.pdf",
    "url_allegato_at3": "",
    "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d97d99&nome=480451_DIMUNIC-14ss27i614d.pdf",
+   "url_variante_am": ""
+  },
+  "D|2027|I629|480986_DIMUNIC-09bg27i629d.pdf": {
+   "altri_allegati": "",
+   "anno": "2027",
+   "codice_catastale": "I629",
+   "comune": "SERINA",
+   "data_atto": "09/12/2026",
+   "data_pubblicazione": "31/12/2026",
+   "link_completi": true,
+   "nome_file_principale": "480986_DIMUNIC-09bg27i629d.pdf",
+   "note": "",
+   "numero_atto": "123",
+   "provincia": "BG",
+   "regione": "Lombardia",
+   "tributo": "IMP. SOGGIORNO - Imposta di soggiorno",
+   "url_allegato_at1": "",
+   "url_allegato_at2": "",
+   "url_allegato_at3": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d9c6ee&nome=480986_DIMUNIC-09bg27i629d.pdf",
    "url_variante_am": ""
   },
   "D|2027|I631|476342_DIMUNIC-09bs27i631d.pdf": {
